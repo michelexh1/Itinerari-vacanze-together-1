@@ -1,0 +1,19 @@
+{
+  "name": "Itinerari di viaggio",
+  "short_name": "Itinerari",
+  "description": "Scegli città e giorni: l'itinerario giorno per giorno si crea da solo.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "it",
+  "background_color": "#0e3a8a",
+  "theme_color": "#0e3a8a",
+  "categories": ["travel"],
+  "icons": [
+    { "src": "icon-logo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-logo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

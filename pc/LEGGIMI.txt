@@ -1,0 +1,37 @@
+ITINERARI DI VIAGGIO - crea l'itinerario giorno per giorno
+==========================================================
+
+INSTALLAZIONE SUL PC (1 minuto)
+1. Estrai la cartella dallo zip (tasto destro > Estrai tutto).
+2. Fai doppio clic su "INSTALLA.bat".
+   Se Windows mostra "Windows ha protetto il PC": clicca "Ulteriori informazioni" > "Esegui comunque".
+3. Apri "Itinerari di viaggio" dall'icona sul Desktop.
+
+Usa Microsoft Edge (gia presente in Windows) per mostrare l'app nella sua finestra;
+i viaggi salvati restano sul PC, separati dal browser normale.
+
+COME SI USA
+1. Viaggio: aggiungi le citta nell'ordine in cui le visiterai, quanti giorni resti,
+   la data di arrivo, il ritmo (rilassato, normale, intenso) e l'ora di partenza.
+2. Luoghi: l'app propone i luoghi da vedere in quattro livelli, dal piu visitato
+   al meno visitato. Aggiungi o togli: la barra dice se il tempo basta.
+3. Itinerario: i luoghi divisi per giorni e per zone vicine, con il giro piu rapido
+   a piedi o con i mezzi, la pausa pranzo e le mappe di ogni giornata.
+   - "Giro su Google Maps" apre il percorso (Amap per la Cina).
+   - "Scarica PDF" salva l'itinerario da stampare o mandare.
+   - "Salva" lo mette in "I miei viaggi".
+
+COSA C'E' DENTRO
+- 25 citta pronte in Europa, Asia e America, con posizione, tempi di visita e biglietti.
+- Funziona anche senza internet (le mappe di Google Maps e i caratteri grafici no).
+
+AGGIORNARE
+- Rifai "INSTALLA.bat" con la nuova versione: i viaggi salvati restano.
+
+DISINSTALLARE
+- Dal menu Start: "Disinstalla Itinerari di viaggio".
+- Oppure doppio clic su "DISINSTALLA.bat". Ti chiede se tenere i viaggi salvati.
+
+VERSIONI PER TELEFONO
+- Android e iPhone: vedi le cartelle "Versione Android" e "Versione iPhone" e il file
+  GUIDA.txt che c'e' dentro.

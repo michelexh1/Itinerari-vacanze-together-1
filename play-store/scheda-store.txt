@@ -1,0 +1,22 @@
+NOME APP (max 30 caratteri)
+Itinerari di viaggio
+
+DESCRIZIONE BREVE (max 80 caratteri)
+Scegli città e giorni: l'itinerario giorno per giorno si crea da solo.
+
+DESCRIZIONE COMPLETA
+Dove vai e per quanti giorni? Inserisci le città nell'ordine in cui le visiterai e Itinerari di viaggio prepara il programma completo, giorno per giorno.
+
+• Oltre 25 città pronte in Europa, Asia e America, con i luoghi di interesse ordinati per popolarità, tempi di visita e informazioni sui biglietti.
+• Scegli cosa vedere: l'app ti dice subito se il tempo basta.
+• Raggruppa i luoghi in zone vicine e costruisce per ogni giorno il giro più rapido, a piedi o con i mezzi.
+• Ritmo rilassato, normale o intenso, con pausa pranzo e orario di partenza a scelta.
+• Sposta, togli e riordina le tappe; riottimizza con un tocco.
+• Mappe illustrate di ogni giornata e link ai percorsi su Google Maps (Amap per la Cina).
+• Esporta l'itinerario in PDF da salvare o inviare.
+• Salva i tuoi viaggi sul telefono, senza account e senza pubblicità.
+
+L'app non raccoglie dati personali: tutto resta sul tuo telefono.
+
+CATEGORIA
+Viaggi e info locali

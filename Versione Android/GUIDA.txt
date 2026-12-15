@@ -1,0 +1,36 @@
+﻿ITINERARI DI VIAGGIO PER ANDROID
+================================
+
+COME METTERLA ONLINE (una volta sola, gratis)
+Sul telefono l'app si installa da un indirizzo internet, non da un file.
+Basta pubblicarla UNA volta: lo stesso indirizzo va bene sia per Android sia per iPhone.
+
+1. Dal PC vai su  https://app.netlify.com/drop  e crea un account gratuito
+   (puoi entrare con Google). Senza account il sito viene cancellato dopo poco.
+2. Trascina la cartella "app" (quella dentro questa cartella) nel riquadro della pagina.
+3. Dopo pochi secondi Netlify ti da' un indirizzo tipo https://nome-a-caso.netlify.app
+   Nelle impostazioni del sito (Site configuration > Change site name) puoi
+   cambiarlo, per esempio in https://itinerari-di-viaggio.netlify.app
+4. Quello e' il link da mandare a chi vuole l'app.
+
+AGGIORNAMENTI
+Quando c'e' una versione nuova: apri il sito su Netlify > Deploys e trascina di
+nuovo la cartella "app". Chi ha gia' l'app la riceve aggiornata da sola: a volte
+bisogna chiuderla e riaprirla un paio di volte.
+
+COME SI INSTALLA SU ANDROID
+1. Apri il link con Google Chrome.
+2. Premi il menu (i tre puntini in alto a destra) > "Installa app"
+   (oppure "Aggiungi a schermata Home").
+3. Conferma: l'icona di Itinerari di viaggio compare tra le app.
+4. Aprila dall'icona: si apre a schermo intero, come un'app normale.
+
+GOOGLE PLAY STORE
+C'e' anche la versione da pubblicare sul Play Store: vedi GUIDA-PLAY-STORE.md
+nella cartella del progetto.
+
+DA SAPERE
+- E' gratis e non passa dagli store: nessuna licenza, nessun costo.
+- Funziona anche senza internet (tranne Google Maps e i caratteri grafici).
+- I viaggi salvati restano sul telefono.
+- "Scarica PDF" crea l'itinerario da stampare o mandare su WhatsApp.

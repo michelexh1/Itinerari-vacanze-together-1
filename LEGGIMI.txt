@@ -1,0 +1,40 @@
+ITINERARI DI VIAGGIO
+====================
+
+LE VERSIONI (come per English Together)
+- PC:                "Itinerari di viaggio - da regalare.zip"  (dentro: INSTALLA.bat)
+- Android:           cartella "Versione Android"  (app web installabile + GUIDA.txt + zip)
+- iPhone:            cartella "Versione iPhone"   (app web installabile + GUIDA.txt + zip)
+- Google Play Store: cartella "uscita" (.apk da provare, .aab da caricare) - vedi GUIDA-PLAY-STORE.md
+
+Sul tuo PC e' gia' installata: icona "Itinerari di viaggio" sul Desktop.
+
+DOVE SI MODIFICA
+- Solo www\index.html (unica sorgente per tutte le versioni).
+
+RIFARE TUTTE LE VERSIONI DOPO UNA MODIFICA (PowerShell in questa cartella)
+- python build.py      -> zip PC, Versione Android, Versione iPhone
+- .\crea-app.ps1       -> app per il Play Store (cartella "uscita")
+- Per aggiornare la versione PC installata: estrai lo zip e rifai INSTALLA.bat.
+
+ALTRE CARTELLE
+- pc\           file dell'installatore per Windows
+- android\      progetto dell'app per il Play Store (Capacitor)
+- play-store\   informativa privacy e testi della scheda dello store
+- assets\       icona e schermata di avvio; scripts\make-icons.js le rigenera
+- VERSIONE.txt          numero di versione mostrato nell'app (es. 1.1): alzalo a ogni
+                        aggiornamento, build.py lo copia anche nell'app Android
+- scripts\luoghi-extra.js   luoghi aggiunti alle città e città nuove (es. Datong)
+- scripts\luoghi-info.js    consigli: nome locale, prenotazione, chiusure, mattina/sera
+- scripts\prezzi.js         prezzi indicativi dei biglietti in euro
+- scripts\citta-info.js     emergenze, ambasciate, aeroporti e stazioni
+  (build.py li inserisce dentro www\index.html: dopo averli cambiati rilancia build.py)
+
+IMPORTANTE
+- android\itinerari-upload.jks e android\keystore.properties sono la chiave di firma
+  del Play Store. Fanne una copia di sicurezza e non condividerli.
+
+In tutte le versioni funzionano: 25 citta' pronte, scelta dei luoghi, itinerario per
+zone e giorni, mappe, link a Google Maps / Amap, PDF (anche offline), "I miei viaggi".
+Le funzioni con Claude (altre citta', indicazioni strada per strada) restano solo
+nella versione online su https://claude.ai/artifact/685NxH8dfyWjyjPK5V8GST

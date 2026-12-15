@@ -1,0 +1,8 @@
+{
+  "appId": "com.itineraridiviaggio.app",
+  "appName": "Itinerari di viaggio",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": { "style": "DARK" }
+  }
+}

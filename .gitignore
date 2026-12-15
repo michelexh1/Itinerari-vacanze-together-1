@@ -1,0 +1,19 @@
+# SEGRETI: mai su GitHub (chiave e password per firmare l'app Android)
+*.jks
+*.keystore
+keystore.properties
+local.properties
+.env*
+
+# viaggi personali e file di prova
+/*.pdf
+*.xlsx
+*.kml
+
+# rigenerabili
+node_modules/
+*.bak
+__pycache__/
+build/
+.gradle/
+uscita/*.aab
