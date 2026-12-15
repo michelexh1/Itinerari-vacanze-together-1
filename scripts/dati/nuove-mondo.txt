@@ -1,0 +1,543 @@
+## osaka|Osaka|Giappone|34.6937,135.5023|Asia|jp|
+@em|Polizia 110 · Ambulanza 119
+@ap|Aeroporto del Kansai (KIX)|treno Haruka o Nankai in 40-50 minuti
+@st|Stazione Shin-Osaka|Shinkansen per Tokyo in 2 ore e mezza
+@tip|La Osaka Amazing Pass comprende mezzi e molte attrazioni.
+Castello di Osaka|Osaka Castle|pal|1|120|1|7|Il castello bianco e verde con il grande parco.|
+Dotonbori|Dōtonbori|qua|1|105|0|0|Insegne giganti, canale e street food.|s
+Shinsekai e Torre Tsutenkaku|Tsūtenkaku|qua|1|90|1|7|Il quartiere retrò degli spiedini fritti.|
+Mercato Kuromon|Kuromon Ichiba Market|mer|1|60|0|0|Pesce fresco, wagyu e frutta.|m
+Umeda Sky Building|Umeda Sky Building|pan|1|60|1|12|Il giardino sospeso tra due grattacieli.|s
+Acquario Kaiyukan|Osaka Aquarium Kaiyukan|div|1|150|2|17|Uno degli acquari più grandi del mondo, con lo squalo balena.|b3
+Universal Studios Japan|Universal Studios Japan|div|1|540|2|58|Super Nintendo World e Harry Potter.|b14
+Santuario Sumiyoshi Taisha|Sumiyoshi-taisha|chi|2|50|0|0|Uno dei santuari più antichi, con il ponte rosso.|
+Tempio Shitenno-ji|Shitennō-ji|chi|2|50|1|3|Il primo tempio buddista del Giappone.|
+Shinsaibashi|Shinsaibashi|pia|2|60|0|0|La galleria coperta dello shopping.|
+America-mura|Amerikamura|qua|3|50|0|0|Il quartiere della moda giovane.|
+Abeno Harukas|Abeno Harukas|pan|2|60|1|12|La terrazza a 300 metri.|s
+Namba Yasaka|?難波八阪神社|chi|2|25|0|0|Il santuario a forma di testa di leone.|
+Tempio Hozen-ji|?法善寺 大阪|chi|2|20|0|0|La statua ricoperta di muschio in un vicolo di lanterne.|s
+Museo della Storia|Osaka Museum of History|mus|3|75|1|4|La città antica con vista sul castello.|c2
+Museo Nazionale d'Arte|National Museum of Art, Osaka|mus|3|75|1|3|Arte contemporanea sotto terra.|c1
+Museo dei Cup Noodles|CupNoodles Museum Osaka Ikeda|mus|2|90|1|3|Crea la tua zuppa istantanea.|c2
+Den Den Town|Nipponbashi|mer|3|60|0|0|Elettronica, manga e videogiochi.|
+Tempozan e la ruota|Tempozan Ferris Wheel|pan|3|35|1|5|La ruota panoramica sul porto.|
+Spettacolo di Bunraku|National Bunraku Theatre|div|3|150|2|35|Il teatro tradizionale delle marionette.|b7
+Spa World|Spa World|div|3|150|1|13|Terme a tema da tutto il mondo.|
+Castello di Himeji|Himeji Castle|esc|1|270|1|7|Il castello più bello del Giappone, 30 minuti di Shinkansen.|
+Nara e i cervi|Nara Park|esc|1|300|1|5|I cervi liberi e il grande Buddha, 45 minuti di treno.|
+Kobe|Kobe|esc|3|240|0|0|Il porto e la famosa carne, 25 minuti di treno.|
+Monte Koya|Mount Kōya|esc|2|480|1|15|I templi dei monaci e il cimitero nel bosco.|
+Parco Nakanoshima|?中之島公園 大阪|par|3|45|0|0|Roseto e palazzi storici tra due fiumi.|
+
+## taipei|Taipei|Taiwan|25.0478,121.5319|Asia|twn|taiwan
+@em|Polizia 110 · Ambulanza 119
+@ap|Aeroporto di Taoyuan (TPE)|metro veloce in 35 minuti
+@st|Stazione Centrale di Taipei|alta velocità per Taichung e Kaohsiung
+@tip|La EasyCard vale su metro, bus, treni e nei minimarket.
+Taipei 101|Taipei 101|pan|1|75|1|18|Il grattacielo simbolo con l'ascensore velocissimo.|s
+Museo Nazionale del Palazzo|National Palace Museum|mus|1|150|1|10|I tesori degli imperatori cinesi.|c1
+Memoriale di Chiang Kai-shek|Chiang Kai-shek Memorial Hall|mon|1|60|0|0|La grande piazza con il cambio della guardia.|
+Tempio di Longshan|Lungshan Temple|chi|1|45|0|0|Il tempio più amato, pieno di incenso.|
+Mercato notturno di Shilin|Shilin Night Market|mer|1|105|1|12|Il più grande della città.|s
+Mercato notturno di Raohe|Raohe Street Night Market|mer|1|75|1|10|I panini al pepe cotti nel forno di terracotta.|s
+Elephant Mountain|Elephant Mountain (Taiwan)|pan|1|90|0|0|Venti minuti di scale per la foto della città.|s
+Ximending|Ximending|qua|1|75|0|0|Il quartiere giovane di negozi e luci.|s
+Beitou e le terme|Beitou District|div|1|150|1|5|Sorgenti calde e bagni pubblici.|
+Via Dihua|Dihua Street|mer|2|60|0|0|Tè, spezie e case dell'Ottocento.|
+Tempio di Confucio|Taipei Confucius Temple|chi|3|35|0|0|Pace e tetti decorati.|c1
+Tempio Dalongdong Baoan|Dalongdong Baoan Temple|chi|2|35|0|0|Capolavoro di artigianato.|
+Huashan 1914|Huashan 1914 Creative Park|qua|2|60|0|0|Vecchia distilleria diventata centro creativo.|
+Maokong in funivia|Maokong Gondola|pan|2|150|1|7|Le case da tè in collina.|c1
+Zoo di Taipei|Taipei Zoo|div|3|180|1|3|Con i panda giganti.|
+Parco 228 e Museo Nazionale|National Taiwan Museum|mus|3|60|1|1|Il parco della memoria.|c1
+Memoriale di Sun Yat-sen|National Sun Yat-sen Memorial Hall|mon|3|45|0|0|Il fondatore della Cina moderna. Verifica se è riaperto.|
+Din Tai Fung e i ravioli|?鼎泰豐 信義店|mer|1|60|1|20|Gli xiaolongbao più famosi del mondo.|
+Tamsui|Tamsui District|esc|2|210|0|0|Il tramonto sul fiume, in fondo alla metro rossa.|s
+Jiufen|Jiufen|esc|1|240|0|0|Il villaggio delle lanterne tra le montagne.|s
+Shifen e le lanterne volanti|Shifen waterfall|esc|1|240|1|7|La cascata e le lanterne sui binari.|
+Yehliu|Yehliu|esc|2|180|1|4|Le rocce a forma di fungo.|
+Gole di Taroko|Taroko National Park|desc|1|600|0|0|Danneggiate dal terremoto del 2024.|
+Parco di Da'an|?大安森林公園|par|3|45|0|0|Il Central Park di Taipei.|
+
+## hanoi|Hanoi|Vietnam|21.0285,105.8542|Asia|eu|vietnam;ha noi
+@em|Polizia 113 · Ambulanza 115
+@ap|Aeroporto di Noi Bai (HAN)|bus 86 per il centro
+@st|Stazione di Hanoi|treni notturni per Sapa e Hue
+@tip|Per attraversare la strada cammina piano e senza fermarti: i motorini ti evitano.
+Quartiere Vecchio|Old Quarter, Hanoi|qua|1|120|0|0|Trentasei vie, ognuna con il suo mestiere.|
+Lago Hoan Kiem e Tempio Ngoc Son|Hoan Kiem Lake|par|1|60|1|1|Il lago della tartaruga con il ponte rosso.|
+Tempio della Letteratura|Temple of Literature, Hanoi|chi|1|75|1|2.5|La prima università del Vietnam.|
+Mausoleo di Ho Chi Minh|Ho Chi Minh Mausoleum|mon|1|60|0|0|Solo al mattino, con abiti coprenti.|c1 c5 m
+Pagoda a pilastro unico|One Pillar Pagoda|chi|2|20|0|0|Il piccolo tempio a fiore di loto.|
+Prigione di Hoa Lo|Hỏa Lò Prison|mus|1|75|1|2|L'Hanoi Hilton dei piloti americani.|
+Cittadella Imperiale|Imperial Citadel of Thăng Long|pal|1|90|1|4|Mille anni di storia, Unesco.|
+Museo di Etnologia|Vietnam Museum of Ethnology|mus|1|120|1|2|Le case dei 54 popoli del paese.|c1
+Museo delle Donne|Vietnamese Women's Museum|mus|2|75|1|2|Storie di famiglia e di guerra.|
+Marionette sull'acqua|Thăng Long Water Puppet Theatre|div|1|60|2|7|Lo spettacolo tradizionale sul lago.|s b2
+Via del treno|Hanoi Train Street|div|1|45|0|0|Il treno che sfiora i tavolini. Accesso spesso limitato.|
+Cattedrale di San Giuseppe|St. Joseph's Cathedral, Hanoi|chi|2|25|0|0|La piccola Notre-Dame.|
+Pagoda Tran Quoc e Lago dell'Ovest|Trấn Quốc Pagoda|chi|1|50|0|0|La pagoda più antica della città.|s
+Teatro dell'Opera|Hanoi Opera House|div|3|30|0|0|Gioiello coloniale francese.|
+Mercato Dong Xuan|Đồng Xuân Market|mer|2|45|0|0|Il mercato coperto più grande.|
+Bia hoi in via Ta Hien|?Tạ Hiện Hà Nội|mer|1|75|1|6|Birra fresca sugli sgabellini.|s
+Egg coffee al Café Giang|?Cafe Giảng Hà Nội|mer|1|35|1|2|Il caffè con la crema d'uovo.|
+Corso di cucina vietnamita|?Hanoi Cooking Centre|div|2|210|2|35|Spesa al mercato e involtini fatti a mano.|b2 m
+Museo Nazionale di Storia|National Museum of Vietnamese History|mus|3|75|1|2|Tamburi di bronzo e dinastie.|c1
+Ponte Long Bien|Long Biên Bridge|pan|3|40|0|0|Il ponte di ferro della scuola di Eiffel.|
+Villaggio della ceramica Bat Trang|Bát Tràng|esc|3|180|0|0|Laboratori dove modellare un vaso.|
+Baia di Ha Long|Hạ Long Bay|esc|1|660|2|50|Le isole di calcare in barca: meglio dormirci una notte.|b7
+Ninh Binh e Trang An|Tràng An Scenic Landscape Complex|esc|1|540|2|45|In barca a remi tra grotte e risaie.|b2
+
+## bali|Bali|Indonesia|-8.5069,115.2625|Asia|bal|ubud;denpasar;indonesia
+@em|Emergenze 112 · Ambulanza 118
+@ap|Aeroporto Ngurah Rai (DPS)|taxi per Ubud in un'ora e mezza
+@tip|Le distanze sono brevi ma il traffico è lento: meglio un autista per la giornata.
+Foresta delle Scimmie|Ubud Monkey Forest|par|1|90|1|5|Templi nella giungla e scimmie dispettose.|
+Palazzo di Ubud|Ubud Palace|pal|1|35|0|0|Di sera ospita le danze tradizionali.|
+Mercato di Ubud|?Ubud Art Market|mer|1|50|0|0|Borse di rattan e artigianato.|m
+Tempio di Saraswati|?Pura Taman Saraswati Ubud|chi|1|30|1|3|Il tempio tra i fiori di loto.|
+Danza Kecak e Barong|?Ubud Palace Legong dance|div|1|90|1|6|Spettacolo balinese al tramonto.|s
+Risaie di Tegallalang|?Tegallalang Rice Terrace|pan|1|105|1|2|Le terrazze verdi più fotografate.|m
+Campuhan Ridge Walk|?Campuhan Ridge Walk Ubud|par|1|75|0|0|La passeggiata sul crinale.|m
+Goa Gajah|Goa Gajah|chi|2|50|1|3|La grotta dell'elefante.|
+Tirta Empul|Tirta Empul|chi|1|75|1|5|Il tempio delle acque sacre.|
+Gunung Kawi|Gunung Kawi|chi|2|75|1|5|Tombe reali scolpite nella roccia.|
+Museo Agung Rai|Agung Rai Museum of Art|mus|3|75|1|6|La pittura balinese.|
+Corso di cucina balinese|?Paon Bali Cooking Class|div|2|240|2|25|Dal mercato alla tavola.|b3 m
+Massaggio e yoga|?The Yoga Barn Ubud|div|2|90|1|15|La capitale del benessere.|
+Tanah Lot|Tanah Lot|esc|1|150|1|5|Il tempio sullo scoglio al tramonto.|s
+Tempio di Uluwatu|Uluwatu Temple|esc|1|180|1|3|Sulla scogliera con la danza del fuoco.|s
+Ulun Danu Beratan|Ulun Danu Beratan Temple|esc|1|240|1|5|Il tempio che galleggia sul lago.|m
+Pura Besakih|Besakih Temple|esc|2|240|1|9|Il tempio madre sul vulcano.|
+Porte del Paradiso di Lempuyang|Lempuyang Temple|esc|2|360|1|8|La foto tra le porte con il vulcano.|m
+Alba sul monte Batur|Mount Batur|esc|1|480|2|40|Salita notturna al cratere.|b2
+Cascata Tegenungan|?Tegenungan Waterfall|par|2|75|1|2|La cascata più vicina a Ubud.|
+Seminyak e Canggu|Seminyak|spi|2|210|0|0|Spiagge da surf e beach club.|s
+Nusa Penida|Nusa Penida|esc|1|600|2|50|La scogliera a forma di T-Rex e le mante.|b2
+Waterbom|Waterbom Bali|div|3|300|1|35|Parco acquatico tropicale a Kuta.|
+
+## kualalumpur|Kuala Lumpur|Malesia|3.1390,101.6869|Asia|eu|malesia
+@em|Emergenze 999
+@ap|Aeroporto Internazionale (KUL)|KLIA Ekspres in 28 minuti
+@st|KL Sentral|nodo di treni e metro
+@tip|Usa Grab per i taxi: prezzo fisso e niente contrattazioni.
+Petronas Towers|Petronas Towers|pan|1|75|2|22|Le torri gemelle con lo Skybridge.|b5 c1
+Parco KLCC|KLCC Park|par|1|40|0|0|Le fontane luminose ai piedi delle torri.|s
+Grotte di Batu|Batu Caves|chi|1|120|0|0|La statua d'oro e i 272 gradini colorati.|m
+Piazza Merdeka|Merdeka Square, Kuala Lumpur|pia|1|40|0|0|La piazza dell'indipendenza.|
+Palazzo del Sultano Abdul Samad|Sultan Abdul Samad Building|pal|2|20|0|0|Cupole moresche illuminate di notte.|s
+Chinatown e Petaling Street|Petaling Street|mer|1|75|0|0|Il mercato delle imitazioni e dello street food.|
+Mercato Centrale|Central Market, Kuala Lumpur|mer|2|50|0|0|Artigianato in un edificio Art Déco.|
+Jalan Alor|Jalan Alor|mer|1|75|1|10|La via del cibo notturna.|s
+Tempio Sri Mahamariamman|Sri Mahamariamman Temple, Kuala Lumpur|chi|2|30|0|0|La torre indù coloratissima.|
+Tempio di Thean Hou|Thean Hou Temple|chi|1|45|0|0|Il tempio cinese delle lanterne.|
+Moschea Nazionale|National Mosque of Malaysia|chi|2|35|0|0|Il minareto a razzo. Danno una tunica all'ingresso.|
+Museo d'Arte Islamica|Islamic Arts Museum Malaysia|mus|1|105|1|5|Il più grande del sud-est asiatico.|
+Museo Nazionale|National Museum (Malaysia)|mus|3|75|1|1|La storia della Malesia.|
+KL Tower|Kuala Lumpur Tower|pan|2|60|1|13|La vista con le Petronas davanti.|s
+KL Bird Park|Kuala Lumpur Bird Park|div|2|120|1|18|La voliera libera più grande del mondo.|
+Orto Botanico Perdana|Perdana Botanical Gardens|par|3|60|0|0|Il grande parco coloniale.|
+KL Forest Eco Park|Bukit Nanas Forest Reserve|par|3|50|1|9|Passerelle tra gli alberi in centro.|
+Aquaria KLCC|Aquaria KLCC|div|3|90|1|17|Il tunnel con gli squali.|
+Bukit Bintang|Bukit Bintang|qua|1|75|0|0|Centri commerciali e vita notturna.|s
+Little India di Brickfields|Brickfields|qua|3|50|0|0|Sari e curry.|
+Sunway Lagoon|Sunway Lagoon|div|3|330|1|45|Parco acquatico e a tema.|
+Malacca|Malacca City|esc|1|420|0|0|La città coloniale Unesco, due ore di strada.|
+Putrajaya|Putrajaya|esc|3|210|0|0|La capitale amministrativa con la moschea rosa.|
+
+## marrakech|Marrakech|Marocco|31.6295,-7.9811|Africa e Medio Oriente|mar|marrakesh;marocco;morocco
+@em|Polizia 19 · Ambulanza 15
+@ap|Aeroporto di Menara (RAK)|taxi per la Medina in 15 minuti
+@st|Stazione di Marrakech|treni per Casablanca e Fès
+@tip|Nei souk si contratta sempre: parti da metà del prezzo.
+Piazza Jemaa el-Fna|Jemaa el-Fnaa|pia|1|90|0|0|Incantatori, musicisti e banchi di cibo la sera.|s
+Souk della Medina|?Souk Semmarine Marrakech|mer|1|120|0|0|Il labirinto di spezie, lampade e tappeti.|
+Giardino Majorelle e Museo YSL|Majorelle Garden|par|1|105|2|27|Il giardino blu di Yves Saint Laurent.|b7 m
+Palazzo della Bahia|Bahia Palace|pal|1|75|1|9|Cortili e soffitti dipinti.|
+Moschea Koutoubia|Kutubiyya Mosque|chi|1|30|0|0|Il minareto simbolo: si visita solo da fuori.|
+Medersa Ben Youssef|Ben Youssef Madrasa|mon|1|60|1|5|La scuola coranica più bella del Marocco.|
+Tombe Sa'diane|Saadian Tombs|mon|1|40|1|9|La sala delle dodici colonne.|
+Palazzo El Badi|El Badi Palace|pal|2|60|1|9|Le rovine con i nidi delle cicogne.|
+Giardino Segreto|Le Jardin Secret|par|2|45|1|9|Oasi nel cuore dei souk con torre.|
+Museo di Marrakech|Dar Menebhi Palace|mus|2|50|1|7|Un grande lampadario in un palazzo.|
+Museo Dar Si Said|Dar Si Said Museum|mus|3|50|1|3|Tappeti e legni intagliati.|c2
+Maison de la Photographie|?Maison de la Photographie Marrakech|mus|2|50|1|5|Il Marocco di un secolo fa, con terrazza.|
+Museo della Cultura Culinaria|?Moroccan Culinary Arts Museum Marrakech|mus|3|60|1|6|I segreti del tajine.|
+Concerie|?Tanneries Bab Debbagh Marrakech|mon|3|35|0|0|Le vasche dove si lavora la pelle. Diffida delle guide improvvisate.|m
+Mellah e mercato delle spezie|Mellah of Marrakesh|qua|2|50|0|0|Il vecchio quartiere ebraico.|
+Giardini della Menara|Menara gardens|par|3|50|0|0|Il padiglione con l'Atlante sullo sfondo.|s
+Hammam tradizionale|?Les Bains de Marrakech|div|1|105|2|35|Sapone nero e massaggio.|b3
+Corso di cucina|?La Maison Arabe Marrakech|div|2|210|2|55|Tajine e pane fatti da te.|b3
+Gueliz|Gueliz|qua|3|60|0|0|La città nuova con gallerie e caffè.|
+Giro in mongolfiera|?Ciel d'Afrique Marrakech|div|3|240|2|180|L'alba sopra il deserto.|m b7
+Deserto di Agafay|?Agafay Desert Marrakech|esc|1|300|2|45|Cammelli e cena sotto le stelle.|s b2
+Valle dell'Ourika|Ourika River|esc|2|330|1|25|Villaggi berberi e cascate.|
+Cascate di Ouzoud|Ouzoud Falls|esc|2|540|1|25|Le più alte del Marocco.|
+Essaouira|Essaouira|esc|1|540|0|0|La città bianca e blu sull'oceano.|
+Terrazza del Café de France|?Café de France Marrakech|pan|1|45|1|4|La piazza che si accende vista dall'alto.|s
+
+## cairo|Il Cairo|Egitto|30.0444,31.2357|Africa e Medio Oriente|eg|cairo;egitto;giza
+@em|Polizia 122 · Ambulanza 123 · Polizia turistica 126
+@ap|Aeroporto Internazionale del Cairo (CAI)|Uber o taxi, circa un'ora
+@st|Stazione Ramses|treni per Alessandria e Luxor
+@tip|Molti siti accettano solo carte: tieni contanti piccoli per le mance.
+Piramidi di Giza|Giza pyramid complex|mon|1|180|1|13|L'unica meraviglia del mondo antico rimasta.|m
+La Sfinge|Great Sphinx of Giza|mon|1|30|1|0|Inclusa nel biglietto delle piramidi.|
+Grand Egyptian Museum|Grand Egyptian Museum|mus|1|210|2|27|Il tesoro di Tutankhamon accanto alle piramidi.|b3
+Museo Egizio di piazza Tahrir|Egyptian Museum|mus|1|150|1|11|Il museo storico con centomila reperti.|
+Museo della Civiltà Egizia|National Museum of Egyptian Civilization|mus|1|105|1|11|La sala delle mummie reali.|
+Khan el-Khalili|Khan el-Khalili|mer|1|90|0|0|Il bazar del Trecento, con il Caffè El Fishawy.|s
+Cittadella e Moschea di Muhammad Ali|Cairo Citadel|pal|1|105|1|11|La moschea d'alabastro che domina la città.|
+Via al-Muizz|Muizz Street|pia|1|75|1|4|Il museo all'aperto di architettura islamica.|s
+Moschea del Sultano Hassan|Mosque-Madrasa of Sultan Hassan|chi|2|50|1|4|Capolavoro mamelucco.|
+Moschea di Ibn Tulun|Mosque of Ibn Tulun|chi|2|40|0|0|La più antica rimasta intatta.|
+Moschea di al-Azhar|Al-Azhar Mosque|chi|2|40|0|0|L'università islamica millenaria.|
+Cairo Copto e Chiesa Sospesa|Hanging Church|chi|1|75|0|0|Le chiese dove riposò la Sacra Famiglia.|
+Sinagoga Ben Ezra|Ben Ezra Synagogue|chi|3|25|0|0|Nel quartiere copto.|
+Museo Copto|Coptic Museum|mus|3|75|1|5|Icone e tessuti cristiani.|
+Torre del Cairo|Cairo Tower|pan|2|50|1|7|Il tramonto sul Nilo.|s
+Giro in feluca sul Nilo|?Felucca Garden City Cairo|div|1|60|1|10|La vela tradizionale al tramonto.|s
+Parco al-Azhar|Al-Azhar Park|par|2|60|1|1|Giardini e ristoranti con vista.|s
+Zamalek|Zamalek|qua|3|60|0|0|L'isola delle gallerie e dei caffè.|
+Museo d'Arte Islamica|Museum of Islamic Art, Cairo|mus|3|90|1|7|Una delle collezioni più ricche al mondo.|
+Palazzo Baron Empain|Baron Empain Palace|pal|4|60|1|4|Un tempio indù in mezzo alla città.|
+Dervisci al Wekalet el-Ghouri|Wikala of al-Ghuri|div|2|90|1|4|Lo spettacolo della tanoura, in alcune sere.|s
+Saqqara e la piramide a gradoni|Pyramid of Djoser|esc|1|180|1|11|La piramide più antica del mondo.|
+Dahshur|Red Pyramid|esc|2|120|1|4|La piramide rossa in cui si entra senza folla.|
+Alessandria|Alexandria|esc|2|600|1|15|La biblioteca e il mare, due ore e mezza di strada.|
+
+## losangeles|Los Angeles|Stati Uniti|34.0522,-118.2437|America|eu|la;hollywood;los angeles california
+@em|Emergenze 911
+@ap|Aeroporto Internazionale (LAX)|bus FlyAway per Union Station
+@tip|Le distanze sono enormi: raggruppa le zone e calcola bene il traffico.
+Hollywood Walk of Fame|Hollywood Walk of Fame|pia|1|50|0|0|Le stelle e le impronte al Chinese Theatre.|
+Scritta Hollywood|Hollywood Sign|pan|1|105|0|0|I sentieri portano fin sopra le lettere.|m
+Osservatorio Griffith|Griffith Observatory|pan|1|90|0|0|Il tramonto di La La Land. Gratuito.|s c1
+Universal Studios Hollywood|Universal Studios Hollywood|div|1|540|2|120|Parco a tema e set veri del cinema.|b7
+Molo di Santa Monica|Santa Monica Pier|div|1|90|0|0|Il luna park alla fine della Route 66.|s
+Venice Beach|Venice, Los Angeles|spi|1|120|0|0|Skater, palestra all'aperto e canali.|
+Getty Center|Getty Center|mus|1|150|2|0|Van Gogh e giardini in collina. Gratuito, si prenota.|c1 b2
+LACMA e Urban Light|Los Angeles County Museum of Art|mus|1|105|1|26|I duecento lampioni e la grande collezione.|c3
+Museo dell'Academy|Academy Museum of Motion Pictures|mus|1|120|1|23|Il museo degli Oscar.|c2
+The Broad|The Broad|mus|2|90|2|0|Arte pop e stanze degli specchi. Gratuito, si prenota.|c1 b7
+Walt Disney Concert Hall|Walt Disney Concert Hall|mon|2|30|0|0|Le vele d'acciaio di Frank Gehry.|
+Grand Central Market|Grand Central Market|mer|1|60|1|15|Il mercato del cibo dal 1917.|
+Beverly Hills e Rodeo Drive|Rodeo Drive|pia|1|60|0|0|La via del lusso di Pretty Woman.|
+Visita agli studi Warner Bros.|Warner Bros. Studio Tour Hollywood|div|2|195|2|70|I set di Friends e Batman.|b5
+Museo Petersen|Petersen Automotive Museum|mus|3|105|1|21|Le auto del cinema.|
+La Brea Tar Pits|La Brea Tar Pits|mus|3|75|1|18|I mammut nel catrame in piena città.|
+California Science Center|California Science Center|mus|3|120|0|0|Museo della scienza gratuito.|
+El Matador Beach|El Matador State Beach|spi|2|150|1|3|La spiaggia tra le rocce di Malibu.|s
+Mulholland Drive|Mulholland Drive|pan|2|45|0|0|La strada panoramica sulle colline.|s
+The Grove e Farmers Market|Farmers Market (Los Angeles)|mer|2|75|0|0|Banchi storici e negozi.|
+Olvera Street|Olvera Street|qua|3|45|0|0|Dove nacque la città.|
+Partita dei Lakers|Crypto.com Arena|div|2|180|2|110|Basket da ottobre ad aprile.|s b14
+Giardini Huntington|Huntington Library|par|3|150|1|27|Il giardino giapponese e quello dei cactus.|c2
+Disneyland|Disneyland|esc|1|600|2|115|Il primo parco Disney, ad Anaheim.|b14
+
+## sanfrancisco|San Francisco|Stati Uniti|37.7793,-122.4193|America|eu|san fran
+@em|Emergenze 911
+@ap|Aeroporto Internazionale (SFO)|BART per il centro in 30 minuti
+@tip|Vestiti a strati: anche d'estate c'è nebbia. Non lasciare niente in auto.
+Golden Gate Bridge|Golden Gate Bridge|mon|1|90|0|0|Il ponte rosso da attraversare a piedi o in bici.|
+Alcatraz|Alcatraz Island|mus|1|180|2|45|La prigione sull'isola. I posti finiscono presto.|b30
+Fisherman's Wharf e Pier 39|Pier 39|pia|1|90|0|0|I leoni marini e la zuppa nel pane.|
+Cable Car|San Francisco cable car system|div|1|45|1|8|Il tram a fune sulle colline.|
+Lombard Street|Lombard Street (San Francisco)|pia|1|30|0|0|La strada più tortuosa del mondo.|
+Chinatown|Chinatown, San Francisco|qua|1|75|0|0|La più antica d'America.|
+Painted Ladies e Alamo Square|Painted ladies|pan|1|30|0|0|Le case vittoriane colorate.|s
+Golden Gate Park|Golden Gate Park|par|1|105|0|0|Più grande di Central Park, con i bisonti.|
+California Academy of Sciences|California Academy of Sciences|mus|1|180|1|42|Acquario, planetario e foresta tropicale.|
+de Young Museum|De Young Museum|mus|2|90|1|18|Arte americana e torre gratuita.|c1
+SFMOMA|San Francisco Museum of Modern Art|mus|1|120|1|27|Arte moderna su sette piani.|c3
+Exploratorium|Exploratorium|mus|2|150|1|37|Il museo dove si tocca tutto.|c1
+Palace of Fine Arts|Palace of Fine Arts|mon|1|35|0|0|Il tempio romantico sul laghetto.|
+Ferry Building|San Francisco Ferry Building|mer|1|60|0|0|Il mercato gastronomico sul mare.|
+Twin Peaks|Twin Peaks (San Francisco)|pan|1|45|0|0|La vista più ampia della città.|s
+Coit Tower|Coit Tower|pan|2|45|1|9|Murales e panorama su North Beach.|
+North Beach|North Beach, San Francisco|qua|2|60|0|0|Il quartiere italiano della Beat Generation.|
+Haight-Ashbury|Haight-Ashbury|qua|2|60|0|0|La culla degli hippy.|
+Mission District e i murales|Clarion Alley Mural Project|qua|1|75|0|0|Street art e burritos.|
+Castro|Castro District, San Francisco|qua|3|45|0|0|Il quartiere arcobaleno.|
+Baker Beach|Baker Beach|spi|2|75|0|0|La spiaggia con il ponte sullo sfondo.|
+Oracle Park|Oracle Park|div|3|180|2|35|Il baseball dei Giants sulla baia.|b7
+Museo della Cable Car|San Francisco Cable Car Museum|mus|3|35|0|0|I motori che tirano i cavi. Gratuito.|c1
+Sausalito|Sausalito, California|esc|2|210|1|14|Case galleggianti oltre il ponte, in traghetto.|
+Muir Woods|Muir Woods National Monument|esc|1|210|2|14|Le sequoie giganti.|b7
+
+## lasvegas|Las Vegas|Stati Uniti|36.1147,-115.1728|America|eu|vegas
+@em|Emergenze 911
+@ap|Aeroporto Harry Reid (LAS)|taxi per la Strip in 15 minuti
+@tip|Gli hotel aggiungono una «resort fee» al giorno: controllala prima di prenotare.
+Las Vegas Strip|Las Vegas Strip|pia|1|120|0|0|Sette chilometri di luci e hotel a tema.|s
+Fontane del Bellagio|Fountains of Bellagio|div|1|40|0|0|Lo spettacolo d'acqua e musica.|s
+Insegna Welcome to Las Vegas|Welcome to Fabulous Las Vegas sign|mon|1|20|0|0|La foto di rito.|
+Canali del Venetian|The Venetian Las Vegas|div|1|75|1|35|In gondola sotto un cielo dipinto.|
+Sphere|Sphere (venue)|div|1|150|2|100|La sfera con lo schermo più grande del mondo.|b7 s
+Caesars Palace e Forum Shops|Caesars Palace|pal|2|60|0|0|L'antica Roma in versione casinò.|
+High Roller|High Roller (Ferris wheel)|pan|1|45|1|28|La ruota panoramica da 167 metri.|s
+Torre Eiffel del Paris|Paris Las Vegas|pan|2|45|1|25|La torre in miniatura davanti alle fontane.|s
+Fremont Street|Fremont Street Experience|div|1|90|0|0|La vecchia Las Vegas con la volta luminosa.|s
+The STRAT|The Strat|pan|2|75|1|25|La torre più alta con le giostre sul tetto.|
+Vulcano e attrazioni gratuite al Wynn|Wynn Las Vegas|div|3|30|0|0|Il lago dei sogni con spettacolo serale.|s
+Conservatorio del Bellagio|Bellagio (resort)|par|2|30|0|0|I giardini che cambiano a ogni stagione.|
+Spettacolo del Cirque du Soleil|O (Cirque du Soleil)|div|1|110|2|130|Acrobati in una piscina da favola.|s b14
+Museo del Crimine Organizzato|Mob Museum|mus|1|120|1|33|La storia vera dei gangster.|
+Museo del Neon|Neon Museum|mus|1|60|2|25|Il cimitero delle vecchie insegne.|s b5
+Museo dei Test Atomici|National Atomic Testing Museum|mus|3|90|1|27|Quando si guardavano le esplosioni dai tetti.|
+Area15 e Omega Mart|Area15|div|2|120|2|50|Il supermercato surreale immersivo.|b2
+New York-New York e montagne russe|New York-New York Hotel and Casino|div|2|50|1|24|Le montagne russe tra i grattacieli finti.|
+Shark Reef|Shark Reef at Mandalay Bay|div|3|75|1|27|Acquario con tunnel.|
+Springs Preserve|Springs Preserve|par|4|120|1|17|Il deserto e le origini della città.|c2 c3
+Red Rock Canyon|Red Rock Canyon National Conservation Area|esc|1|210|2|18|Rocce rosse a 30 minuti.|m b2
+Diga di Hoover|Hoover Dam|esc|1|210|1|27|Il gigante sul Colorado.|
+Valle del Fuoco|Valley of Fire State Park|esc|1|270|1|14|Paesaggi marziani, a un'ora.|m
+Grand Canyon West|Grand Canyon Skywalk|esc|1|600|2|80|Il canyon con la passerella di vetro, due ore e mezza.|b3
+I buffet dei casinò|?Bacchanal Buffet Las Vegas|mer|2|90|1|80|Centinaia di piatti a volontà al Caesars Palace.|b3
+
+## miami|Miami|Stati Uniti|25.7743,-80.1937|America|eu|miami beach;florida
+@em|Emergenze 911
+@ap|Aeroporto Internazionale (MIA)|Metrorail per il centro
+@tip|Da giugno a novembre è stagione di uragani: controlla le previsioni.
+South Beach|South Beach|spi|1|180|0|0|La spiaggia delle torrette colorate.|
+Ocean Drive e Art Déco|Miami Beach Architectural District|qua|1|75|0|0|Gli hotel pastello degli anni Trenta.|s
+Wynwood Walls|Wynwood Walls|mus|1|75|1|12|Il museo all'aperto della street art.|
+Little Havana e Calle Ocho|Little Havana|qua|1|90|0|0|Caffè cubano, sigari e domino.|
+Vizcaya|Vizcaya Museum and Gardens|pal|1|120|1|25|Villa italiana sul mare.|c2
+Pérez Art Museum|Pérez Art Museum Miami|mus|1|90|1|17|Arte contemporanea e terrazza sulla baia.|c2 c3
+Museo Frost della Scienza|Frost Museum of Science|mus|2|135|1|28|Acquario e planetario.|
+Bayside e crociera nella baia|Bayside Marketplace|div|1|105|1|28|Le ville dei vip viste dal mare.|
+Brickell|Brickell|qua|2|60|0|0|Grattacieli e metropolitana gratuita sopraelevata.|s
+Lincoln Road|Lincoln Road|pia|2|60|0|0|La via pedonale dei negozi.|
+Design District|Miami Design District|qua|2|60|0|0|Moda e installazioni d'arte.|
+Coconut Grove|Coconut Grove|qua|3|60|0|0|Il quartiere verde e bohémien.|
+Venetian Pool|Venetian Pool|div|2|120|1|20|La piscina storica scavata nel corallo.|c1
+Biltmore e Coral Gables|Miami Biltmore Hotel|pal|3|45|0|0|L'hotel della Belle Époque americana.|
+Key Biscayne e Bill Baggs|Bill Baggs Cape Florida State Park|spi|2|210|1|8|Faro e spiaggia tranquilla.|
+South Pointe Park|South Pointe Park|pan|2|45|0|0|Le navi da crociera al tramonto.|s
+Memoriale dell'Olocausto|Holocaust Memorial of the Greater Miami Jewish Federation|mon|3|30|0|0|La grande mano di bronzo.|
+The Bass|Bass Museum|mus|3|60|1|14|Arte contemporanea a Miami Beach.|c1 c2
+Zoo Miami|Zoo Miami|div|4|210|1|23|Il più grande della Florida.|
+Partita dei Miami Heat|Kaseya Center|div|3|165|2|60|Basket NBA sulla baia.|s b7
+Everglades in idroscivolante|Everglades National Park|esc|1|240|2|40|Alligatori tra le erbe alte.|b2 m
+Key West|Key West|esc|2|720|0|0|La casa di Hemingway, quattro ore di strada panoramica.|
+Fort Lauderdale|Fort Lauderdale, Florida|esc|3|240|0|0|La Venezia d'America, 35 minuti di treno.|
+Fairchild Tropical Garden|Fairchild Tropical Botanic Garden|par|3|105|1|23|Palme, orchidee e farfalle.|
+Panino cubano al Versailles|?Versailles Restaurant Miami|mer|1|50|1|13|Il ristorante simbolo della comunità cubana.|
+
+## chicago|Chicago|Stati Uniti|41.8819,-87.6278|America|eu|
+@em|Emergenze 911
+@ap|Aeroporto O'Hare (ORD)|metro blu in 45 minuti
+@ap|Aeroporto Midway (MDW)|metro arancione in 25 minuti
+@tip|La Chicago CityPASS conviene se visiti almeno quattro attrazioni.
+Millennium Park e Cloud Gate|Cloud Gate|par|1|60|0|0|Il fagiolo specchiante.|
+Art Institute|Art Institute of Chicago|mus|1|150|1|30|American Gothic, Van Gogh e Hopper.|c2 c3
+Skydeck della Willis Tower|Willis Tower|pan|1|75|2|33|Il balcone di vetro al 103º piano.|b2
+360 Chicago|875 North Michigan Avenue|pan|1|60|1|28|La vista sul lago, anche inclinati nel vuoto.|s
+Crociera di architettura|Chicago Architecture Center|div|1|90|2|52|I grattacieli raccontati dal fiume, da aprile a novembre.|b3
+Chicago Riverwalk|Chicago Riverwalk|pan|1|60|0|0|La passeggiata lungo il fiume.|s
+Navy Pier|Navy Pier|div|1|90|0|0|Ruota panoramica e fuochi estivi.|
+Magnificent Mile|Magnificent Mile|pia|1|60|0|0|La via dello shopping.|
+Field Museum|Field Museum of Natural History|mus|1|150|1|28|Il T-Rex Sue.|
+Acquario Shedd|Shedd Aquarium|div|1|150|1|37|Beluga e pinguini.|
+Planetario Adler|Adler Planetarium|mus|2|105|1|18|Con la migliore vista dello skyline.|
+Museo della Scienza e dell'Industria|Museum of Science and Industry, Chicago|mus|2|180|1|24|Un sottomarino tedesco vero.|
+Museo d'Arte Contemporanea|Museum of Contemporary Art, Chicago|mus|3|75|1|20|Arte di oggi.|c1
+Zoo di Lincoln Park|Lincoln Park Zoo|div|2|105|0|0|Gratuito, accanto al lago.|
+Wrigley Field|Wrigley Field|div|2|180|2|45|Lo stadio storico dei Cubs.|b7
+Serata blues|?Kingston Mines Chicago|div|1|120|1|18|La musica nata qui.|s
+Pizza deep dish|?Lou Malnati's River North Chicago|mer|1|60|1|20|La pizza alta come una torta.|
+Robie House|Robie House|mon|3|60|2|20|Il capolavoro di Frank Lloyd Wright.|c2 c3 b5
+Chicago Theatre|Chicago Theatre|mon|2|20|0|0|La grande insegna rossa.|s
+Chicago Cultural Center|Chicago Cultural Center|mon|2|40|0|0|La cupola Tiffany più grande del mondo. Gratuito.|
+Pilsen e i murales|Lower West Side, Chicago|qua|3|75|0|0|Il quartiere messicano.|
+Wicker Park|Wicker Park, Chicago|qua|3|60|0|0|Negozi vintage e bar.|
+North Avenue Beach|North Avenue Beach|spi|2|120|0|0|Spiaggia sul lago con i grattacieli dietro.|
+Oak Park e le case di Wright|Frank Lloyd Wright Home and Studio|esc|2|180|2|20|La casa-studio dell'architetto.|b3
+
+## washington|Washington|Stati Uniti|38.8951,-77.0364|America|eu|washington dc;washington d c
+@em|Emergenze 911
+@ap|Aeroporto Reagan (DCA)|metro per il centro in 15 minuti
+@ap|Aeroporto Dulles (IAD)|metro argento in un'ora
+@st|Union Station|treni per New York in 3 ore
+@tip|I musei Smithsonian sono tutti gratuiti.
+Casa Bianca|White House|pal|1|40|0|0|Da fuori; dentro solo con richiesta tramite ambasciata.|
+Campidoglio|United States Capitol|pal|1|90|2|0|Visita guidata gratuita, su prenotazione.|c0 b14
+Lincoln Memorial|Lincoln Memorial|mon|1|45|0|0|La grande statua in fondo alla vasca.|s
+Monumento a Washington|Washington Monument|pan|1|50|2|1|L'obelisco con ascensore.|b14
+Museo dell'Aria e dello Spazio|National Air and Space Museum|mus|1|150|2|0|L'Apollo 11 e i fratelli Wright. Gratuito, si prenota.|b7
+Museo di Storia Naturale|National Museum of Natural History|mus|1|120|0|0|Il diamante Hope e i dinosauri.|
+Museo di Storia Americana|National Museum of American History|mus|2|120|0|0|Le scarpette rosse di Dorothy.|
+Galleria Nazionale d'Arte|National Gallery of Art|mus|1|135|0|0|L'unico Leonardo delle Americhe.|
+Museo Afroamericano|National Museum of African American History and Culture|mus|1|150|2|0|Gratuito, si prenota con largo anticipo.|b30
+Memoriale dei Veterani del Vietnam|Vietnam Veterans Memorial|mon|1|25|0|0|Il muro nero con i nomi.|
+Memoriale di Martin Luther King|Martin Luther King Jr. Memorial|mon|1|25|0|0|Sulle rive del Tidal Basin.|
+Jefferson Memorial e Tidal Basin|Jefferson Memorial|mon|1|50|0|0|I ciliegi in fiore a fine marzo.|s
+Museo dell'Olocausto|United States Holocaust Memorial Museum|mus|1|150|2|1|Ingresso a orario.|b7
+Biblioteca del Congresso|Library of Congress|mon|2|60|2|0|La sala di lettura più bella d'America.|c0 c1 b7
+Archivi Nazionali|National Archives Building|mus|2|60|0|0|La Dichiarazione d'Indipendenza originale.|
+Cimitero di Arlington|Arlington National Cemetery|mon|1|105|0|0|La tomba di Kennedy e il cambio della guardia.|
+Georgetown|Georgetown (Washington, D.C.)|qua|1|90|0|0|Case di mattoni e cupcake sul canale.|
+Museo delle Spie|International Spy Museum|mus|2|120|1|27|Gadget veri e missioni da provare.|
+The Wharf|The Wharf (Washington, D.C.)|qua|3|60|0|0|Il lungofiume dei ristoranti.|s
+Union Market|Union Market|mer|3|60|0|0|Il mercato del cibo alla moda.|
+Cattedrale Nazionale|Washington National Cathedral|chi|2|60|1|14|Ha un doccione con la faccia di Darth Vader.|
+Zoo Nazionale|National Zoological Park (United States)|div|2|150|2|0|I panda giganti. Gratuito, si prenota.|b5
+Kennedy Center|John F. Kennedy Center for the Performing Arts|div|3|120|1|30|Concerti e terrazza sul Potomac.|s
+Mount Vernon|Mount Vernon|esc|2|210|1|26|La casa di George Washington.|
+Alexandria|Old Town Alexandria|esc|3|150|0|0|Il borgo coloniale sul fiume.|
+National Mall|National Mall|par|1|60|0|0|Il grande prato tra il Campidoglio e Lincoln.|
+
+## cittadelmessico|Città del Messico|Messico|19.4326,-99.1332|America|eu|mexico city;messico;ciudad de mexico;cdmx
+@em|Emergenze 911
+@ap|Aeroporto Benito Juárez (MEX)|taxi autorizzati o Uber
+@tip|La città è a 2240 metri: il primo giorno vai piano e bevi molto.
+Zócalo|Zócalo|pia|1|45|0|0|Una delle piazze più grandi del mondo.|
+Cattedrale Metropolitana|Mexico City Metropolitan Cathedral|chi|1|45|0|0|La più antica e grande d'America Latina.|
+Templo Mayor|Templo Mayor|mon|1|90|1|5|Il cuore dell'impero azteco.|c1
+Palazzo di Belle Arti|Palacio de Bellas Artes|pal|1|75|1|5|I murales di Rivera sotto la cupola arancione.|c1
+Palazzo Nazionale|National Palace (Mexico)|pal|2|60|2|0|La storia del Messico dipinta da Rivera. Accesso limitato.|c1 b7
+Museo Nazionale di Antropologia|National Museum of Anthropology (Mexico)|mus|1|180|1|5|La Pietra del Sole e tutte le civiltà precolombiane.|c1
+Casa Azul, Museo Frida Kahlo|Frida Kahlo Museum|mus|1|90|2|17|La casa blu dell'artista.|c1 b21
+Coyoacán|Coyoacán|qua|1|90|0|0|Piazzette e mercato nel quartiere coloniale.|
+Castello di Chapultepec|Chapultepec Castle|pal|1|105|1|5|L'unico castello reale delle Americhe.|c1
+Bosco di Chapultepec|Chapultepec|par|1|75|0|0|Il polmone verde della città.|c1
+Angelo dell'Indipendenza e Reforma|Angel of Independence|mon|1|30|0|0|La colonna dorata sul grande viale.|
+Torre Latinoamericana|Torre Latinoamericana|pan|2|50|1|10|La vista sul centro storico.|s
+Xochimilco in trajinera|Xochimilco|div|1|180|1|20|Barche colorate e mariachi sui canali.|
+Lucha Libre all'Arena México|Arena México|div|1|150|2|18|Il wrestling mascherato, di solito martedì, venerdì e domenica.|s b2
+Basilica di Guadalupe|Basilica of Our Lady of Guadalupe|chi|1|90|0|0|Il santuario mariano più visitato del mondo.|
+Museo Soumaya|Museo Soumaya|mus|2|90|0|0|Rodin e Dalí nell'edificio argentato. Gratuito.|
+Roma e Condesa|Colonia Roma|qua|1|90|0|0|Viali alberati, caffè e ristoranti.|
+Mercado de San Juan|Mercado de San Juan, Mexico City|mer|3|50|0|0|Formaggi, insetti e cibi rari.|
+Mercato La Ciudadela|Mercado de Artesanías La Ciudadela|mer|2|50|0|0|L'artigianato di tutto il paese.|
+Piazza Garibaldi|Plaza Garibaldi|div|3|60|0|0|La piazza dei mariachi. Meglio in taxi la sera.|s
+Casa Luis Barragán|Luis Barragán House and Studio|mon|3|60|2|22|Colori e luce del grande architetto, Unesco.|b21
+Casa dei Tiles|Casa de los Azulejos|pal|2|35|0|0|La colazione nel palazzo di maioliche.|m
+Museo Leon Trotsky|Leon Trotsky Museum, Mexico City|mus|3|50|1|4|La casa dove fu assassinato.|c1
+Teotihuacán|Teotihuacan|esc|1|300|1|6|Le piramidi del Sole e della Luna.|m
+Puebla|Puebla (city)|esc|2|480|0|0|Maioliche, mole e la cappella del Rosario, due ore di bus.|
+
+## rio|Rio de Janeiro|Brasile|-22.9519,-43.1900|America|eu|rio;rio de janeiro;brasile
+@em|Polizia 190 · Ambulanza 192
+@ap|Aeroporto Galeão (GIG)|taxi o Uber in 40 minuti
+@tip|Lascia gioielli e telefono costoso in hotel, e la sera spostati in taxi.
+Cristo Redentore|Christ the Redeemer (statue)|mon|1|135|2|20|Il simbolo del Brasile, con il trenino del Corcovado.|b2 m
+Pan di Zucchero|Sugarloaf Mountain|pan|1|135|1|33|Due funivie e il tramonto sulla baia.|s
+Copacabana|Copacabana, Rio de Janeiro|spi|1|150|0|0|Quattro chilometri di sabbia e mosaici.|
+Ipanema|Ipanema|spi|1|150|0|0|La spiaggia della canzone.|s
+Arpoador|Arpoador|pan|1|50|0|0|La roccia dove si applaude il tramonto.|s
+Escadaria Selarón|Escadaria Selarón|mon|1|35|0|0|La scalinata di maioliche da tutto il mondo.|m
+Santa Teresa e il tram|Santa Teresa Tram|qua|1|90|1|4|Il tram giallo sugli archi.|
+Lapa di notte|Lapa, Rio de Janeiro|div|1|120|1|10|Samba dal vivo sotto gli archi.|s
+Orto Botanico|Rio de Janeiro Botanical Garden|par|1|105|1|13|Il viale delle palme imperiali.|
+Parco Lage|Parque Lage|par|2|60|0|0|La villa con piscina sotto il Corcovado.|
+Maracanã|Maracanã Stadium|div|1|90|1|14|Il tempio del calcio.|
+Museo del Domani|Museum of Tomorrow|mus|1|105|1|6|La nave bianca di Calatrava.|c3
+Museo d'Arte di Rio|Rio Art Museum|mus|3|75|1|4|Con terrazza sul porto.|c3
+Boulevard Olímpico e murale Etnias|?Mural Etnias Rio de Janeiro|pia|2|45|0|0|Uno dei murales più grandi del mondo.|
+Biblioteca Reale Portoghese|Royal Portuguese Cabinet of Reading|mon|1|35|0|0|La biblioteca più bella del Brasile.|c0 c6
+Confeitaria Colombo|Confeitaria Colombo|mer|1|45|1|10|Il caffè degli specchi dal 1894.|c0
+Teatro Municipale|Theatro Municipal (Rio de Janeiro)|div|3|60|1|5|La piccola Opéra di Rio.|c0 c1
+Cattedrale Metropolitana|Cathedral of Saint Sebastian, Rio de Janeiro|chi|2|25|0|0|Il cono di cemento con le vetrate.|
+Foresta della Tijuca|Tijuca National Park|par|2|180|0|0|Cascate e tucani in città.|m
+Scuola di samba|Sambadrome Marquês de Sapucaí|div|2|90|1|12|I costumi del Carnevale da provare.|
+Laguna Rodrigo de Freitas|Rodrigo de Freitas Lagoon|par|2|60|0|0|In bici intorno al lago.|s
+Fiera hippie di Ipanema|?Feira Hippie de Ipanema|mer|3|60|0|0|Artigianato, solo la domenica.|c1 c2 c3 c4 c5 c6
+AquaRio|AquaRio|div|3|90|1|25|Il più grande acquario marino del Sudamerica.|
+Volo in deltaplano|?Pedra Bonita Rio de Janeiro|div|2|120|2|130|Dalla montagna alla spiaggia di São Conrado.|b2
+Niterói e il museo di Niemeyer|Niterói Contemporary Art Museum|esc|2|180|1|4|Il disco volante oltre la baia.|c1
+Petrópolis|Petrópolis|esc|3|360|1|3|La residenza estiva dell'imperatore.|c1
+
+## buenosaires|Buenos Aires|Argentina|-34.6037,-58.3816|America|eu|argentina
+@em|Emergenze 911 · Ambulanza 107
+@ap|Aeroporto di Ezeiza (EZE)|bus Tienda León o taxi, un'ora
+@ap|Aeroporto Jorge Newbery (AEP)|per i voli interni
+@tip|Si cena tardi, dopo le 21. I prezzi cambiano spesso: verificali sul posto.
+Plaza de Mayo e Casa Rosada|Casa Rosada|pia|1|60|0|0|Il balcone di Evita.|
+Cimitero della Recoleta|La Recoleta Cemetery|mon|1|75|1|15|Le statue e la tomba di Evita.|
+Caminito e La Boca|Caminito|qua|1|75|0|0|Le case colorate del tango. Resta nelle vie turistiche.|m
+San Telmo e la sua fiera|San Telmo, Buenos Aires|mer|1|105|0|0|La domenica un chilometro di antiquariato.|
+Teatro Colón|Teatro Colón|div|1|60|2|25|Uno dei teatri con l'acustica migliore del mondo.|b3
+Obelisco e Avenida 9 de Julio|Obelisco de Buenos Aires|mon|1|20|0|0|La via più larga del mondo.|
+Spettacolo di tango|?El Viejo Almacén Buenos Aires|div|1|120|2|65|Cena e ballerini in un locale storico.|s b3
+Milonga|?Salón Canning Buenos Aires|div|2|120|1|8|Dove ballano gli argentini.|s
+Palermo|Palermo, Buenos Aires|qua|1|105|0|0|Murales, negozi e ristoranti.|s
+Boschi di Palermo e Roseto|Parque Tres de Febrero|par|1|75|0|0|Laghetti e diciottomila rose.|
+Giardino Giapponese|Buenos Aires Japanese Gardens|par|2|50|1|5|Uno dei più grandi fuori dal Giappone.|
+MALBA|Latin American Art Museum of Buenos Aires|mus|1|90|1|9|Frida Kahlo e l'arte latinoamericana.|c2
+Museo Nazionale di Belle Arti|Museo Nacional de Bellas Artes (Buenos Aires)|mus|1|90|0|0|Da Rembrandt a Van Gogh.|c1
+Museo Evita|Evita Museum|mus|3|60|1|6|La vita della primera dama.|c1
+El Ateneo Grand Splendid|El Ateneo Grand Splendid|mon|1|40|0|0|La libreria dentro un teatro.|
+Caffè Tortoni|Café Tortoni|mer|1|45|1|8|Il caffè dei poeti, dal 1858.|
+La Bombonera e Museo del Boca|La Bombonera|div|1|75|1|18|Lo stadio di Maradona.|
+Puerto Madero e Ponte della Donna|Puente de la Mujer|pan|2|60|0|0|I moli rinnovati e il ponte di Calatrava.|s
+Cattedrale Metropolitana|Buenos Aires Metropolitan Cathedral|chi|2|30|0|0|La chiesa di papa Francesco.|
+Palazzo Barolo|Palacio Barolo|pal|2|75|2|18|Il grattacielo ispirato alla Divina Commedia.|b3
+Floralis Genérica|Floralis Genérica|mon|2|20|0|0|Il fiore d'acciaio che si apre con il sole.|
+Cena in parrilla|?Parrilla Don Julio Buenos Aires|mer|1|90|2|45|La carne alla brace più famosa.|s b14
+Tigre e il Delta|Tigre, Buenos Aires|esc|1|300|1|15|In barca tra i canali del Paraná.|
+Colonia del Sacramento|Colonia del Sacramento|esc|2|600|2|70|Il borgo portoghese in Uruguay, in traghetto.|b3
+
+## avana|L'Avana|Cuba|23.1367,-82.3589|America|cub|havana;la habana;avana;cuba
+@em|Polizia 106 · Ambulanza 104
+@ap|Aeroporto José Martí (HAV)|taxi per il centro in 30 minuti
+@tip|Porta euro in contanti: carte e internet funzionano poco. Servono visto turistico e assicurazione.
+Plaza de la Catedral|Plaza de la Catedral|pia|1|40|0|0|La piazza barocca più elegante.|
+Plaza Vieja|Plaza Vieja, Havana|pia|1|45|0|0|Palazzi colorati e birrificio.|s
+Plaza de Armas|Plaza de Armas, Havana|pia|1|30|0|0|Dove nacque la città.|
+Castello della Real Fuerza|Castillo de la Real Fuerza|pal|2|50|1|4|Galeoni e tesori sommersi.|c1
+Calle Obispo|?Calle Obispo La Habana|pia|1|45|0|0|La via della musica dal vivo.|
+Capitolio|El Capitolio|pal|1|60|1|12|La cupola più alta di Cuba.|
+Giro in auto d'epoca|?Parque Central La Habana|div|1|60|1|40|Un'ora in decappottabile anni Cinquanta.|s
+Malecón|Malecón, Havana|pan|1|60|0|0|Il salotto della città sul mare.|s
+Museo della Rivoluzione|Museum of the Revolution (Cuba)|mus|1|90|1|5|Nel palazzo presidenziale. Verifica se è aperto dopo i lavori.|
+Museo Nazionale di Belle Arti|Museo Nacional de Bellas Artes de La Habana|mus|2|90|1|5|La pittura cubana.|c1 c2
+Gran Teatro|Gran Teatro de La Habana|div|2|90|2|25|La casa del Balletto Nazionale.|s
+Bodeguita del Medio|La Bodeguita del Medio|mer|1|40|1|7|Il mojito di Hemingway.|
+El Floridita|El Floridita|mer|1|40|1|8|La culla del daiquiri.|
+Plaza de la Revolución|Plaza de la Revolución|mon|1|35|0|0|Il volto del Che sulla facciata.|
+Cimitero di Colón|Colon Cemetery, Havana|mon|2|60|1|5|Una città di marmo.|
+Fortezza del Morro|Morro Castle (Havana)|pal|1|60|1|5|Il faro all'ingresso della baia.|s
+La Cabaña e il cannone delle 21|La Cabaña|div|1|90|1|6|La cerimonia con i soldati in costume.|s
+Fusterlandia|Fusterlandia|mon|2|75|0|0|Un intero quartiere di mosaici.|
+Callejón de Hamel|Callejón de Hamel|div|2|50|0|0|Rumba e murales, la domenica a mezzogiorno.|
+Fábrica de Arte Cubano|Fábrica de Arte Cubano|div|1|150|1|5|Musica e mostre in una ex fabbrica, di solito da giovedì a domenica.|s c1 c2 c3
+Museo del Rum|?Museo del Ron Havana Club|mus|2|60|1|9|Con assaggio finale.|
+Casa di Hemingway|Finca Vigía|mus|3|90|1|5|La villa dove scrisse Il vecchio e il mare.|
+Spiagge di Playas del Este|?Santa María del Mar La Habana|spi|2|240|0|0|Sabbia bianca a 25 minuti.|
+Viñales|Viñales|esc|1|660|2|70|La valle del tabacco, a cavallo.|b2
+Varadero|Varadero|esc|2|600|1|25|La spiaggia più famosa, due ore di bus.|
+Parque Almendares|?Parque Almendares La Habana|par|4|45|0|0|Il bosco sul fiume, con liane e giganti verdi.|
+
+## sydney|Sydney|Australia|-33.8688,151.2093|Oceania|eu|australia
+@em|Emergenze 000
+@ap|Aeroporto Kingsford Smith (SYD)|treno per il centro in 13 minuti
+@tip|Sui mezzi basta la carta contactless. Il sole è fortissimo: crema sempre.
+Opera House|Sydney Opera House|mon|1|75|2|28|Le vele bianche sul porto, con visita guidata.|b2
+Harbour Bridge|Sydney Harbour Bridge|pan|1|60|0|0|Si attraversa a piedi o si scala sull'arco.|
+Giardino Botanico Reale|Royal Botanic Garden, Sydney|par|1|75|0|0|La vista da Mrs Macquarie's Chair.|s
+The Rocks|The Rocks, Sydney|qua|1|75|0|0|Il quartiere dei primi coloni.|
+Circular Quay|Circular Quay|pia|1|30|0|0|Da qui partono tutti i traghetti.|
+Bondi Beach|Bondi Beach|spi|1|180|0|0|La spiaggia dei surfisti.|
+Passeggiata Bondi-Coogee|Bondi to Coogee walk|pan|1|150|0|0|Sei chilometri di scogliere.|m
+Manly in traghetto|Manly, New South Wales|spi|1|240|1|12|Mezz'ora nella baia e spiaggia oceanica.|
+Darling Harbour|Darling Harbour|qua|1|75|0|0|Ristoranti e giochi d'acqua.|s
+Sea Life Aquarium|Sea Life Sydney Aquarium|div|2|105|1|30|Il dugongo e gli squali.|
+Zoo di Taronga|Taronga Zoo Sydney|div|1|210|1|31|Koala e giraffe con vista sull'Opera House.|
+Art Gallery of NSW|Art Gallery of New South Wales|mus|1|120|0|0|Arte aborigena e Sydney Modern. Gratuita.|
+Museo Australiano|Australian Museum|mus|2|120|0|0|Dinosauri e culture indigene. Gratuito.|
+Museo d'Arte Contemporanea|Museum of Contemporary Art Australia|mus|2|75|1|12|A Circular Quay, con terrazza.|c2
+Museo Marittimo|Australian National Maritime Museum|mus|3|105|1|15|Un sottomarino e un cacciatorpediniere.|
+Sydney Tower Eye|Sydney Tower|pan|2|60|1|20|La vista a 250 metri.|s
+Queen Victoria Building|Queen Victoria Building|pal|2|40|0|0|La galleria commerciale vittoriana.|
+Hyde Park e Cattedrale di St Mary|St Mary's Cathedral, Sydney|chi|2|45|0|0|Il parco centrale e il gotico australiano.|
+Sydney Fish Market|Sydney Fish Market|mer|1|75|1|18|Ostriche e gamberi sul molo.|m
+Mercati di Paddy's e Chinatown|Paddy's Markets|mer|3|50|0|0|Souvenir e ravioli.|c1 c2
+Surry Hills|Surry Hills|qua|3|60|0|0|Caffè e ristoranti di tendenza.|
+Luna Park|Luna Park Sydney|div|3|120|1|35|Il luna park storico con la faccia gigante.|
+Isola di Cockatoo|Cockatoo Island (New South Wales)|mon|3|120|0|0|Prigione e cantieri navali, Unesco.|
+Watsons Bay e The Gap|Watsons Bay|pan|2|120|0|0|Scogliere e fish and chips.|s
+Blue Mountains|Three Sisters (Australia)|esc|1|480|1|15|Le Tre Sorelle, due ore di treno.|
+Degustazioni in Hunter Valley|Hunter Region|esc|3|540|2|110|Vigneti e canguri, due ore e mezza.|b3

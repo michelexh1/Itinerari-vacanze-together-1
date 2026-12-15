@@ -1,0 +1,647 @@
+## siviglia|Siviglia|Spagna|37.3886,-5.9953|Europa|eu|sevilla;seville
+@em|Emergenze 112
+@ap|Aeroporto di Siviglia (SVQ)|bus EA per il centro
+@st|Stazione Santa Justa|treni veloci per Madrid e Cordova
+@tip|D'estate si superano spesso i 40 gradi: visita al mattino e dopo le 19.
+Real Alcázar|Alcázar of Seville|pal|1|150|2|15.5|Il palazzo moresco con i giardini del Trono di Spade.|b7 m
+Cattedrale e Giralda|Seville Cathedral|chi|1|105|2|13|La chiesa gotica più grande del mondo, con la tomba di Colombo.|b3
+Plaza de España|Plaza de España, Seville|pia|1|50|0|0|La piazza semicircolare con le ceramiche delle province.|
+Barrio de Santa Cruz|Santa Cruz, Seville|qua|1|75|0|0|I vicoli bianchi dell'antico quartiere ebraico.|
+Metropol Parasol (Las Setas)|Metropol Parasol|pan|1|60|1|16|I funghi di legno giganti con passerella panoramica.|s
+Parco di María Luisa|Maria Luisa Park|par|2|60|0|0|Il grande parco con fontane e padiglioni.|
+Torre del Oro|Torre del Oro|mon|2|35|1|3|La torre araba sul Guadalquivir.|
+Triana e il suo mercato|Triana, Seville|qua|1|90|0|0|Il quartiere del flamenco e delle ceramiche.|
+Spettacolo di flamenco|?Casa de la Memoria Sevilla|div|1|75|2|24|Nella città dove il flamenco è nato.|s b3
+Casa de Pilatos|Casa de Pilatos|pal|2|60|1|12|Palazzo con patio e azulejos.|
+Palacio de las Dueñas|Palacio de las Dueñas|pal|3|60|1|12|La casa dei duchi d'Alba, tra limoni e cortili.|
+Archivio delle Indie|General Archive of the Indies|mus|2|40|0|0|I documenti delle scoperte americane. Gratuito.|c1
+Museo di Belle Arti|Museum of Fine Arts of Seville|mus|2|90|1|1.5|Murillo e Zurbarán in un ex convento; gratis per i cittadini UE.|c1
+Plaza de Toros e museo|Plaza de toros de la Real Maestranza de Caballería de Sevilla|mon|3|60|1|10|L'arena storica, con visita al museo.|
+Ospedale dei Venerabili|Hospital de los Venerables|mus|4|50|1|10|Gioiello barocco con opere di Velázquez.|
+Museo del Baile Flamenco|Museo del Baile Flamenco|mus|3|60|1|10|La storia della danza andalusa.|
+Iglesia del Salvador|Church of the Divine Saviour (Seville)|chi|3|30|1|6|Pareti coperte di retabli dorati.|
+Macarena|Basilica of La Macarena|chi|3|35|0|0|La Madonna più amata della Settimana Santa.|
+Isla Mágica|Isla Mágica|div|4|330|1|35|Parco a tema sulle scoperte, aperto da primavera ad autunno.|
+Crociera sul Guadalquivir|?Cruceros Torre del Oro Sevilla|div|3|60|1|19|Un'ora di battello tra i ponti.|
+Tapas in Alameda de Hércules|Alameda de Hércules, Seville|mer|2|75|0|0|La piazza dei locali della sera.|s
+Italica|Italica|esc|3|150|1|1.5|La città romana di Traiano, gratis per i cittadini UE.|c1
+Cordova e la Mezquita|Mosque–Cathedral of Córdoba|esc|1|330|2|13|La foresta di colonne, 45 minuti di treno veloce.|b3
+
+## granada|Granada|Spagna|37.1773,-3.5986|Europa|eu|alhambra
+@em|Emergenze 112
+@ap|Aeroporto Federico García Lorca (GRX)|bus per il centro
+@st|Stazione di Granada|treni per Madrid e Siviglia
+@tip|In molti bar la tapa è gratis con la bevanda.
+Alhambra e Palazzi Nasridi|Alhambra|pal|1|210|2|22|Il palazzo arabo più bello d'Europa. I biglietti finiscono settimane prima.|b30
+Generalife|Generalife|par|1|60|1|0|I giardini dei sultani, inclusi nel biglietto dell'Alhambra.|
+Mirador de San Nicolás|Mirador de San Nicolás|pan|1|40|0|0|L'Alhambra con la Sierra Nevada al tramonto.|s
+Albaicín|Albaicín|qua|1|105|0|0|Il quartiere arabo con le case bianche e i giardini.|
+Cattedrale|Granada Cathedral|chi|1|50|1|7|La prima chiesa rinascimentale di Spagna.|
+Cappella Reale|Royal Chapel of Granada|chi|1|40|1|7|Le tombe di Isabella e Ferdinando.|
+Sacromonte e le grotte|Sacromonte|qua|2|75|0|0|Le case-grotta dei gitani.|
+Flamenco nelle grotte|?Cuevas Los Tarantos Granada|div|1|90|2|30|Zambra gitana in una grotta del Sacromonte.|s b3
+Alcaicería|Alcaicería|mer|2|40|0|0|Il vecchio mercato della seta, oggi bazar.|
+Carrera del Darro|Carrera del Darro|pia|1|30|0|0|La via più romantica, lungo il fiumiciattolo.|
+Bagni arabi El Bañuelo|El Bañuelo|mon|3|25|1|7|Terme dell'XI secolo.|
+Hammam Al Ándalus|?Hammam Al Ándalus Granada|div|2|90|2|50|Bagni arabi da provare davvero, con massaggio.|b7
+Monastero di San Jerónimo|Monastery of Saint Jerome (Granada)|chi|3|45|1|7|Chiostri silenziosi e altare spettacolare.|
+Certosa|Granada Charterhouse|chi|3|50|1|7|Il barocco più esuberante di Spagna.|
+Parco delle Scienze|Parque de las Ciencias (Granada)|mus|3|150|1|7|Museo interattivo con biodomo.|c1
+Huerta de San Vicente|Huerta de San Vicente|mus|4|40|1|3|La casa estiva di Federico García Lorca.|c1
+Palazzo di Carlo V|Palace of Charles V|pal|2|40|0|0|Il cortile rotondo rinascimentale dentro l'Alhambra.|
+Museo dell'Alhambra|Alhambra Museum|mus|3|45|0|0|Ceramiche e oggetti dei sultani.|c1
+Calle Navas e le tapas|?Calle Navas Granada|mer|1|75|1|15|La via dei bar dove si cena di tapas.|s
+Carmen de los Mártires|Carmen de los Mártires|par|3|45|0|0|Giardino romantico con pavoni.|
+San Miguel Alto|?Mirador San Miguel Alto Granada|pan|3|60|0|0|Il belvedere più alto, meno affollato.|s
+Sierra Nevada|Sierra Nevada (Spain)|esc|3|300|0|0|Sci d'inverno e sentieri d'estate, a 45 minuti.|
+
+## valencia|Valencia|Spagna|39.4699,-0.3763|Europa|eu|
+@em|Emergenze 112
+@ap|Aeroporto di Valencia (VLC)|metro linee 3 e 5
+@st|Stazione Joaquín Sorolla|treni veloci per Madrid
+@tip|Il biglietto combinato Hemisfèric, Museo e Oceanogràfic fa risparmiare.
+Città delle Arti e delle Scienze|City of Arts and Sciences|mon|1|90|0|0|Gli edifici futuristi di Calatrava riflessi nell'acqua.|s
+Oceanogràfic|L'Oceanogràfic|div|1|210|2|39|L'acquario più grande d'Europa.|b2
+Museo delle Scienze|Príncipe Felipe Science Museum|mus|2|120|1|9|Museo dove è vietato non toccare.|
+Hemisfèric|L'Hemisfèric|div|3|60|1|9|Cinema a cupola a forma di occhio.|
+Mercato Centrale|Mercado Central, Valencia|mer|1|60|0|0|Mercato Liberty con 250 banchi.|c0 m
+Lonja della Seta|Llotja de la Seda|mon|1|40|1|2|Le colonne a spirale del mercato gotico della seta, Unesco.|
+Cattedrale e Micalet|Valencia Cathedral|chi|1|75|1|9|Qui si custodisce il Santo Graal; torre con 207 gradini.|
+Plaza de la Virgen|Plaza de la Virgen, Valencia|pia|1|30|0|0|La piazza più bella della città.|
+San Nicolás|San Nicolás, Valencia|chi|2|35|1|12|La Cappella Sistina di Valencia.|c1
+Barrio del Carmen|El Carme|qua|1|75|0|0|Murales e locali tra le mura medievali.|s
+Torri di Serranos|Serranos Towers|pan|2|35|1|2|La porta gotica con terrazza.|
+Torri di Quart|Torres de Quart|mon|3|30|1|2|Ci sono ancora i segni delle cannonate.|c1
+Giardini del Turia|Garden of the Turia|par|1|90|0|0|Nove chilometri di parco nel vecchio letto del fiume.|
+Bioparc|Bioparc Valencia|div|2|210|1|29|Zoo senza gabbie visibili, come in Africa.|
+Museo di Belle Arti|Museu de Belles Arts de València|mus|2|90|0|0|Sorolla, Goya e Velázquez. Gratuito.|c1
+Museo Nazionale della Ceramica|Palacio del Marqués de Dos Aguas|mus|2|60|1|3|La facciata di alabastro più barocca di Spagna.|c1
+IVAM|Institut Valencià d'Art Modern|mus|3|75|1|5|Arte moderna.|c1
+Museo Fallero|Fallas Museum|mus|3|45|1|2|Le figure salvate dai roghi delle Fallas.|
+Spiaggia della Malvarrosa|Playa de la Malvarrosa|spi|1|180|0|0|La grande spiaggia urbana, dove nacque la paella sul mare.|
+Cabanyal|Cabanyal-Canyamelar|qua|3|60|0|0|Il quartiere dei pescatori con le case di piastrelle.|
+Horchata da Santa Catalina|?Horchatería Santa Catalina Valencia|mer|2|30|1|5|La bevanda di chufa con i fartons.|
+Stadio Mestalla|Mestalla Stadium|div|4|75|1|14|Lo storico stadio del Valencia.|
+Parco dell'Albufera|Albufera de València|esc|1|210|1|5|La laguna della paella, con giro in barca al tramonto.|s
+
+## maiorca|Maiorca|Spagna|39.5696,2.6502|Europa|maj|mallorca;majorca;palma;palma di maiorca
+@em|Emergenze 112
+@ap|Aeroporto di Palma (PMI)|bus A1 per il centro
+@tip|Per le calette conviene l'auto: prenotala presto per luglio e agosto.
+Cattedrale La Seu|Palma Cathedral|chi|1|60|1|10|La cattedrale sul mare con l'intervento di Gaudí.|c0
+Palazzo dell'Almudaina|Royal Palace of La Almudaina|pal|2|50|1|7|La residenza reale accanto alla cattedrale.|c1
+Centro storico di Palma|?Plaça Major Palma|qua|1|90|0|0|Cortili, vicoli e caffè.|
+Castello di Bellver|Bellver Castle|pal|1|75|1|4|Castello rotondo con vista sulla baia.|c1
+Es Baluard|Es Baluard|mus|2|75|1|6|Arte contemporanea sui bastioni.|c1
+Fondazione Miró|Fundació Pilar i Joan Miró|mus|2|75|1|10|Lo studio dell'artista, com'era.|c1
+Mercat de l'Olivar|Mercat de l'Olivar|mer|2|50|0|0|Il mercato coperto con tapas e ostriche.|c0 m
+Bagni arabi|Banys Àrabs (Palma)|mon|3|25|1|3|Uno dei pochi resti della Palma musulmana.|
+Llotja di Palma|Llotja dels Mercaders (Palma)|mon|3|25|0|0|Capolavoro gotico affacciato sul porto.|
+Ensaïmada da Can Joan de s'Aigo|?Can Joan de s'Aigo Palma|mer|2|30|1|7|La spirale dolce dell'isola, dal 1700.|
+Palma Aquarium|Palma Aquarium|div|3|150|1|28|Acquario con grande vasca degli squali.|
+Cala Major|?Cala Major Palma|spi|3|150|0|0|La spiaggia più vicina alla città.|
+Treno di Sóller|Ferrocarril de Sóller|esc|1|300|1|35|Il trenino di legno tra i monti e il tram fino al mare.|
+Valldemossa|Valldemossa|esc|1|180|1|12|La certosa dove visse Chopin.|
+Deià|Deià|esc|2|120|0|0|Il borgo degli artisti sulla Serra de Tramuntana.|
+Sa Calobra|Sa Calobra|esc|2|240|0|0|La strada a serpentina e la gola sul mare.|
+Cap de Formentor|Cap de Formentor|esc|1|240|0|0|Il faro sulla punta nord. D'estate traffico limitato.|s
+Cala Mondragó|Mondragó Natural Park|esc|2|240|0|0|Spiagge turchesi in un parco naturale.|
+Es Trenc|Es Trenc|esc|1|240|0|0|La spiaggia caraibica di Maiorca.|
+Grotte del Drach|Cuevas del Drach|esc|1|180|2|18|Lago sotterraneo con concerto.|b3
+Alcúdia|Alcúdia|esc|3|210|0|0|Mura medievali e spiaggia lunghissima.|
+Parc de la Mar|Parc de la Mar|par|2|30|0|0|La cattedrale riflessa nell'acqua.|s
+Mirador de Sa Foradada|?Mirador de Sa Foradada|pan|2|60|0|0|La roccia bucata al tramonto.|s
+
+## porto|Porto|Portogallo|41.1496,-8.6109|Europa|eu|oporto
+@em|Emergenze 112
+@ap|Aeroporto Francisco Sá Carneiro (OPO)|metro viola per il centro
+@st|Stazione Campanhã|treni per Lisbona
+@tip|Le salite sono ripide: usa la funicolare dos Guindais e il tram 1.
+Ribeira|Ribeira (Porto)|qua|1|75|0|0|Le case colorate sul Douro, patrimonio Unesco.|s
+Ponte Dom Luís I|Dom Luís I Bridge|pan|1|40|0|0|Il ponte di ferro a due piani.|s
+Cantine del Porto a Vila Nova de Gaia|Vila Nova de Gaia|mer|1|90|2|20|Visita e assaggio nelle storiche cantine.|b2
+Livraria Lello|Livraria Lello|mon|1|45|2|10|Una delle librerie più belle del mondo.|b3 m
+Torre dos Clérigos|Clérigos Church|pan|1|50|1|10|Duecentoventicinque gradini sulla città.|
+Stazione São Bento|São Bento railway station|mon|1|20|0|0|Ventimila azulejos nell'atrio.|
+Cattedrale (Sé)|Porto Cathedral|chi|1|45|1|3|La chiesa fortezza con chiostro di azulejos.|
+Palazzo della Borsa|Palácio da Bolsa|pal|1|50|2|14|Il salone arabo, con visita guidata.|b2
+Chiesa di São Francisco|Church of São Francisco (Porto)|chi|2|40|1|11|Interno coperto d'oro e catacombe.|
+Mercato do Bolhão|Bolhão Market|mer|1|50|0|0|Il mercato storico restaurato.|c0
+Rua Santa Catarina e Café Majestic|Majestic Café|pia|2|50|0|0|La via dei negozi e il caffè Belle Époque.|
+Cappella delle Anime|Chapel of Souls|chi|2|15|0|0|La facciata blu più fotografata.|
+Igreja do Carmo|Igreja do Carmo (Porto)|chi|2|30|1|7|Azulejos giganti e la casa più stretta della città.|
+Serralves|Serralves|mus|1|150|1|24|Museo, villa Art Déco e parco con passerella tra gli alberi.|
+Giardini del Palazzo di Cristallo|Jardins do Palácio de Cristal|par|1|60|0|0|Pavoni e belvedere sul Douro.|
+Crociera dei sei ponti|?Cais da Ribeira Porto|div|1|50|1|18|Un'ora sul Douro in battello tradizionale.|
+WOW Porto|World of Wine|mus|3|120|1|25|Musei del vino, del cioccolato e del sughero.|
+Museo Soares dos Reis|Soares dos Reis National Museum|mus|3|75|1|10|La prima collezione d'arte pubblica del Portogallo.|c1
+Casa da Música|Casa da Música|mon|3|60|1|12|L'auditorium a forma di diamante di Koolhaas.|
+Estádio do Dragão|Estádio do Dragão|div|3|90|1|18|Stadio e museo del Porto.|
+Francesinha|?Café Santiago Porto|mer|2|50|1|14|Il panino gigante con formaggio fuso e salsa.|
+Foz do Douro|Foz do Douro|spi|2|105|0|0|Dove il fiume incontra l'oceano; si arriva con il tram 1.|s
+Valle del Douro|Douro DOC|esc|1|420|2|75|I vigneti a terrazze, in treno o in barca.|b3
+Braga e Guimarães|Bom Jesus do Monte|esc|2|330|0|0|La scalinata barocca e la culla del Portogallo.|
+
+## atene|Atene|Grecia|37.9755,23.7348|Europa|eu|athens;athina
+@em|Emergenze 112
+@ap|Aeroporto Eleftherios Venizelos (ATH)|metro 3 per Syntagma in 40 minuti
+@st|Porto del Pireo|traghetti per le isole
+@tip|Compra online il biglietto dell'Acropoli con orario: in estate gli ingressi sono limitati.
+Acropoli e Partenone|Parthenon|mon|1|150|2|30|Il simbolo della Grecia antica.|b7 m
+Museo dell'Acropoli|Acropolis Museum|mus|1|120|1|20|Le sculture del Partenone con vista sul tempio.|
+Agorà antica e Tempio di Efesto|Ancient Agora of Athens|mon|1|90|1|10|Dove passeggiava Socrate.|
+Plaka|Plaka|qua|1|75|0|0|Il quartiere vecchio ai piedi dell'Acropoli.|
+Anafiotika|Anafiotika|qua|2|30|0|0|Un angolo di isola greca nel centro di Atene.|
+Monastiraki e il mercatino|Monastiraki|mer|1|60|0|0|Bancarelle, souvlaki e vista sull'Acropoli.|
+Monte Licabetto|Mount Lycabettus|pan|1|75|0|0|Il punto più alto della città, anche in funicolare.|s
+Museo Archeologico Nazionale|National Archaeological Museum, Athens|mus|1|150|1|12|La maschera di Agamennone e il Poseidone.|
+Piazza Syntagma e cambio della guardia|Syntagma Square|pia|1|30|0|0|Gli euzoni con le pantofole, ogni ora.|
+Tempio di Zeus Olimpio|Temple of Olympian Zeus, Athens|mon|2|35|1|20|Le colonne del tempio più grande di Grecia.|
+Stadio Panathinaiko|Panathenaic Stadium|mon|2|45|1|12|Lo stadio di marmo delle prime Olimpiadi moderne.|
+Areopago|Areopagus|pan|1|25|0|0|La roccia panoramica sotto l'Acropoli.|s
+Collina di Filopappo|Philopappos Monument|pan|2|60|0|0|La foto migliore del Partenone.|s
+Biblioteca di Adriano|Hadrian's Library|mon|3|30|1|10|Resti romani accanto a Monastiraki.|
+Agorà romana e Torre dei Venti|Roman Agora (Athens)|mon|3|35|1|10|L'orologio ad acqua più antico.|
+Museo Benaki|Benaki Museum|mus|2|90|1|12|La cultura greca dalle origini a oggi.|c1 c2
+Museo d'Arte Cicladica|Museum of Cycladic Art|mus|2|75|1|12|Le statuette bianche che ispirarono Picasso.|c2
+Giardino Nazionale|National Garden, Athens|par|3|45|0|0|L'oasi verde dietro il Parlamento.|
+Mercato Centrale di Varvakios|Varvakios Agora|mer|2|45|0|0|Carne, pesce e spezie.|c0 m
+Psyrri|Psyri|qua|2|75|0|0|Taverne, musica e street art.|s
+Centro culturale Stavros Niarchos|Stavros Niarchos Foundation Cultural Center|par|3|90|0|0|Parco e terrazza di Renzo Piano sul mare.|
+Spettacolo all'Odeo di Erode Attico|Odeon of Herodes Atticus|div|3|150|2|40|Concerti estivi sotto l'Acropoli.|s b14
+Riviera di Vouliagmeni|Vouliagmeni|spi|3|210|0|0|Spiagge e lago termale.|
+Tempio di Poseidone a Capo Sunio|Temple of Poseidon, Sounion|esc|1|270|1|20|Il tramonto più famoso della Grecia.|s
+Delfi|Delphi|esc|2|480|1|20|Il santuario dell'oracolo, due ore e mezza di strada.|
+Egina|Aegina|esc|3|330|0|0|L'isola dei pistacchi, 40 minuti di aliscafo.|
+
+## santorini|Santorini|Grecia|36.4166,25.4320|Europa|san|thira;fira;oia
+@em|Emergenze 112
+@ap|Aeroporto di Santorini (JTR)|bus e taxi per Fira
+@st|Porto di Athinios|traghetti dal Pireo
+@tip|A Oia per il tramonto arriva almeno un'ora prima, oppure guardalo da Imerovigli.
+Oia|Oia, Greece|qua|1|150|0|0|Le cupole blu e le case bianche sulla caldera.|s
+Castello di Oia|?Oia Castle Santorini|pan|1|45|0|0|Il punto del tramonto più famoso.|s
+Fira|Fira|qua|1|105|0|0|Il capoluogo con le terrazze sul vulcano.|
+Sentiero Fira-Oia|?Imerovigli Santorini|par|1|210|0|0|Dieci chilometri sul bordo della caldera.|m
+Imerovigli e Skaros|Skaros (Santorini)|pan|2|75|0|0|La roccia con i resti del castello veneziano.|s
+Akrotiri|Akrotiri (prehistoric city)|mon|1|75|1|20|La Pompei dell'età del bronzo.|
+Museo della Preistoria|Museum of Prehistoric Thera|mus|1|60|1|10|Gli affreschi di Akrotiri.|c2
+Museo Archeologico|Archaeological Museum of Thera|mus|3|40|1|5|Reperti dell'antica Thera. Verifica se è aperto.|c2
+Spiaggia Rossa|?Red Beach Akrotiri Santorini|spi|1|90|0|0|Rocce vulcaniche rosse a picco sul mare.|
+Spiaggia di Perissa|Perissa|spi|2|180|0|0|Sabbia nera e taverne.|
+Spiaggia di Kamari|Kamari, Santorini|spi|2|180|0|0|La spiaggia nera più attrezzata.|
+Antica Thera|Ancient Thera|mon|2|105|1|10|La città greca in cima al monte.|c2 m
+Pyrgos|Pyrgos Kallistis|qua|2|75|0|0|Il borgo medievale tranquillo nell'interno.|
+Megalochori|Megalochori|qua|3|60|0|0|Cortili e cantine.|
+Degustazione di vini|?Santo Wines Santorini|mer|1|75|1|30|L'Assyrtiko con vista sulla caldera.|s
+Gita in barca al vulcano|Nea Kameni|div|1|210|2|35|Il cratere e le sorgenti calde.|b2
+Baia di Ammoudi|?Ammoudi Bay Oia|mer|1|75|0|0|Polpo alla griglia sul porticciolo sotto Oia.|s
+Faro di Akrotiri|Akrotiri Lighthouse|pan|2|45|0|0|Tramonto senza folla.|s
+Profitis Ilias|Profitis Ilias (Santorini)|pan|3|40|0|0|Il punto più alto dell'isola.|
+Vlychada|?Vlychada Beach Santorini|spi|3|105|0|0|Pareti scolpite dal vento come sulla luna.|
+
+## budapest|Budapest|Ungheria|47.4979,19.0402|Europa|eu|
+@em|Emergenze 112
+@ap|Aeroporto Ferenc Liszt (BUD)|bus 100E per il centro
+@st|Stazione Keleti|treni per Vienna e Praga
+@tip|Si paga in fiorini: usa la carta ed evita i cambi in aeroporto.
+Parlamento|Hungarian Parliament Building|pal|1|60|2|18|Il palazzo neogotico sul Danubio. Visita guidata.|b7
+Bastione dei Pescatori|Fisherman's Bastion|pan|1|40|1|3|Torrette bianche con la vista sul Parlamento.|m
+Castello di Buda|Buda Castle|pal|1|90|0|0|Cortili e panorami sulla collina.|
+Chiesa di Mattia|Matthias Church|chi|1|45|1|8|Tetto di maioliche colorate e interni dipinti.|
+Ponte delle Catene|Széchenyi Chain Bridge|mon|1|20|0|0|Il primo ponte tra Buda e Pest.|s
+Terme Széchenyi|Széchenyi thermal bath|div|1|180|2|32|Le piscine calde all'aperto nel palazzo giallo.|b2
+Terme Gellért|Gellért Baths|div|2|30|0|0|Le terme Art Nouveau. Chiuse per restauro: si vedono da fuori.|x
+Terme Rudas|Rudas Baths|div|2|150|1|30|Vasca turca del Cinquecento e piscina sul tetto.|s
+Basilica di Santo Stefano|St. Stephen's Basilica|chi|1|60|1|6|La cupola panoramica e la mano del re santo.|
+Viale Andrássy e Opera|Hungarian State Opera|pal|1|60|1|24|La visita guidata nel teatro d'oro.|
+Piazza degli Eroi|Heroes' Square (Budapest)|pia|1|30|0|0|I grandi personaggi della storia ungherese.|
+Castello Vajdahunyad|Vajdahunyad Castle|pal|2|45|0|0|Castello da fiaba nel parco.|
+Grande Sinagoga|Dohány Street Synagogue|chi|1|75|1|27|La più grande d'Europa, con il memoriale.|c6
+Scarpe sulla riva del Danubio|Shoes on the Danube Bank|mon|1|20|0|0|Il memoriale delle vittime ebree.|
+Mercato Centrale|Great Market Hall (Budapest)|mer|1|60|0|0|Paprika, salumi e langos.|c0
+Ruin bar Szimpla Kert|Szimpla Kert|div|1|90|0|0|Il bar nel palazzo in rovina più famoso.|s
+Collina Gellért|Gellért Hill|pan|1|75|0|0|Il panorama su tutta la città.|s
+Museo Nazionale Ungherese|Hungarian National Museum|mus|3|90|1|9|La storia del paese.|c1
+Galleria Nazionale|Hungarian National Gallery|mus|2|90|1|13|Pittura ungherese nel castello.|c1
+Museo di Belle Arti|Museum of Fine Arts (Budapest)|mus|2|105|1|14|Raffaello, El Greco e gli egizi.|c1
+Casa del Terrore|House of Terror|mus|2|90|1|11|La storia delle due dittature.|c1
+Ospedale nella Roccia|Hospital in the Rock|mus|3|60|1|24|Ospedale e rifugio segreto sotto il castello.|
+Isola Margherita|Margaret Island|par|2|90|0|0|Il parco in mezzo al Danubio.|
+Crociera serale sul Danubio|?Vigadó tér hajóállomás Budapest|div|1|70|2|18|Parlamento e ponti illuminati.|s b1
+Memento Park|Memento Park|mon|4|105|1|9|Le statue comuniste fuori città.|
+Café New York|New York Café (Budapest)|mer|2|60|1|20|Il caffè più sontuoso del mondo.|
+Szentendre|Szentendre|esc|3|210|0|0|Borgo degli artisti sul fiume, 40 minuti di treno.|
+
+## cracovia|Cracovia|Polonia|50.0614,19.9366|Europa|eu|krakow;cracow
+@em|Emergenze 112
+@ap|Aeroporto Giovanni Paolo II (KRK)|treno per il centro in 20 minuti
+@st|Stazione Kraków Główny|accanto al centro storico
+@tip|Per Auschwitz prenota la visita guidata con settimane di anticipo.
+Piazza del Mercato|Main Square, Kraków|pia|1|45|0|0|La piazza medievale più grande d'Europa.|
+Mercato dei Tessuti (Sukiennice)|Kraków Cloth Hall|mer|1|40|0|0|Artigianato e ambra al piano terra, museo sopra.|
+Basilica di Santa Maria|St. Mary's Basilica, Kraków|chi|1|50|1|4|L'altare di legno e la tromba che suona ogni ora.|
+Castello del Wawel|Wawel Castle|pal|1|150|2|20|La residenza dei re di Polonia.|b3
+Cattedrale del Wawel|Wawel Cathedral|chi|1|60|1|6|Le tombe dei re e la campana di Sigismondo.|
+Kazimierz|Kazimierz|qua|1|105|0|0|Il quartiere ebraico, oggi pieno di caffè.|
+Fabbrica di Schindler|Oskar Schindler's Enamel Factory|mus|1|105|2|9|Cracovia sotto l'occupazione nazista.|b7
+Barbacane e Porta di San Floriano|Kraków Barbican|mon|2|25|1|4|Le fortificazioni medievali.|
+Sinagoga Remuh|Remah Synagogue|chi|3|35|1|4|Con l'antico cimitero ebraico.|c6
+Sinagoga Vecchia|Old Synagogue (Kraków)|mus|3|40|1|5|Museo della vita ebraica.|
+Dama con l'ermellino al Museo Czartoryski|Czartoryski Museum|mus|1|75|1|15|Il capolavoro di Leonardo.|c1
+Rynek sotterraneo|Rynek Underground|mus|2|75|2|10|La città medievale sotto la piazza.|b3
+Ghetto e Piazza degli Eroi|Ghetto Heroes Square|mon|2|25|0|0|Le sedie vuote in memoria del ghetto.|
+Collegium Maius|Collegium Maius|mus|3|45|1|4|L'università di Copernico.|c0
+Parco Planty|Planty Park|par|2|40|0|0|L'anello verde intorno al centro.|
+Drago del Wawel|Wawel Dragon|mon|2|15|0|0|La statua che sputa fuoco sul fiume.|
+Tumulo di Kościuszko|Kościuszko Mound|pan|3|75|1|6|La collina artificiale con vista sulla città.|
+MOCAK|Museum of Contemporary Art in Kraków|mus|3|75|1|6|Arte contemporanea accanto alla fabbrica.|c1
+Plac Nowy e le zapiekanki|Plac Nowy|mer|1|40|1|5|La baguette calda della notte di Kazimierz.|s
+Nowa Huta|Nowa Huta|qua|4|105|0|0|La città ideale comunista.|
+Concerto di Chopin|?Chopin Concert Hall Kraków|div|3|70|2|20|Pianoforte in una sala del centro.|s
+Auschwitz-Birkenau|Auschwitz concentration camp|esc|1|390|2|25|Il memoriale, a un'ora e mezza. Visita guidata.|b30
+Miniera di sale di Wieliczka|Wieliczka Salt Mine|esc|1|210|2|32|Cappelle scolpite nel sale a 130 metri di profondità.|b3
+
+## monaco|Monaco di Baviera|Germania|48.1372,11.5755|Europa|eu|munich;munchen;muenchen;monaco
+@em|Emergenze 112
+@ap|Aeroporto Franz Josef Strauss (MUC)|S1 e S8 in 40 minuti
+@st|Stazione Hauptbahnhof|treni da Verona e Venezia
+@tip|La domenica i negozi sono chiusi, ma molte pinacoteche costano solo 1 euro.
+Marienplatz e Municipio|Marienplatz|pia|1|45|0|0|Il carillon suona alle 11 e alle 12.|
+Frauenkirche|Munich Frauenkirche|chi|1|40|0|0|Le due torri a cipolla simbolo della città.|
+Viktualienmarkt|Viktualienmarkt|mer|1|60|0|0|Il mercato con la birreria all'aperto.|c0
+Hofbräuhaus|Hofbräuhaus am Platzl|mer|1|75|1|20|La birreria più famosa del mondo.|s
+Residenz|Munich Residenz|pal|1|120|1|10|Il palazzo dei re di Baviera.|
+Englischer Garten e surfisti|Englischer Garten|par|1|105|0|0|Il grande parco con l'onda da surf sull'Eisbach.|
+Castello di Nymphenburg|Nymphenburg Palace|pal|1|135|1|8|La residenza estiva con i canali.|
+Deutsches Museum|Deutsches Museum|mus|1|180|1|15|Il più grande museo della scienza del mondo.|
+BMW Welt e Museo BMW|BMW Museum|mus|1|120|1|10|Auto e moto da sogno.|c1
+Parco Olimpico|Olympiapark (Munich)|pan|1|90|0|0|La collina con vista fino alle Alpi.|s
+Alte Pinakothek|Alte Pinakothek|mus|1|105|1|9|Dürer, Leonardo e Rubens.|c1
+Pinakothek der Moderne|Pinakothek der Moderne|mus|2|90|1|10|Arte, design e architettura.|c1
+Lenbachhaus|Lenbachhaus|mus|2|75|1|10|Kandinskij e il Cavaliere Azzurro.|c1
+Chiesa di San Pietro|St. Peter's Church, Munich|pan|1|40|1|5|Trecento gradini per la vista su Marienplatz.|
+Asamkirche|Asam Church, Munich|chi|2|20|0|0|Piccola chiesa rococò stracolma d'oro.|
+Odeonsplatz|Odeonsplatz|pia|2|25|0|0|La loggia fiorentina e la chiesa gialla.|
+Allianz Arena|Allianz Arena|div|2|105|1|25|Lo stadio del Bayern, illuminato di rosso.|
+Centro di documentazione sul nazismo|Munich Documentation Centre for the History of National Socialism|mus|3|90|0|0|La storia della città sotto Hitler. Gratuito.|c1
+Zoo Hellabrunn|Hellabrunn Zoo|div|3|180|1|20|Zoo-parco lungo l'Isar.|
+Oktoberfest (Theresienwiese)|Oktoberfest|div|2|180|0|0|Da metà settembre a inizio ottobre. Fuori stagione si vede la statua Bavaria.|s x
+Bavaria Filmstadt|Bavaria Film|div|4|105|1|20|I set della Storia infinita.|
+Castello di Neuschwanstein|Neuschwanstein Castle|esc|1|480|2|23.5|Il castello delle favole, due ore di treno.|b21
+Dachau|Dachau concentration camp|esc|2|210|0|0|Il memoriale del primo campo nazista. Gratuito.|
+
+## salisburgo|Salisburgo|Austria|47.8000,13.0450|Europa|eu|salzburg
+@em|Emergenze 112
+@ap|Aeroporto W. A. Mozart (SZG)|filobus per il centro
+@st|Stazione Salzburg Hauptbahnhof|treni per Monaco e Vienna
+@tip|La Salzburg Card comprende quasi tutti i musei, la fortezza e gli autobus.
+Fortezza Hohensalzburg|Hohensalzburg Fortress|pal|1|135|1|17|Il castello che domina la città, con funicolare.|
+Casa natale di Mozart|Mozart's Birthplace|mus|1|60|1|15|La casa gialla di Getreidegasse.|
+Getreidegasse|Getreidegasse|pia|1|40|0|0|La via delle insegne di ferro battuto.|
+Giardini di Mirabell|Mirabell Palace|par|1|45|0|0|I giardini di Tutti insieme appassionatamente.|
+Duomo|Salzburg Cathedral|chi|1|40|1|5|Il duomo barocco dove fu battezzato Mozart.|
+DomQuartier e Residenz|Salzburg Residenz|pal|2|105|1|15|Le stanze dei principi arcivescovi.|c2
+Residenza di Mozart|Mozart Wohnhaus|mus|2|60|1|15|Dove la famiglia visse più a lungo.|
+Abbazia di San Pietro e catacombe|St Peter's Abbey, Salzburg|chi|1|50|1|2|Il cimitero più romantico d'Austria.|
+Mönchsberg e Museo d'Arte Moderna|Mönchsberg|pan|1|75|1|14|L'ascensore nella roccia e la terrazza.|
+Kapuzinerberg|Kapuzinerberg|pan|2|75|0|0|Sentiero nel bosco con la vista migliore.|s
+Castello di Hellbrunn|Hellbrunn Palace|pal|1|105|1|15|I giochi d'acqua a sorpresa, da aprile a ottobre.|
+Hangar-7|Hangar-7|mus|2|60|0|0|Aerei e auto di Formula 1 della Red Bull. Gratuito.|
+Casa della Natura|Haus der Natur Salzburg|mus|3|120|1|14|Acquario e museo per bambini.|
+Spettacolo delle marionette|Salzburg Marionette Theatre|div|3|105|2|30|Le opere di Mozart con le marionette.|s b7
+Concerto o Festival di Salisburgo|Salzburg Festival|div|2|150|2|70|Musica classica; il grande festival è in luglio e agosto.|s b14
+Tour di Tutti insieme appassionatamente|Schloss Leopoldskron|div|3|240|2|60|I luoghi del film in autobus.|b2
+Birreria Augustiner Bräu|Augustiner Bräu|mer|1|75|1|15|La birra dei monaci nel giardino di castagni.|s
+Grünmarkt|?Grünmarkt Universitätsplatz Salzburg|mer|3|30|0|0|Il mercato dei contadini.|c0 m
+Cimitero di San Sebastiano|St. Sebastian's Church, Salzburg|mon|4|25|0|0|Le tombe della famiglia Mozart.|
+Hallstatt|Hallstatt|esc|1|330|0|0|Il villaggio sul lago più fotografato d'Austria.|
+Nido dell'Aquila|Kehlsteinhaus|esc|2|300|1|30|Il rifugio di Hitler a 1800 metri, da maggio a ottobre.|
+Miniere di sale di Hallein|Hallein Salt Mine|esc|3|180|1|35|Trenino e scivoli di legno sotto terra.|
+
+## zurigo|Zurigo|Svizzera|47.3769,8.5417|Europa|eu|zurich;zuerich
+@em|Emergenze 112 · Ambulanza 144 · Polizia 117
+@ap|Aeroporto di Zurigo (ZRH)|treno per il centro in 10 minuti
+@st|Stazione Zürich HB|treni diretti da Milano
+@tip|La Zürich Card comprende i mezzi, il battello breve e sconti nei musei.
+Altstadt|Altstadt (Zürich)|qua|1|90|0|0|Il centro medievale sulle due rive.|
+Grossmünster|Grossmünster|chi|1|45|1|5|Le due torri simbolo della città.|
+Fraumünster|Fraumünster|chi|1|35|1|5|Le vetrate di Chagall.|
+Lindenhof|Lindenhof hill|pan|1|30|0|0|La terrazza sul fiume.|
+Bahnhofstrasse|Bahnhofstrasse|pia|1|45|0|0|Una delle vie dello shopping più care del mondo.|
+Lago di Zurigo e battello|?Bürkliplatz Zürich|div|1|90|1|9|Il giro breve tra ville e montagne.|
+Kunsthaus|Kunsthaus Zürich|mus|1|120|1|24|Il museo d'arte più grande della Svizzera.|c1
+Museo Nazionale Svizzero|Swiss National Museum|mus|2|105|1|13|La storia svizzera in un castello.|c1
+Uetliberg|Uetliberg|pan|1|135|0|0|La montagna di casa con vista sulle Alpi.|
+Lindt Home of Chocolate|Lindt & Sprüngli|div|1|120|2|18|La fontana di cioccolato più alta del mondo, a Kilchberg.|b5
+Museo FIFA|FIFA Museum|mus|2|105|1|26|La Coppa del Mondo e giochi interattivi.|c1
+Zoo di Zurigo|Zürich Zoologischer Garten|div|2|210|1|31|Con la foresta del Masoala.|
+Zürich-West e Viadukt|Im Viadukt|qua|2|75|0|0|Negozi sotto gli archi della ferrovia.|
+Museo Rietberg|Museum Rietberg|mus|3|90|1|19|Arte asiatica e africana in un parco.|c1
+Giardino cinese|Chinese Garden, Zürich|par|3|35|1|4|Dono della città gemella di Kunming.|
+Bagno sul lago o sul fiume|?Frauenbad Seebad Utoquai Zürich|spi|2|120|1|9|I bagni pubblici dove si nuota d'estate.|
+Orto Botanico|Botanical Garden of the University of Zurich|par|4|50|0|0|Tre cupole trasparenti.|
+Mercato di Bürkliplatz|?Bürkliplatz Markt Zürich|mer|3|40|0|0|Fiori e formaggi martedì e venerdì mattina.|c0 c1 c3 c4 c6 m
+Fonduta al Niederdorf|Niederdorfstrasse|mer|2|75|1|35|Le viuzze dei ristoranti tradizionali.|s
+Cascate del Reno|Rhine Falls|esc|1|210|1|5|Le cascate più grandi d'Europa, 50 minuti di treno.|
+Lucerna|Lucerne|esc|1|300|0|0|Il ponte di legno e il lago, 45 minuti di treno.|
+
+## bruxelles|Bruxelles|Belgio|50.8467,4.3525|Europa|eu|brussels;brussel
+@em|Emergenze 112
+@ap|Aeroporto di Bruxelles (BRU)|treno per il centro in 20 minuti
+@ap|Aeroporto di Charleroi (CRL)|bus per la stazione di Midi in un'ora
+@st|Stazione Bruxelles-Midi|Eurostar per Parigi, Londra e Amsterdam
+@tip|Patatine, gaufre e cioccolato: evita i posti con troppi turisti intorno al Manneken Pis.
+Grand-Place|Grand-Place|pia|1|45|0|0|Una delle piazze più belle del mondo, splendida la sera.|s
+Manneken Pis|Manneken Pis|mon|1|15|0|0|Il bambino che fa pipì, spesso in costume.|
+Atomium|Atomium|mon|1|90|1|16|L'atomo gigante dell'Expo del 1958.|
+Musei Reali di Belle Arti|Royal Museums of Fine Arts of Belgium|mus|1|120|1|10|Bruegel, Rubens e i fiamminghi.|c1
+Museo Magritte|Magritte Museum|mus|1|75|1|10|Il maestro del surrealismo.|c1
+Galeries Royales Saint-Hubert|Royal Saint-Hubert Galleries|pia|1|30|0|0|La galleria elegante del cioccolato.|
+Museo del Fumetto|Belgian Comic Strip Center|mus|2|90|1|13|Tintin e i Puffi in un edificio di Horta.|c1
+Cattedrale di San Michele|Cathedral of St. Michael and St. Gudula|chi|1|40|0|0|Il gotico nel centro della città.|
+Palazzo Reale e parco|Royal Palace of Brussels|pal|2|40|0|0|Visitabile in estate.|
+Mont des Arts|Mont des Arts|pan|1|25|0|0|Il giardino con la vista sulla torre del municipio.|s
+Sablon|Sablon, Brussels|qua|2|50|0|0|Antiquari e maestri cioccolatieri.|
+Marolles e Place du Jeu de Balle|Marolles|mer|2|60|0|0|Il mercatino delle pulci ogni mattina.|m
+Museo Horta|Horta Museum|mus|2|60|2|14|La casa del padre dell'Art Nouveau.|c1 b5
+Mini-Europe|Mini-Europe|div|3|105|1|20|I monumenti europei in miniatura.|
+Parlamento Europeo e Parlamentarium|Parlamentarium|mus|2|90|0|0|Come funziona l'Unione Europea. Gratuito.|
+Parco del Cinquantenario e Autoworld|Parc du Cinquantenaire|par|2|75|0|0|L'arco di trionfo e il museo dell'auto.|
+Museo degli Strumenti Musicali|Musical Instruments Museum (Brussels)|mus|3|75|1|15|In un edificio Art Nouveau con terrazza.|c1
+Murales dei fumetti|?Rue de l'Étuve Bruxelles Tintin|pia|3|60|0|0|Il percorso dei muri dipinti.|
+Museo di Scienze Naturali|Museum of Natural Sciences|mus|3|105|1|13|I trenta iguanodonti di Bernissart.|c1
+Birreria Delirium|Delirium Café|mer|2|60|1|10|Oltre duemila birre in carta.|s
+Basilica di Koekelberg|Basilica of the Sacred Heart, Brussels|chi|3|60|1|8|La grande chiesa Art Déco con terrazza.|
+Gand|Ghent|esc|1|300|0|0|Canali, castello e l'Agnello Mistico, 35 minuti di treno.|
+Anversa|Antwerp|esc|2|300|0|0|Rubens, diamanti e moda, 45 minuti di treno.|
+
+## bruges|Bruges|Belgio|51.2093,3.2247|Europa|eu|brugge
+@em|Emergenze 112
+@st|Stazione di Bruges|un'ora da Bruxelles
+@tip|Dormi almeno una notte: la sera, senza gite in giornata, la città è tutta tua.
+Markt|Markt (Bruges)|pia|1|30|0|0|La piazza con le case a gradoni.|
+Beffroi (Belfort)|Belfry of Bruges|pan|1|60|2|15|Trecentosessantasei gradini e le campane.|b2
+Piazza Burg|Burg Square|pia|1|25|0|0|Il municipio gotico e i palazzi del potere.|
+Basilica del Santo Sangue|Basilica of the Holy Blood|chi|1|35|1|5|La reliquia portata dalle crociate.|
+Rozenhoedkaai|Rozenhoedkaai|pan|1|20|0|0|Il punto più fotografato sui canali.|s
+Giro in barca sui canali|?Boottochten Dijver Brugge|div|1|35|1|15|Mezz'ora tra ponti e cigni, da marzo a novembre.|
+Madonna di Michelangelo a Nostra Signora|Church of Our Lady, Bruges|chi|1|50|1|8|L'unica scultura di Michelangelo uscita dall'Italia mentre era vivo.|
+Beghinaggio|Ten Wijngaerde|mon|1|35|0|0|Case bianche e silenzio nel cortile alberato.|
+Minnewater|Minnewater|par|1|30|0|0|Il lago dell'amore.|
+Groeningemuseum|Groeningemuseum|mus|1|75|1|15|Van Eyck e i primitivi fiamminghi.|c3
+Ospedale di San Giovanni (Memling)|Old St. John's Hospital|mus|2|60|1|15|I capolavori di Hans Memling.|c1
+Museo Gruuthuse|Gruuthusemuseum|mus|3|60|1|15|La casa di una ricca famiglia medievale.|c1
+Birrificio De Halve Maan|De Halve Maan Brewery|mer|1|75|2|16|Visita con birra e vista sui tetti.|b2
+Choco-Story|Choco-Story|mus|3|60|1|14|La storia del cioccolato con assaggi.|
+Historium|Historium Bruges|div|3|70|1|20|La Bruges medievale in realtà virtuale.|
+Museo delle patatine|Frietmuseum|mus|4|45|1|11|L'unico museo delle patatine fritte.|
+Mulini di Kruisvest|?Sint-Janshuismolen Brugge|mon|2|50|1|5|I mulini a vento sul bordo della città.|
+Porta della Santa Croce|Kruispoort (Bruges)|mon|4|20|0|0|La porta medievale verso i mulini.|
+Vismarkt|Fish Market, Bruges|mer|4|20|0|0|Il mercato del pesce dell'Ottocento.|c0 c1 c2 m
+Damme in bici o in battello|Damme|esc|3|150|0|0|Villaggio tra pioppi e canali, a 6 chilometri.|
+Spiaggia di Blankenberge|Blankenberge|esc|4|210|0|0|Il mare del Nord a 15 minuti di treno.|
+
+## copenaghen|Copenaghen|Danimarca|55.6761,12.5683|Europa|eu|copenhagen;kobenhavn
+@em|Emergenze 112
+@ap|Aeroporto di Kastrup (CPH)|metro per il centro in 15 minuti
+@st|Stazione København H|accanto a Tivoli
+@tip|La Copenhagen Card comprende musei, mezzi e il giro dei canali.
+Nyhavn|Nyhavn|pia|1|50|0|0|Il porto con le case colorate.|
+Giardini di Tivoli|Tivoli Gardens|div|1|180|1|23|Uno dei parchi divertimento più antichi del mondo.|s
+La Sirenetta|The Little Mermaid (statue)|mon|1|25|0|0|La statua dedicata alla fiaba di Andersen.|m
+Castello di Rosenborg|Rosenborg Castle|pal|1|90|1|19|I gioielli della corona danese.|
+Amalienborg e cambio della guardia|Amalienborg|pal|1|50|1|16|La guardia cambia a mezzogiorno.|
+Palazzo di Christiansborg|Christiansborg Palace|pal|1|120|1|24|Parlamento, sale reali e torre gratuita.|
+Torre Rotonda|Rundetaarn|pan|1|45|1|5|Si sale su una rampa a spirale.|
+Strøget|Strøget|pia|1|50|0|0|La via pedonale dello shopping.|
+Giro in barca dei canali|?Nyhavn canal tours Copenhagen|div|1|60|1|15|Un'ora tra castelli e architettura moderna.|
+Christianshavn e Nostro Salvatore|Church of Our Saviour, Copenhagen|pan|1|60|1|9|La guglia con la scala all'esterno.|
+Christiania|Freetown Christiania|qua|2|60|0|0|La comunità alternativa.|
+Torvehallerne|Torvehallerne|mer|1|60|0|0|Il mercato coperto degli smørrebrød.|
+Reffen street food|Refshaleøen|mer|2|75|0|0|Cibo da strada nel vecchio cantiere, da primavera ad autunno.|
+Museo Nazionale|National Museum of Denmark|mus|2|105|1|17|Vichinghi e carro del sole.|
+Ny Carlsberg Glyptotek|Ny Carlsberg Glyptotek|mus|1|90|1|17|Impressionisti e giardino d'inverno.|c1
+Museo Statale d'Arte (SMK)|National Gallery of Denmark|mus|3|90|1|18|Da Matisse ai maestri danesi.|c1
+Chiesa di Marmo|Frederik's Church|chi|2|30|0|0|La grande cupola verde.|
+Designmuseum|Designmuseum Danmark|mus|2|90|1|18|Le sedie più famose del Novecento.|c1
+Superkilen e Nørrebro|Superkilen|qua|3|60|0|0|Parco colorato con arredi da 60 paesi.|
+Blox e centro di architettura|Danish Architecture Centre|mus|4|75|1|16|Con uno scivolo tra i piani.|
+Zoo di Copenaghen|Copenhagen Zoo|div|3|180|1|33|Panda e orsi polari.|
+Spiaggia di Amager|Amager Strandpark|spi|3|150|0|0|Cinque chilometri di sabbia in città.|
+Louisiana Museum|Louisiana Museum of Modern Art|esc|1|240|1|20|Arte moderna sul mare, 35 minuti di treno.|c1
+Castello di Kronborg|Kronborg|esc|2|210|1|19|Il castello di Amleto.|
+Malmö|Malmö|esc|3|240|0|0|In Svezia attraversando il ponte, 35 minuti di treno.|
+Giardino del Re|?Kongens Have København|par|2|40|0|0|Il parco di Rosenborg, dove i danesi fanno picnic.|
+
+## stoccolma|Stoccolma|Svezia|59.3293,18.0686|Europa|eu|stockholm
+@em|Emergenze 112
+@ap|Aeroporto di Arlanda (ARN)|Arlanda Express in 18 minuti
+@st|Stazione Centrale|metro e treni
+@tip|Quasi nessuno accetta contanti: basta la carta.
+Gamla Stan|Gamla stan|qua|1|90|0|0|Il centro medievale sull'isola.|
+Museo Vasa|Vasa Museum|mus|1|105|1|20|Il galeone del 1628 recuperato intatto.|
+Palazzo Reale|Stockholm Palace|pal|1|105|1|18|Seicento stanze e cambio della guardia.|
+Skansen|Skansen|div|1|180|1|22|Il museo all'aperto con case e animali nordici.|
+ABBA The Museum|ABBA: The Museum|div|1|90|2|26|Per cantare con la band più famosa di Svezia.|b2
+Municipio|Stockholm City Hall|pal|1|60|1|13|La sala del banchetto dei Nobel, con visita guidata.|
+Fotografiska|Fotografiska Stockholm|mus|1|90|1|18|Fotografia e terrazza, aperto fino a tardi.|s
+Djurgården|Djurgården|par|1|75|0|0|L'isola verde dei musei.|
+Museo Nordico|Nordic Museum|mus|2|90|1|15|La vita quotidiana degli svedesi.|
+Museo del Premio Nobel|Nobel Prize Museum|mus|2|60|1|14|Le storie dei vincitori.|c1
+Storkyrkan|Storkyrkan|chi|2|35|1|9|La cattedrale con San Giorgio e il drago.|
+Monteliusvägen|Monteliusvägen|pan|1|40|0|0|La passeggiata con la vista più bella.|s
+Södermalm|Södermalm|qua|2|90|0|0|Il quartiere vintage e dei caffè.|
+Östermalms Saluhall|Östermalm Market Hall|mer|1|60|0|0|Il mercato coperto gourmet.|c0
+Metropolitana d'arte|T-Centralen metro station|mon|1|60|1|4|Le stazioni dipinte come grotte.|
+Museo Nazionale|Nationalmuseum|mus|3|90|1|17|Arte e design svedesi.|c1
+Moderna Museet|Moderna Museet|mus|2|90|1|15|Picasso, Dalí e Warhol sull'isola di Skeppsholmen.|c1
+Gröna Lund|Gröna Lund|div|3|180|1|16|Il luna park sul mare, da fine aprile a settembre.|
+Museo dei Vichinghi|Viking Museum (Stockholm)|mus|3|75|1|17|Con un percorso su trenino.|
+Skyview|Avicii Arena|pan|4|45|1|15|La cabina che sale sulla sfera gigante.|
+Hagaparken|Hagaparken|par|4|75|0|0|Parco reale con tende di rame.|
+Crociera nell'arcipelago a Vaxholm|Vaxholm|esc|1|270|1|17|Tra trentamila isole.|
+Palazzo di Drottningholm|Drottningholm Palace|esc|1|210|1|14|La Versailles svedese, in battello d'estate.|
+Sigtuna|Sigtuna|esc|3|210|0|0|La città più antica di Svezia.|
+
+## dublino|Dublino|Irlanda|53.3498,-6.2603|Europa|irl|dublin
+@em|Emergenze 112 o 999
+@ap|Aeroporto di Dublino (DUB)|autobus Dublin Express e Aircoach
+@st|Stazione Heuston|treni per Galway e Cork
+@tip|Con la Leap Card i mezzi costano meno; molti musei nazionali sono gratuiti.
+Trinity College e Libro di Kells|Trinity College Dublin|mon|1|90|2|25|Il manoscritto miniato e la Long Room.|b7
+Guinness Storehouse|Guinness Storehouse|div|1|120|2|26|La storia della birra nera con pinta panoramica.|b3
+Temple Bar|Temple Bar, Dublin|qua|1|90|0|0|I pub con musica dal vivo.|s
+Castello di Dublino|Dublin Castle|pal|1|75|1|8|Le sale di stato nel cuore della città.|
+Cattedrale di San Patrizio|St Patrick's Cathedral, Dublin|chi|1|60|1|11|La più grande d'Irlanda, con la tomba di Swift.|
+Christ Church Cathedral|Christ Church Cathedral, Dublin|chi|2|60|1|11|Cripta medievale e gatto mummificato.|
+Museo Nazionale: Archeologia|National Museum of Ireland – Archaeology|mus|1|90|0|0|L'oro celtico e i corpi delle paludi. Gratuito.|
+Galleria Nazionale|National Gallery of Ireland|mus|2|90|0|0|Caravaggio e Vermeer. Gratuita.|
+EPIC, museo dell'emigrazione|EPIC The Irish Emigration Museum|mus|2|90|1|22|La storia di dieci milioni di irlandesi nel mondo.|
+Kilmainham Gaol|Kilmainham Gaol|mus|1|90|2|8|La prigione dell'indipendenza irlandese.|b28
+St Stephen's Green|St Stephen's Green|par|1|40|0|0|Il parco elegante in fondo a Grafton Street.|
+Grafton Street|Grafton Street|pia|1|40|0|0|La via dei negozi e dei musicisti di strada.|
+Ha'penny Bridge e il Liffey|Ha'penny Bridge|mon|1|20|0|0|Il ponte bianco simbolo della città.|
+Jameson Distillery|Jameson Distillery Bow St.|div|2|60|2|30|Visita con assaggio di whiskey.|b2
+Phoenix Park|Phoenix Park|par|2|105|0|0|Uno dei parchi recintati più grandi d'Europa, con i daini.|
+Zoo di Dublino|Dublin Zoo|div|3|180|1|23|Dentro Phoenix Park.|
+Merrion Square e Oscar Wilde|Merrion Square|par|2|30|0|0|La statua dello scrittore tra le porte georgiane.|
+General Post Office|General Post Office, Dublin|mus|3|60|1|15|Il palazzo della rivolta del 1916.|
+Chester Beatty|Chester Beatty Library|mus|2|75|0|0|Manoscritti antichissimi. Gratuito.|
+Croke Park|Croke Park|div|3|90|1|18|Il tempio degli sport gaelici.|
+Cimitero di Glasnevin|Glasnevin Cemetery|mon|4|90|1|15|Gli eroi d'Irlanda raccontati dalle guide.|
+Howth|Howth|esc|1|240|0|0|Sentiero sulle scogliere, foche e fish and chips, 30 minuti di treno.|
+Scogliere di Moher|Cliffs of Moher|esc|1|540|2|75|Gita di un giorno sull'Atlantico.|b3
+Glendalough|Glendalough|esc|2|300|0|0|Il monastero tra i laghi del Wicklow.|
+Castello di Malahide|Malahide Castle|esc|3|150|1|15|Castello con giardini, 25 minuti di treno.|
+Terrazza del Marker Hotel|?The Marker Hotel Dublin|pan|3|45|1|10|La vista sui Docklands da un bar sul tetto.|s
+Mercato di Temple Bar|?Meeting House Square Dublin|mer|3|45|0|0|Cibo e formaggi irlandesi, solo il sabato.|c0 c1 c2 c3 c4 c5
+
+## edimburgo|Edimburgo|Regno Unito|55.9533,-3.1883|Europa|uk|edinburgh;scozia
+@em|Emergenze 999 o 112
+@ap|Aeroporto di Edimburgo (EDI)|tram per il centro in 30 minuti
+@st|Stazione Waverley|treni per Londra in 4 ore e mezza
+@tip|Ad agosto c'è il Festival: prenota l'hotel mesi prima.
+Castello di Edimburgo|Edinburgh Castle|pal|1|135|2|23|I gioielli della corona e il cannone dell'una.|b3
+Royal Mile|Royal Mile|pia|1|75|0|0|La via che unisce castello e palazzo.|
+Arthur's Seat|Arthur's Seat|pan|1|120|0|0|Il vulcano spento con vista su tutta la città.|
+Palazzo di Holyroodhouse|Holyrood Palace|pal|1|90|1|23|La residenza scozzese del re.|c2 c3
+Cattedrale di St Giles|St Giles' Cathedral|chi|1|40|0|0|La corona di pietra sul Royal Mile.|
+Museo Nazionale di Scozia|National Museum of Scotland|mus|1|135|0|0|La pecora Dolly e la terrazza. Gratuito.|
+Calton Hill|Calton Hill|pan|1|50|0|0|Il tramonto da cartolina.|s
+Victoria Street e Grassmarket|Victoria Street, Edinburgh|pia|1|45|0|0|La via colorata che ricorda Diagon Alley.|
+Princes Street Gardens|Princes Street Gardens|par|1|40|0|0|I giardini sotto il castello.|
+Monumento a Scott|Scott Monument|pan|2|40|1|9|Duecentottantasette gradini gotici.|
+Real Mary King's Close|Mary King's Close|div|1|60|2|27|I vicoli sepolti sotto la città.|b3
+Galleria Nazionale|Scottish National Gallery|mus|2|90|0|0|Botticelli, Raffaello e Monet. Gratuita.|
+Dean Village|Dean Village|qua|1|50|0|0|Villaggio di mulini in mezzo alla città.|
+Camera Obscura|Camera Obscura, Edinburgh|div|2|105|1|25|Illusioni ottiche accanto al castello.|
+Scotch Whisky Experience|Scotch Whisky Experience|div|2|75|2|27|Visita e degustazione.|b2
+Greyfriars e il cane Bobby|Greyfriars Kirkyard|mon|1|40|0|0|Il cimitero dei nomi di Harry Potter.|
+Royal Yacht Britannia|HMY Britannia|mus|2|105|1|23|Lo yacht della regina Elisabetta.|
+Leith|Leith|qua|3|75|0|0|Il porto dei buoni ristoranti.|
+Giardino Botanico Reale|Royal Botanic Garden Edinburgh|par|2|75|0|0|Settanta ettari di piante.|
+Tour dei fantasmi|?City of the Dead Edinburgh|div|3|75|2|20|La città oscura al calar della notte.|s b1
+Circus Lane|Circus Lane|pia|3|20|0|0|La stradina più fotografata di Stockbridge.|
+Spiaggia di Portobello|Portobello, Edinburgh|spi|4|105|0|0|Il lungomare della città.|
+Cappella di Rosslyn|Rosslyn Chapel|esc|1|150|2|12|La chiesa del Codice da Vinci.|b3
+Castello di Stirling|Stirling Castle|esc|2|270|1|20|La fortezza di William Wallace, 50 minuti di treno.|
+Loch Ness e Highlands|Loch Ness|esc|2|660|2|70|Gita di un giorno intero in autobus.|b3
+Mercato di Stockbridge|?Stockbridge Market Edinburgh|mer|3|50|0|0|Cibo e artigianato, la domenica.|c1 c2 c3 c4 c5 c6
+
+## nizza|Nizza|Francia|43.6961,7.2718|Europa|eu|nice;costa azzurra
+@em|Emergenze 112 · Ambulanza 15 · Polizia 17
+@ap|Aeroporto di Nizza (NCE)|tram 2 per il centro
+@st|Stazione Nice-Ville|treni per Monaco, Cannes e Ventimiglia
+@tip|I treni regionali della costa costano poco e passano spesso.
+Promenade des Anglais|Promenade des Anglais|pan|1|60|0|0|Il lungomare più celebre della Costa Azzurra.|s
+Città Vecchia|Vieux Nice|qua|1|90|0|0|Vicoli color ocra e gelaterie.|
+Cours Saleya|Cours Saleya|mer|1|45|0|0|Il mercato dei fiori; il lunedì c'è l'antiquariato.|m
+Collina del Castello|Castle of Nice|pan|1|60|0|0|La vista sulla Baia degli Angeli.|
+Place Masséna|Place Masséna|pia|1|25|0|0|La piazza a scacchi con le statue luminose.|
+Museo Matisse|Musée Matisse (Nice)|mus|1|75|1|10|In una villa tra gli ulivi di Cimiez.|c2
+Museo Chagall|Musée Marc Chagall|mus|1|75|1|10|I grandi dipinti del Messaggio Biblico.|c2
+MAMAC|Musée d'Art moderne et d'Art contemporain|mus|4|15|0|0|Arte contemporanea. Chiuso per lavori: verifica la riapertura.|c1 x
+Museo di Belle Arti|Musée des Beaux-Arts de Nice|mus|3|75|1|10|Villa dell'Ottocento con Dufy e Rodin.|c1
+Cattedrale russa|St Nicholas Orthodox Cathedral, Nice|chi|2|35|0|0|Le cupole a cipolla in stile moscovita.|
+Cattedrale di Santa Reparata|Nice Cathedral|chi|3|25|0|0|Barocco nel cuore della città vecchia.|
+Palazzo Lascaris|Palais Lascaris|mus|3|45|1|5|Strumenti musicali in un palazzo genovese.|c2
+Monastero e giardini di Cimiez|Cimiez|par|3|60|0|0|Rovine romane e roseto panoramico.|
+Porto Lympia|Port of Nice|pia|2|40|0|0|Barche colorate e portici.|
+Socca da Chez Pipo|?Chez Pipo Nice|mer|2|40|1|10|La farinata nizzarda cotta a legna.|
+Spiagge della Baia degli Angeli|?Plage Beau Rivage Nice|spi|1|150|0|0|Ciottoli e acqua turchese.|
+Parc Phoenix|Parc Phoenix|par|4|90|1|5|Giardino con grande serra tropicale.|
+Monaco e Montecarlo|Monaco|esc|1|270|0|0|Casinò, palazzo e circuito, 25 minuti di treno.|
+Museo Oceanografico di Monaco|Oceanographic Museum|esc|2|150|1|22|L'acquario di Jacques Cousteau.|
+Èze|Èze|esc|1|150|1|8|Il borgo a picco con il giardino esotico.|
+Villa Ephrussi de Rothschild|Villa Ephrussi de Rothschild|esc|2|150|1|18|Villa rosa con nove giardini a Cap Ferrat.|
+Villefranche-sur-Mer|Villefranche-sur-Mer|spi|1|180|0|0|La baia più bella, 7 minuti di treno.|
+Antibes e Museo Picasso|Musée Picasso (Antibes)|esc|2|240|1|12|Mura sul mare e Picasso nel castello.|c1
+Cannes|Cannes|esc|2|210|0|0|La Croisette e il tappeto rosso.|
+Saint-Paul-de-Vence|Saint-Paul-de-Vence|esc|2|180|0|0|Il villaggio degli artisti.|
+Gita in barca sulla costa|?Trans Côte d'Azur Nice|div|2|60|1|22|Le ville di Cap Ferrat viste dal mare.|
+
+## dubrovnik|Dubrovnik|Croazia|42.6410,18.1106|Europa|eu|ragusa di dalmazia
+@em|Emergenze 112
+@ap|Aeroporto di Dubrovnik (DBV)|bus navetta per la città vecchia
+@tip|Con la Dubrovnik Pass entri sulle mura e nei musei, bus compresi.
+Mura della città|Walls of Dubrovnik|mon|1|120|1|40|Due chilometri a picco sull'Adriatico.|m
+Stradun|Stradun (street)|pia|1|35|0|0|La via di marmo che brilla di notte.|s
+Fortezza Lovrijenac|Lovrijenac|pal|1|50|1|15|La Fortezza Rossa del Trono di Spade.|
+Palazzo dei Rettori|Rector's Palace, Dubrovnik|pal|2|60|1|15|Il governo dell'antica Repubblica di Ragusa.|
+Monastero francescano e farmacia|Franciscan friary, Dubrovnik|mon|2|40|1|6|Una delle farmacie più antiche del mondo.|
+Monastero domenicano|Dominican Monastery, Dubrovnik|chi|3|35|1|5|Chiostro e un dipinto di Tiziano.|
+Cattedrale|Dubrovnik Cathedral|chi|2|30|0|0|Il tesoro con la reliquia di San Biagio.|
+Chiesa di San Biagio|Church of Saint Blaise, Dubrovnik|chi|2|20|0|0|Il patrono della città.|
+Scalinata dei Gesuiti|Church of St. Ignatius, Dubrovnik|chi|1|25|0|0|La scala della vergogna di Cersei.|
+Funivia e Monte Srđ|Srđ|pan|1|90|1|27|La vista sulla città e sulle isole.|s
+Palazzo Sponza|Sponza Palace|pal|3|30|1|4|Archivio storico e memoriale.|
+Spiaggia di Banje|Banje Beach|spi|1|150|0|0|La spiaggia con vista sulle mura.|
+Penisola di Lapad|Lapad|spi|3|150|0|0|Passeggiata e spiagge tranquille.|
+Museo della Guerra d'Indipendenza|Fort Imperial|mus|3|50|1|5|L'assedio del 1991, in cima al Srđ.|
+Museo Marittimo|Maritime Museum, Dubrovnik|mus|4|45|1|15|Le navi della Repubblica.|c1
+Acquario|?Aquarium Dubrovnik|div|4|40|1|10|Piccolo acquario nella fortezza di San Giovanni.|
+Buža Bar|?Buža Bar Dubrovnik|div|1|50|1|9|Il bar sugli scogli attraverso un buco nelle mura.|s
+Giro in kayak|?Pile Gate kayak Dubrovnik|div|2|180|2|35|Intorno alle mura e all'isola di Lokrum.|b1
+Mercato di Gundulić|Gundulić Square|mer|3|25|0|0|Frutta, lavanda e fichi secchi.|m
+Isola di Lokrum|Lokrum|par|1|210|1|30|Pavoni, giardini e un trono di spade, 15 minuti di barca.|
+Cavtat|Cavtat|esc|2|210|0|0|Porticciolo elegante, in battello.|
+Isole Elafiti|Elaphiti Islands|esc|2|420|2|45|Giro in barca tra tre isole.|b2
+Baia di Cattaro|Kotor|esc|2|540|0|0|Il fiordo del Montenegro. Serve il documento d'identità.|
+
+## malta|Malta|Malta|35.8989,14.5146|Europa|mlt|valletta;la valletta
+@em|Emergenze 112
+@ap|Aeroporto di Malta (MLA)|bus X4 per La Valletta
+@tip|Si guida a sinistra: i bus arrivano quasi ovunque.
+Concattedrale di San Giovanni|St John's Co-Cathedral|chi|1|90|2|15|Oro ovunque e la Decollazione di Caravaggio.|c0 b2
+La Valletta|Valletta|qua|1|105|0|0|La capitale dei cavalieri con i balconi colorati.|
+Upper Barrakka Gardens|Upper Barrakka Gardens|pan|1|40|0|0|Il Porto Grande e il cannone di mezzogiorno.|
+Palazzo del Gran Maestro|Grandmaster's Palace (Valletta)|pal|1|75|1|12|Sale di stato e armeria.|
+Forte Sant'Elmo e Museo della Guerra|Fort Saint Elmo|mus|2|90|1|10|L'assedio del 1565 e la seconda guerra mondiale.|
+Museo Nazionale di Archeologia|National Museum of Archaeology, Malta|mus|2|60|1|5|La Venere dormiente.|
+Le Tre Città: Vittoriosa|Birgu|qua|1|105|0|0|I vicoli dei primi cavalieri, in barca dal porto.|
+Forte Sant'Angelo|Fort St. Angelo|pal|2|75|1|10|La fortezza sul Porto Grande.|
+Ipogeo di Hal Saflieni|Ħal Saflieni Hypogeum|mon|1|60|2|35|Il tempio sotterraneo di 5000 anni fa: pochi posti.|b60
+Templi di Tarxien|Tarxien Temples|mon|2|45|1|6|Pietre scolpite della preistoria.|
+Mdina|Mdina|qua|1|105|0|0|La città silenziosa, splendida la sera.|s
+Catacombe di San Paolo|St. Paul's Catacombs|mon|2|60|1|6|Le tombe sotterranee di Rabat.|
+Rotonda di Mosta|Rotunda of Mosta|chi|2|35|1|5|La cupola colpita da una bomba che non esplose.|
+Sliema e St Julian's|St. Julian's, Malta|qua|2|90|0|0|Il lungomare e i locali.|s
+Mercato di Marsaxlokk|Marsaxlokk|mer|1|105|0|0|Le barche con gli occhi dipinti; mercato la domenica.|m
+Villaggio di Popeye|Popeye Village|div|2|150|1|22|Il set del film, diventato parco.|
+Golden Bay|Golden Bay, Malta|spi|1|180|0|0|La spiaggia di sabbia più bella dell'isola principale.|
+Mellieħa Bay|Mellieħa Bay|spi|2|180|0|0|Lunga e adatta ai bambini.|
+Acquario Nazionale|Malta National Aquarium|div|3|90|1|16|A Qawra, sul mare.|
+Ħaġar Qim e Mnajdra|Ħaġar Qim|esc|1|120|1|10|Templi megalitici sulla scogliera.|
+Grotta Azzurra|Blue Grotto (Malta)|esc|1|90|1|10|In barca tra le grotte blu.|m
+Laguna Blu di Comino|Blue Lagoon (Malta)|esc|1|240|2|15|Acqua da piscina: va prenotato l'accesso.|b2
+Gozo|Gozo|esc|1|420|1|5|La Cittadella, i templi di Ġgantija e la baia di Ramla.|
+Scogliere di Dingli|Dingli|pan|2|60|0|0|Il punto più alto di Malta.|s
+Buskett Gardens|Buskett Gardens|par|4|60|0|0|Il piccolo bosco dell'isola.|
+
+## reykjavik|Reykjavik|Islanda|64.1466,-21.9426|Europa|isl|islanda;iceland
+@em|Emergenze 112
+@ap|Aeroporto di Keflavík (KEF)|Flybus in 45 minuti
+@tip|Il tempo cambia in pochi minuti: controlla strade e meteo prima di ogni gita.
+Hallgrímskirkja|Hallgrímskirkja|chi|1|45|1|10|La chiesa che ricorda le colonne di basalto.|
+Harpa|Harpa (concert hall)|mon|1|40|0|0|La sala concerti di vetro sul porto.|
+Viaggiatore del Sole|Sun Voyager|mon|1|20|0|0|La scultura della nave vichinga.|s
+Perlan|Perlan|mus|1|120|1|40|Grotta di ghiaccio e planetario sotto la cupola.|
+Laugavegur|Laugavegur|pia|1|60|0|0|La via dei negozi e dei caffè.|
+Museo Nazionale d'Islanda|National Museum of Iceland|mus|2|90|1|18|Dai vichinghi a oggi.|
+Esposizione della Colonizzazione|Reykjavík 871±2|mus|3|50|1|20|Una casa vichinga sotto la strada.|
+Museo Fallologico|Icelandic Phallological Museum|mus|3|45|1|22|Il museo più bizzarro d'Islanda.|
+Piscina pubblica Laugardalslaug|Laugardalslaug|div|2|90|1|9|Vasche calde all'aperto come i locali.|
+Sky Lagoon|Sky Lagoon|div|1|150|2|90|Laguna termale sull'oceano.|b7
+Avvistamento balene|?Elding Whale Watching Reykjavik|div|1|195|2|90|Dal porto vecchio.|b3
+FlyOver Iceland|FlyOver Iceland|div|3|60|1|38|Un volo simulato sopra l'isola.|
+Museo delle Balene|Whales of Iceland|mus|3|60|1|27|Modelli a grandezza naturale.|
+Tjörnin|Tjörnin|par|2|35|0|0|Il laghetto delle papere davanti al municipio.|
+Hot dog Bæjarins Beztu|Bæjarins Beztu Pylsur|mer|1|20|1|6|Il chiosco più famoso del paese.|
+Mercatino Kolaportið|Kolaportið|mer|4|40|0|0|Maglioni usati e squalo fermentato, nel fine settimana.|c1 c2 c3 c4 c5
+Faro di Grótta|Grótta (Seltjarnarnes)|pan|2|60|0|0|Aurora boreale d'inverno, tramonti d'estate.|s
+Spiaggia geotermica Nauthólsvík|Nauthólsvík|spi|3|75|1|6|Sabbia dorata e acqua scaldata.|
+Caccia all'aurora boreale|?BSI Bus Terminal Reykjavik|div|1|210|2|60|Gite serali da settembre ad aprile.|s b2 x
+Blue Lagoon|Blue Lagoon (geothermal spa)|esc|1|210|2|95|La laguna azzurra vicino all'aeroporto.|b14
+Circolo d'Oro: Þingvellir, Geysir, Gullfoss|Þingvellir|esc|1|480|2|75|Il parco, i geyser e la cascata in un giorno.|b2
+Costa sud e Reynisfjara|Reynisfjara|esc|1|600|2|100|Cascate e spiaggia nera: attenzione alle onde.|b3

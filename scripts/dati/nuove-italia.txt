@@ -1,0 +1,396 @@
+# ## chiave|Nome|Paese|lat,lon del centro|continente|zona collegata via terra|altri nomi
+# @em emergenze  @ap aeroporto|nota  @st stazione|nota  @tip consiglio
+# nome|voce Wikipedia (o ?ricerca)|tipo|livello|minuti|0 gratis 1 pagamento 2 prenota|euro|descrizione|note
+## torino|Torino|Italia|45.0703,7.6869|Italia|eu|turin
+@ap|Aeroporto di Torino Caselle (TRN)|treno e bus per il centro
+@st|Stazione Porta Nuova|in pieno centro
+@st|Stazione Porta Susa|treni veloci
+@tip|La Torino+Piemonte Card conviene se visiti più di tre musei.
+Museo Egizio|Museo Egizio|mus|1|150|2|18|Il museo egizio più importante del mondo dopo quello del Cairo.|b3
+Mole Antonelliana e Museo del Cinema|Mole Antonelliana|mus|1|135|2|20|Il simbolo della città: museo del cinema e ascensore panoramico.|c2 b3
+Piazza Castello|Piazza Castello, Turin|pia|1|30|0|0|Il cuore di Torino, circondato da portici e palazzi reali.|
+Palazzo Reale e Musei Reali|Royal Palace of Turin|pal|1|120|1|15|Le stanze dei Savoia, l'Armeria e la Galleria Sabauda.|c3
+Palazzo Madama|Palazzo Madama, Turin|pal|2|75|1|10|Un castello medievale con la facciata barocca di Juvarra.|c2
+Piazza San Carlo|Piazza San Carlo|pia|1|30|0|0|Il salotto di Torino, con i caffè storici sotto i portici.|
+Duomo e Cappella della Sindone|Turin Cathedral|chi|2|40|0|0|Qui è custodita la Sindone; la cappella di Guarini è un capolavoro.|
+Parco del Valentino e Borgo Medievale|Parco del Valentino|par|2|90|0|0|Il parco sul Po con il castello del Valentino.|
+Monte dei Cappuccini|Monte dei Cappuccini|pan|2|40|0|0|La vista migliore su Torino e le Alpi.|s
+Basilica di Superga|Basilica of Superga|pan|2|90|1|5|Basilica in collina con le tombe dei Savoia; si sale con la tranvia a cremagliera.|
+Museo Nazionale dell'Automobile|Museo Nazionale dell'Automobile|mus|2|120|1|18|Duecento auto che hanno fatto la storia.|
+Piazza Vittorio Veneto e i Murazzi|Piazza Vittorio Veneto|pia|2|40|0|0|Una delle piazze più grandi d'Europa, perfetta per l'aperitivo.|s
+Quadrilatero Romano|?Quadrilatero Romano Torino|qua|2|60|0|0|Vicoli pieni di ristoranti e locali nella parte più antica.|s
+Mercato di Porta Palazzo|Porta Palazzo|mer|2|60|0|0|Il mercato all'aperto più grande d'Europa.|c0 m
+Galleria d'Arte Moderna|Galleria Civica d'Arte Moderna e Contemporanea|mus|3|75|1|10|Ottocento e Novecento italiano alla GAM. Controlla se è aperta dopo i lavori.|c1
+Museo del Risorgimento|Museum of the Risorgimento (Turin)|mus|3|90|1|10|La sala del primo Parlamento italiano, a Palazzo Carignano.|c1
+Pinacoteca Agnelli e pista del Lingotto|Lingotto|mus|3|90|1|12|La pista di prova sul tetto della vecchia fabbrica Fiat.|c1
+Juventus Museum e Allianz Stadium|Juventus Stadium|div|3|120|1|25|Museo e visita dello stadio della Juventus.|c2
+Bicerin e cioccolato|?Caffè Al Bicerin Torino|mer|2|40|1|8|La bevanda di caffè, cioccolato e crema nel locale del 1763.|
+Galleria Subalpina|Galleria Subalpina|pia|3|15|0|0|Elegante galleria dell'Ottocento con caffè e librerie.|
+Reggia di Venaria|Palace of Venaria|esc|1|210|1|20|La grande reggia dei Savoia con giardini immensi.|c1
+Palazzina di Caccia di Stupinigi|Palazzina di caccia of Stupinigi|esc|3|90|1|12|La residenza di caccia con il cervo in cima alla cupola.|c1
+Sacra di San Michele|Sacra di San Michele|esc|2|180|1|10|L'abbazia sulla roccia che ispirò Il nome della rosa.|
+
+## bologna|Bologna|Italia|44.4949,11.3426|Italia|eu|
+@ap|Aeroporto Guglielmo Marconi (BLQ)|Marconi Express: 7 minuti per la stazione
+@st|Stazione Bologna Centrale|treni veloci per tutta Italia
+@tip|Il centro si gira tutto a piedi, quasi sempre sotto i portici.
+Piazza Maggiore e Nettuno|Piazza Maggiore|pia|1|40|0|0|Il cuore della città, con la fontana del Nettuno.|
+Due Torri: Asinelli e Garisenda|Two Towers, Bologna|mon|1|30|0|0|I simboli di Bologna. La salita è sospesa per i lavori sulla Garisenda: verifica.|
+Basilica di San Petronio|San Petronio, Bologna|chi|1|45|0|0|Una delle chiese più grandi del mondo, con la meridiana sul pavimento.|
+Archiginnasio e Teatro Anatomico|Archiginnasio of Bologna|mon|1|45|1|3|La sala di legno dove si studiava anatomia nel Seicento.|c0
+Quadrilatero e le sue botteghe|?Quadrilatero Bologna via Pescherie Vecchie|mer|1|60|0|0|Mortadella, tortellini e aperitivo tra i banchi del mercato antico.|
+Basilica di Santo Stefano (Sette Chiese)|Santo Stefano, Bologna|chi|1|50|0|0|Un complesso di chiese una dentro l'altra, in una piazza splendida.|
+Portico e Santuario di San Luca|Sanctuary of the Madonna di San Luca, Bologna|pan|1|150|0|0|Il portico più lungo del mondo, 666 archi, fino alla basilica in collina.|
+Pinacoteca Nazionale|Pinacoteca Nazionale di Bologna|mus|2|90|1|10|Raffaello, Carracci e Guido Reni.|c1
+Finestrella sul canale di via Piella|?Finestrella di Via Piella Bologna|pan|2|15|0|0|La piccola Venezia nascosta dietro una finestra.|
+Basilica di San Domenico|Basilica of San Domenico|chi|2|40|0|0|L'arca con tre statue del giovane Michelangelo.|
+Museo della Storia di Bologna|Palazzo Pepoli Vecchio|mus|3|75|1|10|La città raccontata in modo moderno, a Palazzo Pepoli.|c1
+MAMbo e Museo Morandi|Museo d'Arte Moderna di Bologna|mus|3|75|1|8|Arte moderna e le bottiglie di Giorgio Morandi.|c1
+Museo Civico Archeologico|Museo Civico Archeologico, Bologna|mus|3|75|1|8|Ricca sezione egizia ed etrusca.|c2
+Mercato delle Erbe|?Mercato delle Erbe Bologna|mer|2|60|0|0|Mercato coperto con tavoli dove mangiare.|c0
+Via Zamboni e quartiere universitario|University of Bologna|qua|3|60|0|0|La zona dell'università più antica del mondo occidentale.|
+Giardini Margherita|Giardini Margherita|par|3|50|0|0|Il parco preferito dai bolognesi.|
+San Michele in Bosco|San Michele in Bosco, Bologna|pan|3|50|0|0|Terrazza panoramica sulla città.|
+Museo Ducati|Ducati Museum|div|3|90|2|18|Le moto da corsa e la visita alla fabbrica, a Borgo Panigale.|c3 c0 b7
+Grand Tour Italia|FICO Eataly World|div|4|120|0|0|Il grande parco del cibo italiano, fuori città. Verifica i giorni di apertura.|
+Modena: duomo e aceto balsamico|Modena Cathedral|esc|2|210|0|0|Duomo romanico, mercato Albinelli e aceto, a 20 minuti di treno.|
+Museo Ferrari a Maranello|Museo Ferrari|esc|2|180|1|27|Le Ferrari di Formula 1 e i simulatori.|
+Ferrara|Ferrara|esc|3|240|0|0|Il Castello Estense e la città delle biciclette, 30 minuti di treno.|
+Ravenna e i mosaici|Basilica of San Vitale|esc|2|270|1|13|I mosaici bizantini più belli del mondo.|
+
+## verona|Verona|Italia|45.4384,10.9916|Italia|eu|
+@ap|Aeroporto Valerio Catullo (VRN)|bus navetta per Porta Nuova
+@st|Stazione Porta Nuova|15 minuti a piedi dall'Arena
+@tip|La Verona Card comprende Arena, Torre dei Lamberti, musei e autobus.
+Arena di Verona|Verona Arena|mon|1|75|2|12|L'anfiteatro romano che d'estate ospita l'opera.|c1 b3
+Casa di Giulietta|Juliet's House|mon|1|40|1|12|Il balcone più famoso del mondo e la statua di Giulietta.|c1
+Piazza delle Erbe|Piazza delle Erbe, Verona|pia|1|40|0|0|La piazza del mercato con case affrescate.|
+Torre dei Lamberti|Torre dei Lamberti|pan|1|40|1|6|La vista più alta sul centro storico.|
+Piazza dei Signori|Piazza dei Signori, Verona|pia|2|20|0|0|La piazza elegante di Dante, accanto alle Erbe.|
+Arche Scaligere|Scaliger Tombs|mon|2|20|0|0|Le tombe gotiche dei signori di Verona.|
+Castelvecchio e il suo ponte|Castelvecchio (Verona)|pal|1|90|1|9|Il castello con il museo di Carlo Scarpa e il ponte merlato.|c1
+Ponte Pietra|Ponte Pietra (Verona)|mon|1|20|0|0|Il ponte romano sull'Adige.|
+Castel San Pietro|Castel San Pietro (Verona)|pan|1|50|0|0|Il tramonto più bello di Verona; si sale con la funicolare.|s
+Teatro Romano e Museo Archeologico|Roman theatre, Verona|mon|3|60|1|9|Gradinate romane affacciate sul fiume.|c1
+Basilica di San Zeno|Basilica of San Zeno, Verona|chi|2|50|1|4|Capolavoro romanico con le porte di bronzo e il trittico di Mantegna.|
+Basilica di Sant'Anastasia|Sant'Anastasia, Verona|chi|2|40|1|4|La chiesa gotica più grande della città, con Pisanello.|
+Duomo di Verona|Verona Cathedral|chi|2|40|1|4|L'Assunta di Tiziano e il battistero.|
+Giardino Giusti|Giardino Giusti|par|2|60|1|11|Giardino rinascimentale con labirinto e terrazza.|
+Piazza Bra|Piazza Bra|pia|2|30|0|0|La piazza dell'Arena con il Liston dei caffè.|
+Tomba di Giulietta e Museo degli Affreschi|?Tomba di Giulietta Verona|mus|3|45|1|6|Il chiostro dove si racconta sia sepolta Giulietta.|c1
+Galleria d'Arte Moderna|?Galleria d'Arte Moderna Achille Forti Verona|mus|4|60|1|6|Pittura dell'Otto e Novecento a Palazzo della Ragione.|c1
+Veronetta|?Via San Nazaro Veronetta Verona|qua|4|60|0|0|Il quartiere degli studenti oltre il fiume, con osterie vere.|
+Gardaland|Gardaland|div|3|420|2|47|Il parco divertimenti più famoso d'Italia, sul lago di Garda.|b3
+Sirmione e il lago di Garda|Sirmione|esc|2|240|1|8|Il castello sull'acqua e le Grotte di Catullo.|
+Valpolicella|Valpolicella|esc|3|210|1|20|Le cantine dell'Amarone tra le colline.|
+Parco Giardino Sigurtà|Parco Giardino Sigurtà|esc|3|180|1|18|Giardino immenso, famoso per i tulipani di primavera.|
+Mantova|Mantua|esc|3|270|1|15|Palazzo Ducale, Palazzo Te e i laghi, 45 minuti di treno.|
+Osterie e vino della Valpolicella|?Osteria del Bugiardo Verona|mer|2|60|1|18|Un calice di Amarone e tagliere nelle osterie del centro.|s
+
+## genova|Genova|Italia|44.4072,8.9340|Italia|eu|genoa;genua
+@ap|Aeroporto Cristoforo Colombo (GOA)|bus Volabus per il centro
+@st|Stazione Piazza Principe|vicina al porto antico
+@st|Stazione Brignole|per la riviera di Levante
+@tip|Ascensori e funicolari valgono come il bus: sono il modo migliore per salire ai belvedere.
+Acquario di Genova|Aquarium of Genoa|div|1|180|2|32|L'acquario più grande d'Italia, con delfini, squali e pinguini.|b2
+Porto Antico|Porto Antico di Genova|pia|1|60|0|0|Il porto rinnovato da Renzo Piano, con il Bigo e la Biosfera.|
+Via Garibaldi e i Palazzi dei Rolli|Via Garibaldi (Genoa)|pal|1|105|1|9|La via dei palazzi Unesco: Palazzo Rosso, Bianco e Tursi.|c1
+Cattedrale di San Lorenzo|Genoa Cathedral|chi|1|40|0|0|Facciata a strisce bianche e nere e una bomba inesplosa all'interno.|
+Centro storico e i caruggi|?Via San Luca Genova|qua|1|90|0|0|Il labirinto di vicoli medievali, tra botteghe e focaccerie.|
+Piazza De Ferrari|Piazza De Ferrari|pia|1|25|0|0|La grande fontana nel centro della città.|
+Palazzo Ducale|Doge's Palace, Genoa|pal|2|75|1|14|Grandi mostre nel palazzo dei dogi.|c1
+Spianata Castelletto|?Spianata Castelletto Genova|pan|1|30|0|0|Il belvedere sui tetti; si arriva con l'ascensore Liberty.|s
+Boccadasse|Boccadasse|qua|1|75|0|0|Borgo di pescatori colorato, con gelato sugli scogli.|s
+Lanterna di Genova|Lighthouse of Genoa|mon|2|75|1|8|Il faro simbolo della città.|
+Galata Museo del Mare|Galata - Museo del mare|mus|2|120|1|17|Navi, emigranti e un sottomarino da visitare.|
+Palazzo Reale|Palazzo Reale (Genoa)|pal|2|75|1|10|Galleria degli specchi e giardino pensile sul porto.|c0 c1
+Palazzo Spinola|Galleria Nazionale di Palazzo Spinola|mus|3|60|1|10|Una casa nobile rimasta intatta, con Rubens.|c0 c1
+Casa di Colombo e Porta Soprana|Christopher Columbus House|mon|3|30|1|5|La casa legata a Cristoforo Colombo e la porta medievale.|c1
+Mercato Orientale|?Mercato Orientale Genova|mer|2|60|0|0|Il mercato coperto con banchi e ristoranti.|c0
+Cimitero di Staglieno|Monumental Cemetery of Staglieno|mon|2|105|0|0|Un museo di sculture all'aperto, immerso nel verde.|
+Castello d'Albertis|Castello d'Albertis|mus|3|75|1|6|Museo delle culture del mondo in un castello panoramico.|c1
+Parchi di Nervi|Nervi|par|2|105|0|0|La passeggiata a picco sul mare e il roseto.|
+Villa Durazzo Pallavicini|Villa Durazzo-Pallavicini|par|3|105|1|12|Giardino romantico con laghetti e templi, a Pegli.|
+Museo d'Arte Orientale Chiossone|Edoardo Chiossone Museum of Oriental Art|mus|4|60|1|5|Grande collezione giapponese. Verifica se è aperto.|c1
+Camogli e San Fruttuoso|Camogli|esc|2|300|0|0|Il borgo colorato e l'abbazia raggiungibile in barca.|
+Portofino|Portofino|esc|2|300|0|0|La piazzetta più famosa della riviera.|
+
+## cinqueterre|Cinque Terre|Italia|44.1270,9.7100|Italia|eu|cinque terre;monterosso;vernazza;riomaggiore;manarola
+@st|Stazione La Spezia Centrale|punto di partenza dei treni per i borghi
+@st|Stazione di Monterosso|per chi dorme nei borghi
+@tip|La Cinque Terre Card Treno comprende i treni illimitati tra i borghi e i sentieri a pagamento.
+Vernazza|Vernazza|qua|1|120|0|0|Il porticciolo più bello, con il castello Doria.|
+Manarola|Manarola|qua|1|90|0|0|Le case sulla roccia da fotografare al tramonto.|s
+Riomaggiore|Riomaggiore|qua|1|90|0|0|Il borgo verticale con la marina tra le barche.|
+Monterosso al Mare|Monterosso al Mare|qua|1|120|0|0|L'unico borgo con una grande spiaggia.|
+Corniglia|Corniglia|qua|1|75|0|0|In cima a 377 gradini, tra i vigneti.|
+Via dell'Amore|Via dell'Amore|pan|1|40|2|10|La passeggiata a picco sul mare tra Riomaggiore e Manarola.|b3
+Sentiero Azzurro Monterosso-Vernazza|?Sentiero Azzurro Vernazza|par|1|120|1|7.5|Due ore di cammino con le viste più famose. Servono scarpe chiuse.|m
+Sentiero Vernazza-Corniglia|?Prevo Vernazza|par|2|100|1|7.5|Tra ulivi e terrazze sul mare.|m
+Spiaggia di Fegina|?Spiaggia di Fegina Monterosso|spi|1|150|0|0|La spiaggia di sabbia di Monterosso.|
+Il Gigante di Monterosso|?Statua del Gigante Monterosso al Mare|mon|3|20|0|0|La statua di Nettuno scavata nella roccia.|
+Punta Bonfiglio|?Punta Bonfiglio Manarola|pan|1|30|0|0|Il belvedere della foto più celebre di Manarola.|s
+Castello Doria di Vernazza|?Castello Doria Vernazza|pal|2|30|1|2|La torre con la vista sul golfo.|
+Castello di Riomaggiore|?Castello di Riomaggiore|pal|3|30|1|2|Terrazza panoramica sopra il borgo.|
+Guvano e terrazza Santa Maria|?Terrazza Santa Maria Corniglia|pan|2|25|0|0|Il belvedere in fondo a Corniglia.|
+Santuario di Nostra Signora di Montenero|?Santuario di Montenero Riomaggiore|chi|3|90|0|0|Panorama su tutta la costa, a un'ora di cammino.|
+Volastra e i vigneti|?Volastra|par|3|90|0|0|Sentiero tra i terrazzamenti dello Sciacchetrà.|
+Assaggio di Sciacchetrà|?Cantina Cinque Terre Groppo Manarola|mer|3|60|1|15|Il vino dolce dei vigneti eroici.|
+Giro in battello dei borghi|?Riomaggiore battelli Golfo dei Poeti|div|1|150|1|41|I cinque borghi visti dal mare, da fine marzo a inizio novembre.|
+Portovenere|Porto Venere|esc|1|210|0|0|La chiesa di San Pietro sullo scoglio e la grotta di Byron.|
+Lerici|Lerici|esc|3|180|0|0|Castello e baie del Golfo dei Poeti.|
+Levanto|Levanto, Liguria|esc|3|150|0|0|Spiaggia lunga e pista ciclabile nelle vecchie gallerie.|
+
+## pisa|Pisa|Italia|43.7167,10.4000|Italia|eu|
+@ap|Aeroporto Galileo Galilei (PSA)|navetta PisaMover, 5 minuti per la stazione
+@st|Stazione Pisa Centrale|un'ora da Firenze
+@tip|La salita sulla Torre è a orario fisso: prenotala qualche giorno prima.
+Torre pendente|Leaning Tower of Pisa|mon|1|60|2|20|La torre più famosa del mondo, 294 scalini fino in cima.|b7
+Duomo di Pisa|Pisa Cathedral|chi|1|45|0|0|Capolavoro romanico con il pulpito di Giovanni Pisano.|
+Battistero|Pisa Baptistery|mon|1|30|1|8|Il battistero più grande d'Italia, con un'eco straordinaria.|
+Camposanto Monumentale|Camposanto Monumentale|mon|2|45|1|8|Chiostro gotico con il Trionfo della Morte.|
+Museo delle Sinopie|?Museo delle Sinopie Pisa|mus|3|40|1|8|I disegni preparatori degli affreschi del Camposanto.|
+Museo dell'Opera del Duomo|?Museo dell'Opera del Duomo Pisa|mus|3|50|1|8|Le sculture originali e una vista insolita sulla Torre.|
+Piazza dei Cavalieri|Piazza dei Cavalieri|pia|1|30|0|0|La piazza disegnata da Vasari, sede della Normale.|
+Borgo Stretto|?Borgo Stretto Pisa|pia|2|40|0|0|La via dei portici e dei negozi.|
+Lungarni|?Lungarno Pacinotti Pisa|pan|1|45|0|0|La passeggiata lungo il fiume, splendida al tramonto.|s
+Santa Maria della Spina|Santa Maria della Spina|chi|2|20|1|2|Piccolo gioiello gotico sulla riva dell'Arno.|
+Murale Tuttomondo di Keith Haring|Tuttomondo|mon|2|20|0|0|Uno degli ultimi grandi murales dell'artista.|
+Palazzo Blu|Palazzo Blu|mus|2|75|1|12|Grandi mostre sul lungarno.|c1
+Museo delle Navi Antiche|?Museo delle Navi Antiche di Pisa|mus|2|90|1|10|Navi romane ritrovate quasi intatte.|c1 c2
+Orto Botanico|Orto botanico di Pisa|par|3|50|1|4|L'orto universitario più antico del mondo.|
+Mura di Pisa|?Mura di Pisa Torre Santa Maria|pan|2|60|1|5|Passeggiata sulle mura medievali con vista sulla Torre.|
+Piazza delle Vettovaglie|?Piazza delle Vettovaglie Pisa|mer|3|45|0|0|Il mercatino antico e i locali degli studenti.|
+Museo Nazionale di San Matteo|Museo Nazionale di San Matteo|mus|4|60|1|5|Pittura toscana medievale, quasi senza turisti.|c1
+Parco di San Rossore|Migliarino, San Rossore, Massaciuccoli Regional Park|par|3|120|0|0|Pineta e daini a pochi minuti dalla città.|
+Marina di Pisa e Tirrenia|Tirrenia|spi|3|180|0|0|Le spiagge dei pisani.|
+Lucca|Lucca|esc|1|240|0|0|Le mura da girare in bicicletta e la torre con gli alberi, 30 minuti di treno.|
+Volterra|Volterra|esc|3|270|0|0|Borgo etrusco e teatro romano.|
+Giro sull'Arno in battello|?Lungarno Galilei Pisa|div|3|60|1|15|La città vista dal fiume, da primavera ad autunno.|
+
+## siena|Siena|Italia|43.3188,11.3308|Italia|eu|
+@st|Stazione di Siena|autobus per il centro
+@st|Autostazione di Piazza Gramsci|bus veloci da Firenze
+@tip|Il biglietto unico Opa Si Pass comprende Duomo, Libreria, Battistero e Facciatone.
+Piazza del Campo|Piazza del Campo|pia|1|45|0|0|La piazza a conchiglia dove si corre il Palio.|
+Duomo di Siena|Siena Cathedral|chi|1|75|1|8|Marmi bianchi e neri, pavimento istoriato e opere di Bernini.|
+Torre del Mangia|Torre del Mangia|pan|1|50|1|10|Quattrocento gradini e la vista sui tetti.|
+Palazzo Pubblico e Museo Civico|Palazzo Pubblico|mus|1|75|1|6|Gli affreschi del Buon Governo di Lorenzetti.|
+Libreria Piccolomini|Piccolomini Library|mon|2|20|1|5|Sala affrescata da Pinturicchio dentro il Duomo.|
+Facciatone e Museo dell'Opera|Museo dell'Opera del Duomo (Siena)|pan|1|60|1|8|La Maestà di Duccio e la terrazza sul duomo mai finito.|
+Battistero di San Giovanni|Battistero di San Giovanni (Siena)|chi|3|25|1|5|Il fonte con le formelle di Donatello e Ghiberti.|
+Santa Maria della Scala|Santa Maria della Scala (Siena)|mus|2|90|1|9|L'antico ospedale dei pellegrini, oggi grande museo.|c2
+Basilica di San Domenico|Basilica of San Domenico, Siena|chi|2|30|0|0|Le reliquie di Santa Caterina.|
+Santuario di Santa Caterina|Shrine of Saint Catherine|chi|3|30|0|0|La casa natale della patrona d'Italia.|
+Pinacoteca Nazionale|Pinacoteca Nazionale (Siena)|mus|3|75|1|8|L'oro della pittura senese.|c1
+Fontebranda|Fontebranda|mon|3|15|0|0|La fonte medievale più grande della città.|
+Orto de' Pecci|?Orto de' Pecci Siena|par|3|40|0|0|Un angolo di campagna sotto Piazza del Campo.|
+Fortezza Medicea|Fortezza Medicea, Siena|par|3|40|0|0|Passeggiata sui bastioni, bella al tramonto.|s
+Museo di una Contrada|?Museo Contrada della Civetta Siena|mus|4|45|2|5|I costumi e i drappi del Palio: si visita su appuntamento.|b7
+Via Banchi di Sopra|?Via Banchi di Sopra Siena|pia|2|40|0|0|La via dei palazzi, con Piazza Salimbeni e i panforti.|
+San Gimignano|San Gimignano|esc|1|210|0|0|Il borgo delle torri.|
+Monteriggioni|Monteriggioni|esc|2|90|1|5|Il castello con le mura intatte citato da Dante.|
+Val d'Orcia: Pienza e Montepulciano|Pienza|esc|1|330|0|0|Le colline più fotografate della Toscana, meglio in auto.|
+Abbazia di San Galgano|Abbey of San Galgano|esc|3|150|1|5|La chiesa senza tetto e la spada nella roccia.|
+Chianti e cantine|Castellina in Chianti|esc|3|240|1|25|Strade tra vigneti e degustazioni.|
+Enoteca e dolci senesi|?Pasticceria Nannini Siena|mer|2|30|1|7|Ricciarelli, panforte e cavallucci.|
+Il Palio di Siena|?Piazza del Campo Siena|div|2|180|0|0|La corsa dei cavalli, solo il 2 luglio e il 16 agosto. Negli altri giorni guarda i musei di contrada.|s x
+
+## bari|Bari|Italia|41.1280,16.8700|Italia|eu|
+@ap|Aeroporto Karol Wojtyła (BRI)|treno per il centro in 15 minuti
+@st|Stazione Bari Centrale|treni per tutta la Puglia
+@tip|In molte chiese e nei trulli porta contanti: non tutti accettano le carte.
+Basilica di San Nicola|Basilica di San Nicola|chi|1|45|0|0|La chiesa romanica che custodisce le reliquie del santo.|
+Bari Vecchia|?Bari Vecchia|qua|1|90|0|0|Vicoli bianchi e panni stesi nel cuore antico.|
+Strada delle Orecchiette|?Arco Basso Bari|mer|1|30|0|0|Le signore che fanno la pasta a mano davanti a casa.|m
+Cattedrale di San Sabino|Bari Cathedral|chi|1|35|1|4|Romanico pugliese con scavi sotterranei.|
+Castello Svevo|Castello Svevo (Bari)|pal|1|75|1|10|La fortezza di Federico II.|c2
+Lungomare Nazario Sauro|?Lungomare Nazario Sauro Bari|pan|1|50|0|0|Uno dei lungomari più belli d'Italia.|s
+Teatro Petruzzelli|Teatro Petruzzelli|div|2|50|1|5|Il grande teatro rosso rinato dopo l'incendio.|
+Via Sparano|?Via Sparano Bari|pia|3|40|0|0|La via dei negozi del quartiere murattiano.|
+Mercato del pesce e N'derre a la lanze|?N'derr a la lanz Bari|mer|2|40|0|0|Il molo dove i pescatori vendono polpo e ricci crudi.|m
+Pinacoteca Corrado Giaquinto|Pinacoteca Metropolitana di Bari|mus|3|60|1|5|Pittura pugliese e veneziana con vista sul mare.|c1
+Museo Archeologico di Santa Scolastica|?Museo Archeologico Santa Scolastica Bari|mus|3|60|1|5|Reperti della Puglia antica sul bastione.|c1
+Piazza Mercantile|?Piazza Mercantile Bari|pia|2|30|0|0|La colonna della giustizia e i locali della sera.|s
+Spiaggia Pane e Pomodoro|?Spiaggia Pane e Pomodoro Bari|spi|3|120|0|0|La spiaggia cittadina.|
+Chiesa Russa|Russian Church, Bari|chi|4|30|0|0|La chiesa ortodossa con la cupola verde.|
+Alberobello e i trulli|Alberobello|esc|1|210|0|0|Il paese delle case a cono, patrimonio Unesco.|
+Polignano a Mare|Polignano a Mare|esc|1|210|0|0|Case a picco sul mare e la spiaggia di Lama Monachile.|
+Monopoli|Monopoli|esc|2|180|0|0|Porto antico e calette.|
+Ostuni|Ostuni|esc|2|210|0|0|La città bianca.|
+Grotte di Castellana|Castellana Caves|esc|2|180|2|20|Tre chilometri di grotte fino alla Grotta Bianca.|b3
+Castel del Monte|Castel del Monte, Apulia|esc|1|180|1|10|Il misterioso castello ottagonale di Federico II.|
+Trani|Trani Cathedral|esc|2|180|0|0|La cattedrale bianca sul mare.|
+Zoosafari di Fasano|?Zoosafari Fasano|div|4|300|1|32|Safari in auto e parco divertimenti.|
+Parco 2 Giugno|?Parco 2 Giugno Bari|par|4|45|0|0|Il parco più grande della città.|
+
+## matera|Matera|Italia|40.6664,16.6043|Italia|eu|
+@st|Stazione Matera Centrale|treni FAL da Bari in circa un'ora e mezza
+@tip|Nei Sassi ci sono molte scale: scarpe comode e valigie piccole.
+Sasso Barisano|?Sasso Barisano Matera|qua|1|90|0|0|Le case scavate nella roccia, oggi botteghe e hotel.|
+Sasso Caveoso|?Sasso Caveoso Matera|qua|1|90|0|0|La parte più antica e suggestiva dei Sassi.|
+Cattedrale|Matera Cathedral|chi|1|40|0|0|In cima alla Civita, tra i due Sassi.|
+Casa Grotta di Vico Solitario|?Casa Grotta di Vico Solitario Matera|mus|1|30|1|5|Come viveva una famiglia con gli animali fino agli anni Cinquanta.|
+Belvedere di Murgia Timone|?Belvedere Murgia Timone Matera|pan|1|60|0|0|La vista da cartolina sui Sassi, dall'altra parte della gravina.|s
+Palombaro Lungo|?Palombaro Lungo Matera|mon|1|35|2|3|La grande cisterna sotterranea sotto la piazza.|b2
+Santa Maria de Idris|?Santa Maria de Idris Matera|chi|1|30|1|4|Chiesa rupestre scavata nello sperone di roccia.|
+San Pietro Caveoso|San Pietro Caveoso|chi|2|20|0|0|La chiesa affacciata sul burrone.|
+Cripta del Peccato Originale|Crypt of Original Sin|esc|2|90|2|10|La Cappella Sistina delle chiese rupestri, fuori città.|b7
+MUSMA|?MUSMA Matera|mus|2|75|1|7|Sculture contemporanee dentro le grotte di un palazzo.|c1
+Museo Ridola|National Museum of Matera|mus|3|60|1|5|La storia più antica della Basilicata.|
+Palazzo Lanfranchi|?Palazzo Lanfranchi Matera|mus|3|60|1|5|Carlo Levi e il grande quadro Lucania '61.|
+Casa Noha|?Casa Noha Matera|mus|2|30|1|6|La storia di Matera in un racconto multimediale del FAI.|
+Piazza Vittorio Veneto|?Piazza Vittorio Veneto Matera|pia|1|30|0|0|La piazza della passeggiata serale.|s
+San Giovanni Battista|?Chiesa San Giovanni Battista Matera|chi|3|20|0|0|Romanico pugliese del Duecento.|
+San Francesco d'Assisi|?Chiesa di San Francesco d'Assisi Matera|chi|3|20|0|0|Facciata barocca in pieno centro.|
+Convicinio di Sant'Antonio|?Convicinio di Sant'Antonio Matera|chi|3|30|0|0|Quattro chiese rupestri trasformate in cantine.|
+Ponte tibetano della Gravina|?Ponte Tibetano Gravina Matera|div|2|90|0|0|Il sentiero che attraversa il canyon sotto la città.|m
+Castello Tramontano|Castello Tramontano|pal|4|30|0|0|Castello incompiuto con parco panoramico.|
+Forni del pane di Matera|?Panificio Paoluccio Matera|mer|2|25|0|0|Il pane tipico a forma di cornetto.|m
+Gravina in Puglia e il ponte acquedotto|Gravina in Puglia|esc|3|180|0|0|Il ponte visto in un film di James Bond.|
+Craco, il paese fantasma|Craco|esc|2|210|2|10|Il borgo abbandonato dei film, con visita guidata.|b3
+Parco della Murgia Materana|?Parco della Murgia Materana Jazzo Gattini|par|2|120|0|0|Sentieri tra chiese rupestri e grotte.|m
+
+## lecce|Lecce|Italia|40.3529,18.1743|Italia|eu|salento
+@ap|Aeroporto del Salento, Brindisi (BDS)|navetta per Lecce in 40 minuti
+@st|Stazione di Lecce|a 15 minuti a piedi dal centro
+@tip|Per le spiagge del Salento serve l'auto: i bus estivi sono pochi.
+Basilica di Santa Croce|Basilica of Santa Croce, Lecce|chi|1|40|1|7|Il trionfo del barocco leccese.|
+Piazza del Duomo|Lecce Cathedral|pia|1|45|1|7|Una piazza chiusa come un cortile, magica la sera.|s
+Anfiteatro romano e Piazza Sant'Oronzo|Roman amphitheatre of Lecce|mon|1|30|0|0|L'anfiteatro nel salotto della città.|
+Teatro Romano|?Teatro Romano Lecce|mon|3|30|1|3|Piccolo teatro antico tra i palazzi.|
+Castello Carlo V|Castle of Charles V, Lecce|pal|2|60|1|10|La fortezza cinquecentesca con mostre.|
+Museo Faggiano|?Museo Faggiano Lecce|mus|2|40|1|5|Duemila anni di storia scoperti riparando un tubo.|
+Porta Napoli|?Porta Napoli Lecce|mon|2|15|0|0|L'arco d'ingresso al centro storico.|
+Museo Castromediano|Museo Sigismondo Castromediano|mus|3|60|0|0|Il museo più antico della Puglia.|c1
+San Matteo|?Chiesa di San Matteo Lecce|chi|3|20|1|7|Facciata barocca tutta curve.|
+Botteghe della cartapesta|?Via Vittorio Emanuele II Lecce|mer|3|40|0|0|L'artigianato tipico: statue di cartapesta e pietra leccese.|
+Pasticciotto e caffè leccese|?Caffè Alvino Lecce|mer|1|30|1|5|Il dolce di crema caldo e il caffè con latte di mandorla.|m
+Villa Comunale|?Villa Comunale Garibaldi Lecce|par|4|30|0|0|Il giardino pubblico con i busti dei leccesi illustri.|
+Santi Niccolò e Cataldo|Santi Niccolò e Cataldo|chi|4|40|0|0|Chiesa normanna del 1180 vicino al cimitero.|
+Must e conventi|?MUST Museo Storico Città di Lecce|mus|4|50|1|5|Storia della città in un ex monastero.|c1
+Otranto|Otranto|esc|1|240|1|5|Il mosaico dell'albero della vita e il mare turchese.|
+Gallipoli|Gallipoli, Apulia|esc|1|240|0|0|La città vecchia su un'isola e i tramonti sullo Ionio.|s
+Grotta della Poesia|?Grotta della Poesia Roca Vecchia|esc|1|120|1|3|La piscina naturale nella roccia.|
+Punta Prosciutto|?Punta Prosciutto Porto Cesareo|spi|2|210|0|0|Sabbia bianca e acqua bassa.|
+Torre dell'Orso e le Due Sorelle|?Torre dell'Orso|spi|2|180|0|0|Grande spiaggia con due faraglioni.|
+Pescoluse, le Maldive del Salento|?Pescoluse|spi|2|240|0|0|Chilometri di sabbia chiara a sud.|
+Santa Maria di Leuca|Santa Maria di Leuca|esc|2|240|0|0|Il faro alla fine della Puglia.|
+Galatina e Santa Caterina|Basilica of Santa Caterina d'Alessandria|esc|3|120|0|0|Gli affreschi che ricordano Giotto ad Assisi.|
+Sentiero Ciolo|?Ponte Ciolo Gagliano del Capo|pan|3|90|0|0|Il ponte a picco su una gola di mare, verso Leuca.|
+Corso di cucina salentina|?Via Libertini Lecce|div|3|150|2|60|Orecchiette e pasticciotti fatti a mano.|b3
+
+## palermo|Palermo|Italia|38.1157,13.3615|Italia|sic|
+@ap|Aeroporto Falcone e Borsellino (PMO)|treno e bus per il centro, 50 minuti
+@st|Stazione Palermo Centrale|in fondo a via Roma
+@tip|Nei mercati tieni contanti in tasca e zaino davanti.
+Cappella Palatina e Palazzo dei Normanni|Cappella Palatina|pal|1|105|2|19|I mosaici d'oro dei re normanni.|b2
+Cattedrale e tetti|Palermo Cathedral|chi|1|60|1|12|Le tombe reali e la passeggiata sui tetti.|
+Quattro Canti|Quattro Canti|pia|1|20|0|0|L'incrocio barocco al centro della città.|
+Fontana Pretoria|Fontana Pretoria|pia|1|20|0|0|La fontana detta della vergogna per le statue nude.|
+La Martorana e San Cataldo|Martorana|chi|1|40|1|2|Mosaici bizantini e le cupole rosse accanto.|
+Mercato di Ballarò|Ballarò|mer|1|60|0|0|Il mercato più antico: panelle, sfincione e voci dei venditori.|m
+Mercato della Vucciria|Vucciria|mer|2|60|0|0|Di giorno tranquillo, di notte street food e musica.|s
+Mercato del Capo|Mercato del Capo, Palermo|mer|2|50|0|0|Banchi di pesce e frutta vicino al Teatro Massimo.|m
+Teatro Massimo|Teatro Massimo|div|1|50|1|12|Il teatro d'opera più grande d'Italia, quello del Padrino III.|
+Catacombe dei Cappuccini|Capuchin catacombs of Palermo|mon|2|50|1|5|Migliaia di mummie: non adatto a tutti.|
+San Giovanni degli Eremiti|San Giovanni degli Eremiti|chi|2|35|1|6|Cupole rosse e chiostro con giardino.|
+Galleria Regionale Palazzo Abatellis|Galleria Regionale della Sicilia|mus|2|75|1|9|L'Annunciata di Antonello e il Trionfo della Morte.|c1
+Museo Archeologico Salinas|Antonio Salinas Regional Archaeological Museum|mus|3|75|1|8|Le metope dei templi di Selinunte.|c1
+Museo delle Marionette|Museo internazionale delle marionette Antonio Pasqualino|mus|3|60|1|5|Pupi siciliani e burattini di tutto il mondo.|
+Spettacolo dell'Opera dei Pupi|?Teatro dei Pupi Cuticchio Palermo|div|2|70|2|12|I paladini di legno, patrimonio Unesco.|s b3
+Oratorio di Santa Cita|Oratory of the Rosary of Santa Cita|chi|3|30|1|6|Gli stucchi bianchissimi di Serpotta.|
+La Kalsa e piazza Marina|Kalsa|qua|2|60|0|0|Il quartiere arabo con il ficus gigante.|
+Orto Botanico|Orto Botanico dell'Università di Palermo|par|3|75|1|7|Piante tropicali e ficus monumentali.|
+Palazzina Cinese e Parco della Favorita|Chinese Palace, Palermo|pal|4|60|1|6|La casa orientale dei Borbone.|c1
+La Zisa|Zisa, Palermo|pal|3|50|1|6|Palazzo arabo-normanno patrimonio Unesco.|
+Monte Pellegrino e Santa Rosalia|Monte Pellegrino|pan|2|105|0|0|Il santuario nella grotta e la vista sul golfo.|
+Spiaggia di Mondello|Mondello|spi|1|210|0|0|Sabbia bianca e stabilimento Liberty.|
+Duomo di Monreale|Monreale Cathedral|esc|1|150|1|13|Seimila metri quadrati di mosaici d'oro.|
+Cefalù|Cefalù|esc|1|270|0|0|Duomo normanno e spiaggia nel borgo, un'ora di treno.|
+Segesta|Segesta|esc|3|180|1|10|Il tempio dorico solitario tra le colline.|
+
+## catania|Catania|Italia|37.5027,15.0873|Italia|sic|etna
+@ap|Aeroporto Fontanarossa (CTA)|Alibus per il centro in 20 minuti
+@st|Stazione Catania Centrale|treni per Siracusa e Taormina
+@tip|Sull'Etna fa freddo anche d'estate: giacca e scarpe chiuse.
+Piazza Duomo e l'Elefante|Piazza del Duomo, Catania|pia|1|30|0|0|La fontana simbolo della città, u Liotru.|
+Cattedrale di Sant'Agata|Catania Cathedral|chi|1|40|0|0|La chiesa della patrona, con la tomba di Bellini.|
+La Pescheria|?La Pescheria Catania|mer|1|50|0|0|Il mercato del pesce più teatrale di Sicilia.|c0 m
+Via Etnea|Via Etnea|pia|1|60|0|0|La via del passeggio con il vulcano sullo sfondo.|
+Monastero dei Benedettini|Monastero di San Nicolò l'Arena|mon|1|75|1|9|Uno dei monasteri più grandi d'Europa.|
+Teatro Romano|Roman theatre of Catania|mon|2|50|1|6|Teatro antico circondato dalle case.|
+Castello Ursino|Castello Ursino|pal|2|75|1|10|La fortezza sveva scampata alla lava, oggi museo.|
+Via dei Crociferi|Via Crociferi|pia|2|30|0|0|La via più barocca, con quattro chiese in duecento metri.|
+Teatro Massimo Bellini|Teatro Massimo Bellini|div|3|50|1|6|Il teatro dedicato al compositore catanese.|
+Badia di Sant'Agata|Church of the Badia di Sant'Agata|pan|1|35|1|5|La cupola con la vista migliore sul centro.|
+Villa Bellini|Giardino Bellini|par|2|40|0|0|Il giardino pubblico con vista sull'Etna.|
+Anfiteatro Romano|Amphitheatre of Catania|mon|3|20|0|0|I resti sotto piazza Stesicoro.|
+Le Ciminiere e Museo dello Sbarco|?Le Ciminiere Catania|mus|3|90|1|4|Lo sbarco in Sicilia del 1943 ricostruito.|c1
+Museo Civico Belliniano|?Museo Belliniano Catania|mus|4|40|1|5|La casa natale di Vincenzo Bellini.|
+Street food: arancini e cipolline|?Savia Pasticceria Catania|mer|1|30|1|6|La tappa golosa davanti a Villa Bellini.|
+Spiaggia della Playa|?Lido Playa Catania|spi|3|180|0|0|Il lungo litorale di sabbia.|
+Etna, crateri e funivia|Mount Etna|esc|1|360|2|50|Il vulcano attivo più alto d'Europa: funivia e guide dal Rifugio Sapienza.|b3 m
+Taormina e il Teatro Greco|Ancient theatre of Taormina|esc|1|300|1|14|Il teatro con l'Etna e il mare sullo sfondo.|
+Isola Bella|Isola Bella (Sicily)|spi|2|180|1|4|La piccola isola collegata da una lingua di ghiaia.|
+Aci Castello e Aci Trezza|Aci Castello|esc|2|150|1|3|Il castello di lava e i Faraglioni dei Ciclopi.|
+Gole dell'Alcantara|Alcantara (river)|esc|2|210|1|13|Canyon di basalto con acqua gelata.|
+
+## siracusa|Siracusa|Italia|37.0600,15.2930|Italia|sic|syracuse;ortigia;noto
+@ap|Aeroporto di Catania (CTA)|bus diretto in poco più di un'ora
+@st|Stazione di Siracusa|navetta per Ortigia
+@tip|A Ortigia le auto dei non residenti sono limitate: parcheggia al Talete.
+Ortigia|Ortygia|qua|1|120|0|0|L'isola del centro storico, tutta vicoli e mare.|
+Piazza Duomo|?Piazza Duomo Siracusa|pia|1|30|0|0|Una delle piazze più belle d'Italia.|s
+Cattedrale di Siracusa|Cathedral of Syracuse|chi|1|40|1|2|Una chiesa costruita dentro un tempio greco.|
+Parco Archeologico della Neapolis|?Parco Archeologico Neapolis Siracusa|mon|1|150|1|17|Teatro greco, anfiteatro e latomie.|m
+Teatro Greco|Greek Theatre of Syracuse|mon|1|45|1|0|Le tragedie classiche da maggio a luglio. Incluso nel parco.|
+Orecchio di Dionisio|Ear of Dionysius|mon|1|25|1|0|La grotta con l'eco. Inclusa nel parco.|
+Fonte Aretusa|Fountain of Arethusa|mon|2|20|0|0|La sorgente con i papiri in riva al mare.|
+Castello Maniace|Castello Maniace|pal|2|50|1|9|La fortezza sulla punta dell'isola.|
+Tempio di Apollo|Temple of Apollo (Syracuse)|mon|2|15|0|0|Il tempio dorico più antico della Sicilia.|
+Mercato di Ortigia|?Mercato di Ortigia Siracusa|mer|1|50|0|0|Pesce, pistacchi e i panini famosi.|c0 m
+Museo Archeologico Paolo Orsi|Museo Archeologico Regionale Paolo Orsi|mus|2|105|1|12|Uno dei musei archeologici più importanti d'Europa.|c1
+Galleria di Palazzo Bellomo|Galleria Regionale di Palazzo Bellomo|mus|3|60|1|10|L'Annunciazione di Antonello da Messina.|c1
+Catacombe di San Giovanni|Catacombs of San Giovanni, Syracuse|mon|3|50|1|10|Gallerie paleocristiane, solo con guida.|c1
+Santuario della Madonna delle Lacrime|Our Lady of Tears|chi|3|30|0|0|La grande chiesa a cono visibile da lontano.|
+Miqwe, bagno ebraico|?Miqwe Ortigia Siracusa|mon|3|35|1|5|Vasche rituali scavate sotto un palazzo.|
+Museo dei Pupi|?Teatro dei Pupi Siracusa Vaccaro Mauceri|div|3|60|1|12|Spettacolo e museo dei paladini siciliani.|s
+Giro in barca di Ortigia|?Porto Piccolo Siracusa|div|2|75|1|15|Le grotte marine intorno all'isola.|
+Spiaggia di Fontane Bianche|?Fontane Bianche Siracusa|spi|3|180|0|0|Sabbia chiara e acqua trasparente.|
+Noto|Noto, Sicily|esc|1|210|0|0|La capitale del barocco siciliano.|
+Marzamemi|Marzamemi|esc|2|150|0|0|Il borgo dei pescatori con la tonnara.|s
+Riserva di Vendicari|Vendicari|esc|2|210|1|3.5|Spiagge selvagge e fenicotteri.|
+Ragusa Ibla e Modica|Ragusa, Sicily|esc|2|330|0|0|Il barocco di Montalbano e il cioccolato di Modica.|
+Forte Vigliena e il lungomare|?Forte Vigliena Siracusa|pan|2|30|0|0|La passeggiata con i solarium sugli scogli.|s
+Riserva del Plemmirio|?Plemmirio Siracusa|par|3|120|0|0|Scogliere e acque limpidissime.|
+
+## trieste|Trieste|Italia|45.6495,13.7768|Italia|eu|
+@ap|Aeroporto di Trieste (TRS)|treno per il centro in 30 minuti
+@st|Stazione Trieste Centrale|due ore da Venezia
+@tip|Il caffè ha nomi suoi: «nero» è l'espresso, «capo» è il macchiato.
+Piazza Unità d'Italia|Piazza Unità d'Italia|pia|1|40|0|0|La piazza sul mare più grande d'Europa.|s
+Castello di Miramare|Miramare Castle|pal|1|120|1|12|Il castello bianco sul golfo, con il parco.|
+Castello di San Giusto|San Giusto Castle|pal|1|60|1|6|La fortezza sul colle con la vista sulla città.|
+Cattedrale di San Giusto|Trieste Cathedral|chi|2|30|0|0|Due chiese unite, con mosaici bizantini.|
+Molo Audace|Molo Audace|pan|1|30|0|0|La passeggiata sul mare al tramonto.|s
+Canal Grande e Ponte Rosso|Canal Grande (Trieste)|pia|1|30|0|0|Il canale con la statua di James Joyce.|
+Caffè San Marco e caffè storici|Caffè San Marco|mer|2|45|1|6|I caffè degli scrittori: Svevo, Joyce e Saba.|
+Teatro Romano|Roman theatre, Trieste|mon|2|15|0|0|Il teatro antico ai piedi del colle.|
+Risiera di San Sabba|Risiera di San Sabba|mus|2|75|0|0|L'unico campo di sterminio nazista in Italia. Gratuito.|
+Museo Revoltella|Revoltella Museum|mus|3|90|1|8|Palazzo nobile e arte moderna.|c2
+Grotta Gigante|Grotta Gigante|esc|1|120|1|16|Una delle grotte turistiche più grandi del mondo.|c1
+Faro della Vittoria|Victory Lighthouse|pan|2|40|1|3|Faro monumentale sul golfo.|
+Strada Napoleonica|?Strada Napoleonica Opicina|pan|2|90|0|0|Passeggiata a picco sul mare.|
+Museo Joyce e Svevo|?Museo LETS Letteratura Trieste|mus|4|50|0|0|I grandi scrittori della città.|
+Sinagoga|Synagogue of Trieste|chi|3|40|1|6|Una delle più grandi d'Europa.|c6
+Chiesa Serbo-Ortodossa di San Spiridione|Saint Spyridon Church, Trieste|chi|3|20|0|0|Cupole azzurre e interni d'oro.|
+Città Vecchia e Arco di Riccardo|Arch of Riccardo|qua|3|45|0|0|I vicoli del vecchio ghetto con antiquari.|
+Barcola|Barcola|spi|2|150|0|0|Il lungomare dove i triestini prendono il sole.|
+Immaginario Scientifico|?Immaginario Scientifico Trieste Porto Vecchio|mus|4|90|1|9|Museo interattivo per bambini nel porto vecchio.|c1
+Buffet da Pepi|?Buffet da Pepi Trieste|mer|2|45|1|15|Il piatto misto di maiale, eredità austriaca.|c0
+Osmize del Carso|?Prosecco Trieste|mer|3|105|1|18|Case contadine che vendono vino e salumi in certi periodi dell'anno.|
+Muggia|Muggia|esc|3|150|0|0|Borgo veneziano raggiungibile in battello.|
+Aquileia e i mosaici|Basilica di Santa Maria Assunta, Aquileia|esc|2|210|1|5|Il pavimento a mosaico paleocristiano più grande d'Occidente.|
+Parco di San Giovanni|?Parco di San Giovanni Trieste roseto|par|3|60|0|0|Cinquemila rose nell'ex ospedale di Basaglia.|
+Tram di Opicina|?Piazza Oberdan Trieste|div|2|60|1|4|Il vecchio tram che sale sul Carso. Verifica se è in servizio.|

@@ -1,0 +1,305 @@
+# nome|voce Wikipedia (o ?ricerca)|tipo|livello|minuti|0 gratis 1 pagamento 2 prenota|euro|descrizione|note: c1=chiuso lunedì, m=mattina, s=sera, b7=prenota 7 giorni prima
+++ roma
+MAXXI|MAXXI|mus|3|90|1|15|Arte e architettura contemporanea nell'edificio di Zaha Hadid, al Flaminio.|c1
+Centrale Montemartini|Centrale Montemartini|mus|4|75|1|11|Statue romane tra le macchine di una vecchia centrale elettrica.|c1
+Galleria Nazionale d'Arte Moderna|Galleria Nazionale d'Arte Moderna|mus|3|90|1|15|Canova, Klimt, Van Gogh e l'arte italiana dell'Ottocento e Novecento.|c1
+Museo Nazionale Romano (Palazzo Massimo)|National Roman Museum|mus|3|75|1|12|Il Pugile in riposo e gli affreschi della villa di Livia, vicino a Termini.|c1
+Galleria Spada|Galleria Spada|mus|4|45|1|6|La finta prospettiva di Borromini: un corridoio di 8 metri che ne sembra 30.|c2
+Villa Farnesina|Villa Farnesina|pal|3|50|1|12|Gli affreschi di Raffaello in una villa rinascimentale di Trastevere.|c0
+Sant'Ignazio di Loyola|Sant'Ignazio, Rome|chi|3|25|0|0|La finta cupola dipinta da Andrea Pozzo e lo specchio per ammirare il soffitto.|
+Stadio Olimpico e Foro Italico|Stadio Olimpico|div|4|60|1|15|Partite di Roma e Lazio e le statue di marmo dello Stadio dei Marmi.|
+Bioparco di Roma|Bioparco di Roma|div|4|150|1|19|Lo zoo dentro Villa Borghese, comodo con i bambini.|
+Tivoli: Villa d'Este e Villa Adriana|Villa d'Este|esc|3|300|1|25|Le fontane rinascimentali e la villa dell'imperatore Adriano, a 30 km da Roma.|c1
+++ parigi
+Centre Pompidou|Centre Pompidou|mus|3|20|0|0|L'edificio con i tubi colorati. Chiuso per lavori fino al 2030 circa: si vede da fuori.|
+Museo Carnavalet|Carnavalet Museum|mus|3|75|0|0|Il Carnavalet racconta la storia di Parigi in due palazzi del Marais. Gratuito.|c1
+Cité des Sciences e La Villette|Cité des Sciences et de l'Industrie|mus|4|150|1|15|Il più grande museo della scienza d'Europa, con un grande parco sul canale.|c1
+Museo di Storia Naturale e Jardin des Plantes|Jardin des Plantes|par|3|90|0|0|Giardino botanico con serre e la Grande Galerie dell'evoluzione.|
+Moulin Rouge|Moulin Rouge|div|3|120|2|100|Il cabaret più famoso del mondo, ai piedi di Montmartre. Da fuori è gratis.|s b14
+Marché des Enfants Rouges|Marché des Enfants Rouges|mer|3|60|0|0|Il mercato coperto più antico di Parigi, con banchi dove pranzare.|c1
+Rue Mouffetard|Rue Mouffetard|mer|3|60|0|0|Via di botteghe, formaggi e mercato nel Quartiere Latino.|m
+Mercato delle pulci di Saint-Ouen|Saint-Ouen, Seine-Saint-Denis|mer|4|120|0|0|Il più grande mercato dell'antiquariato del mondo. Aperto da sabato a lunedì.|
+Disneyland Paris|Disneyland Paris|div|2|480|2|85|Due parchi a tema a 40 minuti di RER A dal centro. Occupa tutta la giornata.|b7
+Champ-de-Mars|Champ de Mars|par|2|45|0|0|Il prato sotto la Torre Eiffel: perfetto la sera, quando la torre brilla.|s
+Promenade plantée|Coulée verte René-Dumont|par|4|60|0|0|Giardino sospeso su una vecchia ferrovia, vicino alla Bastiglia.|
+La Défense e Grande Arche|Grande Arche|pan|4|60|0|0|I grattacieli di Parigi e l'arco moderno allineato agli Champs-Élysées.|
+++ londra
+London Transport Museum|London Transport Museum|mus|3|90|1|28|Autobus rossi e vagoni storici della metro, a Covent Garden.|
+Wallace Collection|Wallace Collection|mus|3|75|0|0|Dipinti, armature e mobili in una casa nobiliare. Gratuito.|
+Sir John Soane's Museum|Sir John Soane's Museum|mus|3|60|0|0|La casa stracolma di reperti di un architetto del Settecento. Gratuito.|c1 c2
+Museo di Sherlock Holmes|Sherlock Holmes Museum|mus|3|45|1|22|La casa di Baker Street 221b ricostruita come nei romanzi.|
+Madame Tussauds|Madame Tussauds London|div|3|105|2|40|Le statue di cera più famose del mondo.|b3
+Musical nel West End|West End theatre|div|2|150|2|60|Una serata a teatro: Il Re Leone, Les Misérables e altri grandi spettacoli.|s b14
+Stadio di Wembley|Wembley Stadium|div|4|90|1|28|Visita guidata allo stadio nazionale inglese.|
+Emirates Stadium|Emirates Stadium|div|4|90|1|32|La casa dell'Arsenal, con visita e museo.|
+Highgate Cemetery|Highgate Cemetery|par|4|75|1|12|Cimitero vittoriano nel bosco, con la tomba di Karl Marx.|
+Hampstead Heath|Hampstead Heath|pan|3|90|0|0|Grande parco selvaggio; da Parliament Hill si vede tutta la città.|
+Columbia Road Flower Market|Columbia Road Flower Market|mer|4|60|0|0|Mercato dei fiori, solo la domenica mattina.|c1 c2 c3 c4 c5 c6 m
+Little Venice|Little Venice, London|qua|4|60|0|0|Canali e barche-casa; da qui parte il battello per Camden.|
+Millennium Bridge|Millennium Bridge, London|pan|2|20|0|0|Il ponte pedonale tra St Paul's e la Tate Modern.|
+Stonehenge|Stonehenge|esc|3|300|2|30|Il cerchio di pietre preistorico, a circa due ore da Londra.|b7
+++ barcellona
+CosmoCaixa|CosmoCaixa Barcelona|mus|3|120|1|8|Museo della scienza con un pezzo di foresta amazzonica allagata.|
+MACBA e il Raval|Barcelona Museum of Contemporary Art|mus|3|75|1|12|Arte contemporanea nell'edificio bianco di Richard Meier.|c2
+Museu d'Història de Barcelona|Barcelona City History Museum|mus|3|75|1|9|Le rovine della città romana sotto Plaça del Rei.|c1
+Aquàrium di Barcellona|Aquarium Barcelona|div|3|105|1|29|Il tunnel di vetro tra gli squali, al Port Vell.|
+Spettacolo di flamenco|?Tablao Flamenco Cordobes|div|3|75|2|45|Una serata di flamenco in un locale sulla Rambla.|s b3
+Funivia di Montjuïc|Montjuïc cable car|pan|3|30|1|18|Cabine panoramiche fino al castello, con vista su città e porto.|
+Hospital de la Santa Creu|Hospital de la Santa Creu, Barcelona|mon|4|30|0|0|Cortili gotici e aranci nell'antico ospedale del Raval.|
+Torre Glòries|Torre Glòries|pan|3|60|1|15|Grattacielo colorato con terrazza panoramica a 125 metri.|
+Parc del Laberint d'Horta|Parc del Laberint d'Horta|par|4|75|1|2|Il giardino più antico della città, con un labirinto di cipressi.|
+PortAventura|PortAventura World|esc|3|420|2|50|Grande parco di divertimenti a circa un'ora e un quarto, vicino a Salou.|b3
+Girona|Girona|esc|3|300|0|0|Case colorate sul fiume e mura medievali, 40 minuti in treno veloce.|
+++ newyork
+The Frick Collection|Frick Collection|mus|3|90|1|28|Vermeer, Rembrandt e Goya in una villa della Fifth Avenue.|c2
+Brooklyn Museum|Brooklyn Museum|mus|4|120|1|18|Grande museo d'arte ed egizio, accanto a Prospect Park.|c1 c2
+Sede delle Nazioni Unite|Headquarters of the United Nations|mon|3|75|2|24|Visita guidata alle sale dell'ONU. Prenota e porta il passaporto.|c0 c6 b14
+Spettacolo a Broadway|Broadway theatre|div|1|150|2|110|Un musical a Times Square. Biglietti scontati ai botteghini TKTS.|s b14
+Madison Square Garden|Madison Square Garden|div|3|150|2|90|Partite di basket e hockey e grandi concerti.|s b14
+Yankee Stadium|Yankee Stadium|div|4|180|2|35|Una partita di baseball nel Bronx, da aprile a settembre.|
+Zoo del Bronx|Bronx Zoo|div|4|210|1|35|Uno degli zoo più grandi degli Stati Uniti.|
+Prospect Park|Prospect Park (Brooklyn)|par|4|75|0|0|Il parco di Brooklyn, degli stessi autori di Central Park.|
+Katz's Delicatessen|Katz's Delicatessen|mer|3|60|1|28|Il panino al pastrami più famoso della città, dal 1888.|
+Smorgasburg|Smorgasburg|mer|3|75|0|0|Mercato del cibo all'aperto a Williamsburg, il sabato da aprile a ottobre.|
+Governors Island|Governors Island|par|3|150|1|5|Isola-parco davanti a Manhattan, con vista sulla Statua della Libertà.|
+Museum of the City of New York|Museum of the City of New York|mus|4|75|1|22|La storia della città, in cima al Museum Mile.|
+Woodbury Common Outlet|Woodbury Common Premium Outlets|esc|4|300|0|0|Grande outlet a un'ora di autobus da Manhattan.|
+++ firenze
+Palazzo Strozzi|Palazzo Strozzi|pal|3|75|1|15|Palazzo rinascimentale con grandi mostre d'arte.|
+Museo Archeologico Nazionale|National Archaeological Museum, Florence|mus|3|75|1|8|La Chimera di Arezzo e una ricca collezione etrusca ed egizia.|
+Museo Novecento|?Museo Novecento Firenze|mus|4|60|1|9.5|Arte italiana del Novecento in piazza Santa Maria Novella.|c4
+Museo Ferragamo|Museo Salvatore Ferragamo|mus|4|45|1|10|Le scarpe create per le dive di Hollywood.|
+Cappella Brancacci|Brancacci Chapel|chi|3|40|2|10|Gli affreschi di Masaccio che hanno cambiato la pittura.|c2 b3
+Sinagoga e Museo Ebraico|Great Synagogue of Florence|chi|4|50|1|6.5|La grande cupola verde che si vede da tutta la città.|c6
+Parco delle Cascine|Parco delle Cascine|par|4|60|0|0|Il grande parco lungo l'Arno; il martedì mattina c'è il mercato.|
+Stadio Artemio Franchi|Stadio Artemio Franchi|div|4|120|1|30|La casa della Fiorentina, capolavoro di Pier Luigi Nervi.|
+Chianti e Greve|Greve in Chianti|esc|3|300|0|0|Colline, cantine e borghi del vino a sud di Firenze.|
+San Gimignano|San Gimignano|esc|2|240|0|0|Il borgo delle torri medievali, a circa un'ora.|
+++ venezia
+Museo Correr|Museo Correr|mus|2|75|1|30|La storia della Serenissima, con lo stesso biglietto del Palazzo Ducale.|
+Torre dell'Orologio|St Mark's Clock|mon|3|50|2|15|La torre dei Mori in piazza San Marco, solo con visita guidata.|b7
+Palazzo Grassi|Palazzo Grassi|mus|3|75|1|18|Grandi mostre d'arte contemporanea sul Canal Grande.|c2
+Ca' Pesaro|Ca' Pesaro|mus|3|75|1|14|Klimt, Chagall e arte orientale in un palazzo barocco.|c1
+Museo di Storia Naturale|Natural History Museum of Venice|mus|4|75|1|10|Dinosauri e fossili nel Fondaco dei Turchi, ideale con i bambini.|c1
+Chiesa della Pietà e concerti di Vivaldi|Pietà, Venice|div|3|75|2|35|Le Quattro Stagioni suonate nelle chiese veneziane.|s b3
+Isola di San Lazzaro degli Armeni|San Lazzaro degli Armeni|esc|4|120|2|10|L'isola-monastero armena: visita guidata nel pomeriggio.|b7
+Padova e la Cappella degli Scrovegni|Scrovegni Chapel|esc|2|240|2|16|Gli affreschi di Giotto, a 30 minuti di treno.|c1 b14
+++ amsterdam
+Straat Museum|?STRAAT Museum Amsterdam|mus|3|90|1|22|Street art gigante in un capannone dei vecchi cantieri navali.|
+Museo della Resistenza|Dutch Resistance Museum|mus|3|90|1|16|La vita durante l'occupazione nazista.|
+Museo dei Canali|Het Grachtenhuis|mus|4|60|1|17.5|Come sono nati i canali, in una casa del Seicento.|c1
+Madame Tussauds Amsterdam|Madame Tussauds Amsterdam|div|4|90|1|28|Statue di cera in piazza Dam.|
+Zoo Artis|Artis (zoo)|div|3|180|1|29|Lo zoo più antico dei Paesi Bassi, con acquario.|
+Johan Cruijff Arena|Johan Cruyff Arena|div|3|90|1|25|Lo stadio dell'Ajax, con visita a campo e spogliatoi.|
+This is Holland|?This is Holland Amsterdam|div|4|60|1|30|Un volo simulato sopra i Paesi Bassi.|
+Amsterdamse Bos|Amsterdamse Bos|par|4|120|0|0|Il grande bosco cittadino, da girare in bicicletta.|
+Mulino De Gooyer|De Gooyer|mon|3|45|0|0|Mulino a vento in città, con un birrificio accanto.|
+Haarlem|Haarlem|esc|3|180|0|0|Centro storico tranquillo e museo di Frans Hals, a 15 minuti di treno.|
+L'Aia e la Ragazza col turbante|Mauritshuis|esc|3|240|1|20|Vermeer al Mauritshuis, a 50 minuti di treno.|
+++ istanbul
+Museo Rahmi M. Koç|Rahmi M. Koç Museum|mus|3|120|1|10|Auto, treni, aerei e un sottomarino sul Corno d'Oro.|c1
+Miniatürk|Miniatürk|div|4|90|1|10|I monumenti della Turchia in miniatura.|
+Acquario di Istanbul|Istanbul Aquarium|div|4|120|1|25|Grande acquario con tunnel, vicino al mare.|
+Cisterna di Teodosio (Şerefiye)|Theodosius Cistern|mon|3|45|1|15|Cisterna bizantina con spettacolo di luci, meno affollata della Basilica.|
+Parco di Yıldız|Yıldız Park|par|4|60|0|0|Il bosco dei sultani sopra il Bosforo.|
+Mercato di Kadıköy|?Kadıköy Çarşı Istanbul|mer|3|75|0|0|Banchi di pesce, olive e dolci sulla sponda asiatica.|
+Torre Sapphire|Istanbul Sapphire|pan|4|45|1|12|Terrazza panoramica nel quartiere dei grattacieli.|
+++ praga
+Museo Nazionale della Tecnica|National Technical Museum (Prague)|mus|4|105|1|11|Aerei, locomotive e auto d'epoca, perfetto con i bambini.|c1
+Museo Kafka|Franz Kafka Museum|mus|3|60|1|12|La vita dello scrittore nella città che lo ha ispirato.|
+DOX|DOX Centre for Contemporary Art|mus|4|75|1|11|Arte contemporanea in una fabbrica, con un dirigibile sul tetto.|c1 c2
+Galleria Nazionale: Palazzo delle Fiere|Veletržní palác|mus|3|90|1|10|Picasso, Van Gogh e l'arte moderna ceca.|c1
+Crociera sulla Moldava|?Prague Boats Dvořákovo nábřeží|div|2|60|1|18|Giro in battello sotto il Ponte Carlo.|
+Zoo di Praga|Prague Zoo|div|3|210|1|13|Tra gli zoo più belli del mondo, in collina sul fiume.|
+Teatro Nero|?Black Light Theatre Srnec Prague|div|3|90|2|28|Spettacolo tipico di Praga con luci e figure che volano.|s b3
+Mercato di Havelská|?Havelské tržiště Praha|mer|3|30|0|0|Il mercato storico della Città Vecchia: frutta, dolci e souvenir.|
+Český Krumlov|Český Krumlov|esc|3|300|0|0|Borgo medievale in un'ansa del fiume, a circa due ore e mezza.|
+++ madrid
+CaixaForum|CaixaForum Madrid|mus|3|60|1|6|Mostre in una vecchia centrale, con giardino verticale.|
+Museo Lázaro Galdiano|Museum of Lázaro Galdiano|mus|4|75|1|8|Goya e Bosch in una villa tranquilla.|c1
+Museo del Romanticismo|Museo del Romanticismo (Madrid)|mus|4|50|1|3|Una casa dell'Ottocento con caffè in giardino.|c1
+Ermita de San Antonio de la Florida|Royal Chapel of St. Anthony of La Florida|chi|3|30|0|0|Gli affreschi di Goya e la sua tomba.|c1
+Spettacolo di flamenco|?Corral de la Morería Madrid|div|2|90|2|50|Flamenco dal vivo in uno dei locali storici.|s b7
+Casa de Campo e teleferico|Madrid Cable Car|div|3|75|1|6|La funivia sopra il grande parco a ovest della città.|
+Parque Warner|Parque Warner Madrid|div|4|420|2|35|Parco divertimenti dei supereroi e dei Looney Tunes.|b3
+Stadio Metropolitano|Metropolitano Stadium|div|3|90|1|24|La casa dell'Atlético, con museo interattivo.|
+Mercado de San Antón|?Mercado de San Antón Madrid|mer|3|60|0|0|Tapas e terrazza nel cuore di Chueca.|
+Quinta de los Molinos|Quinta de los Molinos|par|4|60|0|0|Parco di mandorli in fiore tra febbraio e marzo.|
+++ lisbona
+Museo delle Carrozze|National Coach Museum|mus|3|60|1|15|Le carrozze dorate dei re del Portogallo, a Belém.|c1
+Museo del Fado|Museu do Fado|mus|3|60|1|5|La storia della musica di Lisbona, ai piedi di Alfama.|c1
+Basilica da Estrela|Estrela Basilica|chi|3|40|0|0|Cupola bianca e giardino romantico davanti.|
+Elevador da Bica|Ascensor da Bica|pia|3|20|1|4|La via in salita più fotografata di Lisbona, con la funicolare gialla.|
+Monsanto|Monsanto Forest Park|par|4|90|0|0|Il bosco della città, con il belvedere abbandonato Panorâmico.|
+Estádio da Luz|Estádio da Luz|div|3|90|1|25|Lo stadio del Benfica, con museo e aquila.|
+Zoo di Lisbona|Lisbon Zoo|div|4|210|1|28|Storico zoo con funivia e spettacolo dei delfini.|
+Livraria Bertrand|Bertrand Bookstore|mon|3|20|0|0|La libreria più antica del mondo ancora aperta, dal 1732.|
+++ milano
+Stadio di San Siro|San Siro|div|2|90|1|30|La Scala del calcio: partite di Milan e Inter, visita e museo.|
+Armani Silos|Armani/Silos|mus|4|75|1|12|Quarant'anni di moda di Giorgio Armani.|c1 c2
+Triennale|Triennale di Milano|mus|3|90|1|15|Il museo del design italiano, nel Parco Sempione.|c1
+Galleria d'Arte Moderna|Galleria d'Arte Moderna, Milan|mus|3|75|1|5|Ottocento italiano e Picasso in una villa con giardino all'inglese.|c1
+Museo di Storia Naturale|Natural History Museum of Milan|mus|4|75|1|5|Dinosauri e diorami nei Giardini Montanelli.|c1
+MUDEC|Museum of Cultures (Milan)|mus|3|90|1|16|Il museo delle culture in zona Tortona, con grandi mostre.|
+Pirelli HangarBicocca|Pirelli HangarBicocca|mus|3|90|0|0|Le torri di Anselm Kiefer in un'ex fabbrica. Gratuito.|c1 c2 c3
+Casa Museo Bagatti Valsecchi|Bagatti Valsecchi Museum|mus|4|50|1|12|Una casa rinascimentale ricreata a fine Ottocento.|c1 c2
+Orto Botanico di Brera|Orto Botanico di Brera|par|3|30|0|0|Giardino segreto dietro la Pinacoteca.|c0
+Abbazia di Chiaravalle|Chiaravalle Abbey|chi|4|60|0|0|Abbazia cistercense in campagna, alle porte della città.|c1
+Via Dante e piazza Mercanti|Piazza Mercanti|pia|2|30|0|0|La piazza medievale nascosta a due passi dal Duomo.|
+Mercato Centrale di Milano|?Mercato Centrale Milano|mer|3|60|0|0|Botteghe del gusto accanto alla stazione Centrale.|
+Mercato di via Fauché|?Mercato Fauchè Milano|mer|4|60|0|0|Il mercato all'aperto delle grandi firme, martedì e sabato.|c0 c1 c3 c4 c5
+Monza: Villa Reale e autodromo|Royal Villa of Monza|esc|3|180|1|10|La reggia, il parco recintato più grande d'Europa e la pista di Formula 1.|c1 c2
+Certosa di Pavia|Certosa di Pavia|esc|3|150|0|0|Capolavoro del Rinascimento lombardo, a mezz'ora di treno.|c1
+++ berlino
+Museo di Storia Naturale|Natural History Museum, Berlin|mus|3|105|1|11|Lo scheletro di dinosauro montato più grande del mondo.|c1
+Hamburger Bahnhof|Hamburger Bahnhof|mus|3|90|1|16|Arte contemporanea in una ex stazione ferroviaria.|c1
+Deutsches Technikmuseum|German Museum of Technology|mus|3|120|1|12|Treni, navi e aerei, perfetto con i bambini.|c1
+Museo della Stasi|Stasi Museum|mus|3|75|1|12|Gli uffici veri della polizia segreta della Germania Est.|
+Humboldt Forum|Humboldt Forum|mus|3|90|0|0|Il castello ricostruito con i musei etnologici e una terrazza.|c2
+Palazzo delle Lacrime|Tränenpalast|mus|4|45|0|0|Il posto di confine dove si dicevano addio le famiglie divise.|c1
+Zoo di Berlino|Berlin Zoological Garden|div|3|210|1|25|Uno degli zoo con più specie al mondo, con i panda.|
+Olympiastadion|Olympiastadion (Berlin)|div|3|75|1|11|Lo stadio delle Olimpiadi del 1936.|
+Serata alla Berliner Philharmonie|Berliner Philharmonie|div|3|130|2|50|Concerti in una delle sale migliori del mondo.|s b14
+Markthalle Neun|Markthalle Neun|mer|3|60|0|0|Mercato coperto di Kreuzberg; il giovedì sera c'è lo street food.|c0
+Viktoriapark|Viktoriapark|par|4|45|0|0|La collina con la cascata, sopra Kreuzberg.|
+++ vienna
+Museo della Tecnica|Technisches Museum Wien|mus|3|120|1|16|Locomotive, miniera ricostruita e sala per bambini.|
+Casa di Mozart|Mozarthaus Vienna|mus|3|60|1|14|L'appartamento dove compose Le nozze di Figaro.|c1
+Museo Sigmund Freud|Sigmund Freud Museum (Vienna)|mus|3|60|1|15|Lo studio del padre della psicoanalisi.|c1 c2
+Haus der Musik|Haus der Musik|mus|3|90|1|17|Museo interattivo dove dirigi i Wiener Philharmoniker.|
+mumok|Museum Moderner Kunst Stiftung Ludwig Wien|mus|3|75|1|17|Arte moderna e pop nel cubo di basalto del MuseumsQuartier.|c1
+Zoo di Schönbrunn|Tiergarten Schönbrunn|div|2|180|1|27|Lo zoo più antico del mondo, nel parco della reggia.|
+Concerto di musica classica|Musikverein|div|2|120|2|55|Una serata nella Sala d'Oro del Concerto di Capodanno.|s b14
+Isola del Danubio (Donauinsel)|Donauinsel|par|3|90|0|0|Ventuno chilometri di verde sul fiume, per bici e bagni.|
+Crociera sul Danubio|?Schwedenplatz DDSG Wien|div|3|90|1|30|Giro in battello tra il canale e il grande fiume.|
+Augarten|Augarten|par|4|60|0|0|Giardino barocco con due torri antiaeree e la porcellana di Vienna.|
+Votivkirche|Votive Church, Vienna|chi|3|30|0|0|Le due guglie neogotiche bianche sul Ring.|c1
+Karmelitermarkt|Karmelitermarkt|mer|4|60|0|0|Mercato di quartiere con caffè alla moda, meglio il sabato.|c0
+Bratislava|Bratislava|esc|3|300|0|0|La capitale slovacca a un'ora di treno, o in battello.|
+++ napoli
+MADRE|Museo d'Arte Contemporanea Donnaregina|mus|3|75|1|8|Arte contemporanea in un palazzo del centro storico.|c2
+Museo di Pietrarsa|National Railway Museum of Pietrarsa|mus|3|105|1|12|Locomotive storiche in riva al mare.|c1 c2 c3
+Murale di Maradona|?Murale Maradona Via Emanuele De Deo Napoli|div|2|30|0|0|Il largo dedicato a Diego nei Quartieri Spagnoli.|
+Stadio Diego Armando Maradona|Stadio Diego Armando Maradona|div|3|120|1|35|La casa del Napoli, a Fuorigrotta.|
+Città della Scienza|Città della Scienza|div|4|150|1|12|Museo interattivo e planetario a Bagnoli, per famiglie.|c1
+Orto Botanico|Orto Botanico di Napoli|par|4|60|0|0|Giardino ottocentesco accanto all'Albergo dei Poveri.|c0 c6
+Gesù Nuovo|Gesù Nuovo, Naples|chi|2|30|0|0|La facciata a punte di diamante e l'interno barocco.|
+San Lorenzo Maggiore|San Lorenzo Maggiore, Naples|chi|3|60|1|10|Sotto la chiesa c'è il mercato romano di Neapolis.|
+Reggia di Caserta|Royal Palace of Caserta|esc|1|240|2|18|La Versailles italiana con i giardini e le cascate, 40 minuti di treno.|c2 b3
+Ischia|Ischia|esc|3|360|0|0|Terme, spiagge e il Castello Aragonese, un'ora di aliscafo.|
+Costiera Amalfitana: Positano e Amalfi|Positano|esc|2|360|0|0|I borghi a picco sul mare, meglio in traghetto d'estate.|m
+++ tokyo
+Museo Edo-Tokyo all'aperto|Edo-Tokyo Open Air Architectural Museum|mus|4|105|1|3|Case storiche ricostruite in un parco, che hanno ispirato lo Studio Ghibli.|c1
+Museo Nazionale della Scienza|National Museum of Nature and Science|mus|3|105|1|4|Dinosauri e robot nel parco di Ueno.|c1
+Miraikan|Miraikan|mus|3|105|1|4|Il museo del futuro e della robotica, a Odaiba.|c2
+teamLab Borderless|teamLab Borderless|div|1|120|2|26|Sale di luce immersive ad Azabudai Hills.|b21
+Tokyo DisneySea e Disneyland|Tokyo DisneySea|div|2|540|2|58|DisneySea esiste solo qui. Serve un giorno intero.|b14
+Tokyo Dome City|Tokyo Dome City|div|4|105|0|0|Montagne russe tra i palazzi e le partite di baseball.|
+Serata al karaoke|?Karaoke Kan Shibuya|div|3|90|1|12|Una cabina privata per cantare: un classico della notte giapponese.|s
+Acquario Sumida|Sumida Aquarium|div|4|75|1|15|Meduse e pinguini ai piedi dello Skytree.|
+Koishikawa Korakuen|Koishikawa Kōrakuen Garden|par|3|60|1|2|Uno dei giardini più antichi della città.|
+Nezu-jinja|Nezu Shrine|chi|3|40|0|0|Tunnel di torii rossi e azalee in aprile.|
+Gotoku-ji|Gōtoku-ji|chi|3|45|0|0|Il tempio con migliaia di gatti portafortuna.|
+Kappabashi|Kappabashi-dori|mer|3|60|0|0|La via dei coltelli, delle ceramiche e del cibo finto.|
+Monte Takao|Mount Takao|esc|3|240|0|0|Sentieri e templi a un'ora dal centro, con vista sul Fuji.|
+++ kyoto
+Museo Nazionale di Kyoto|Kyoto National Museum|mus|3|90|1|5|Arte giapponese antica di fronte al Sanjusangen-do.|c1
+Museo delle Ferrovie|Kyoto Railway Museum|mus|3|120|1|10|Locomotive a vapore e primi Shinkansen.|c3
+Museo del Manga|Kyoto International Manga Museum|mus|3|90|1|8|Cinquantamila manga da sfogliare in una vecchia scuola.|c3
+Villa Imperiale di Katsura|Katsura Imperial Villa|pal|3|60|2|6|Il capolavoro dell'architettura giapponese. Visita su prenotazione.|c1 b30
+Cerimonia del tè|?Camellia Tea Ceremony Kyoto|div|2|60|2|25|Preparare il matcha in una casa tradizionale vicino a Gion.|b7
+Distretto del sakè di Fushimi|Gekkeikan Ōkura Sake Museum|mer|3|75|1|4|Antiche cantine lungo il canale, con assaggi.|
+Toei Kyoto Studio Park|Toei Kyoto Studio Park|div|4|150|1|15|Set di film di samurai dove vestirsi da ninja.|
+Bagno pubblico Funaoka Onsen|?Funaoka Onsen Kyoto|div|3|75|1|4|Bagno pubblico storico Funaoka Onsen, con legni intagliati.|s
+Giardino Botanico|Kyoto Botanical Garden|par|4|75|1|3|Serre e ciliegi, accanto al fiume Kamo.|
+Enryaku-ji e il monte Hiei|Enryaku-ji|esc|3|240|1|7|Il grande complesso di templi nel bosco sopra la città.|
+Osaka|Dōtonbori|esc|2|300|0|0|Le insegne luminose e lo street food di Dotonbori, 30 minuti di treno.|s
+++ seul
+Museo Leeum|Leeum Museum of Art|mus|3|90|1|12|Arte coreana antica e contemporanea a Itaewon.|c1
+MMCA|National Museum of Modern and Contemporary Art|mus|3|90|1|4|Il museo di arte contemporanea accanto al Gyeongbokgung.|
+Museo del Folklore|National Folk Museum of Korea|mus|3|60|0|0|La vita quotidiana dei coreani, dentro il palazzo reale.|
+Lotte World|Lotte World|div|3|300|1|40|Uno dei parchi a tema al coperto più grandi del mondo.|
+Everland|Everland|div|4|480|1|40|Il parco divertimenti più grande della Corea, a un'ora.|
+Jjimjilbang, la spa coreana|?찜질방 서울 용산|div|3|150|1|13|Saune e vasche calde dove i coreani passano la serata.|s
+Tempio Jogyesa|Jogyesa|chi|3|40|0|0|Il tempio principale del buddismo coreano, pieno di lanterne.|
+Starfield Library|COEX Mall|div|2|40|0|0|La biblioteca con gli scaffali alti 13 metri nel centro commerciale COEX.|
+Mercato di Mangwon|?망원시장 서울|mer|4|60|0|0|Mercato di quartiere con pollo fritto e dolci, vicino al fiume.|
+Haneul Park|World Cup Park|par|4|90|0|0|La collina delle erbe alte, splendida in autunno.|
+Fortezza di Suwon|Hwaseong Fortress|esc|3|240|1|2|Mura del Settecento patrimonio Unesco, a un'ora di metro.|
+++ pechino
+Museo della Scienza e della Tecnologia|China Science and Technology Museum|mus|4|150|1|4|Grande museo interattivo vicino allo Stadio Olimpico.|c1
+Museo Militare|Military Museum of the Chinese People's Revolution|mus|4|105|0|0|Carri armati, aerei e missili. Gratuito con passaporto.|c1
+Casa di Lu Xun|Beijing Lu Xun Museum|mus|4|60|0|0|La casa dello scrittore più importante della Cina moderna.|c1
+Cubo d'Acqua|Beijing National Aquatics Center|div|3|60|1|5|La piscina olimpica del 2008, illuminata la sera.|s
+Happy Valley|Happy Valley Beijing|div|4|300|1|38|Parco di divertimenti con montagne russe.|
+Liulichang|Liulichang|mer|3|60|0|0|La via antica di calligrafie, libri e timbri.|
+Ghost Street (Guijie)|Guijie|mer|3|75|0|0|La via delle lanterne rosse dove si cena fino a notte fonda.|s
+Tempio Dongyue|Beijing Dongyue Temple|chi|4|50|1|2|Tempio taoista con le sale dell'aldilà.|c1
+Moschea di Niujie|Niujie Mosque|chi|4|45|1|2|La moschea più antica della città, con tetti da tempio cinese.|
+++ shanghai
+Museo della Scienza e della Tecnologia|Shanghai Science and Technology Museum|mus|3|150|1|6|Museo interattivo a Pudong, per famiglie. Verifica se è aperto dopo i lavori.|c1
+Museo dell'Urbanistica|Shanghai Urban Planning Exhibition Center|mus|3|75|1|4|Il plastico gigante della città, in piazza del Popolo.|c1
+Museo dei Rifugiati Ebrei|Shanghai Jewish Refugees Museum|mus|3|60|1|3|La storia dei ventimila ebrei accolti a Shanghai.|c1
+Casa del Primo Congresso del Partito|Site of the First National Congress of the Chinese Communist Party|mus|4|50|0|0|Dove nacque il Partito Comunista Cinese, a Xintiandi.|c1
+M50|M50 (Shanghai)|mus|3|75|0|0|Gallerie e street art in una ex fabbrica tessile.|c1
+Shanghai Disneyland|Shanghai Disneyland|div|2|540|2|65|Il castello Disney più grande del mondo.|b7
+Spettacolo di acrobati|?Shanghai Circus World|div|2|100|2|40|Lo spettacolo ERA nel teatro circolare.|s b3
+Acquario oceanico|Shanghai Ocean Aquarium|div|4|105|1|21|Un tunnel di 155 metri tra squali e razze.|
+Treno Maglev|Shanghai maglev train|div|3|40|1|7|Il treno più veloce: fino a 300 km/h verso l'aeroporto.|
+Mercato dei tessuti South Bund|South Bund Fabric Market|mer|4|60|0|0|Sarti che cuciono abiti su misura in pochi giorni.|
+Tempio della Città|City God Temple of Shanghai|chi|2|40|1|2|Tempio taoista accanto al Giardino Yu.|
+Parco del Secolo|Century Park|par|4|75|0|0|Il parco più grande del centro, a Pudong.|
+Cattedrale di Xujiahui|St. Ignatius Cathedral (Shanghai)|chi|4|35|0|0|Cattedrale neogotica costruita dai gesuiti.|
+++ hongkong
+Museo del Palazzo|Hong Kong Palace Museum|mus|3|90|1|9|Tesori della Città Proibita nel distretto culturale di West Kowloon.|c2
+Museo di Storia|Hong Kong Museum of History|mus|3|90|0|0|Strade e negozi della vecchia Hong Kong ricostruiti.|c2
+Museo d'Arte|Hong Kong Museum of Art|mus|3|75|0|0|Arte cinese affacciata sul porto, a Tsim Sha Tsui.|c4
+Museo Marittimo|Hong Kong Maritime Museum|mus|4|60|1|4|Pirati, giunche e navi sul molo di Central.|
+Hong Kong Disneyland|Hong Kong Disneyland|div|3|480|2|75|Parco Disney sull'isola di Lantau.|b7
+Ocean Park|Ocean Park Hong Kong|div|3|360|1|58|Acquario, panda e montagne russe a picco sul mare.|
+Corse di Happy Valley|Happy Valley Racecourse|div|3|150|1|2|Le corse dei cavalli del mercoledì sera tra i grattacieli.|c0 c1 c2 c4 c5 c6 s
+Monster Building|?Yick Cheong Building Quarry Bay|mon|3|30|0|0|Il palazzo altissimo e fitto visto in tanti film. È abitato: rispetta i residenti.|
+Colazione dim sum|?Lin Heung Tea House Hong Kong|mer|3|60|1|12|Ravioli al vapore in una sala da tè tradizionale.|m
+PMQ e Hollywood Road|PMQ (Hong Kong)|mer|3|60|0|0|Botteghe di giovani designer e antiquari.|
+++ bangkok
+Museum Siam|Museum Siam|mus|3|75|1|3|Museo interattivo su cosa vuol dire essere thailandesi.|c1
+MOCA|Museum of Contemporary Art (Bangkok)|mus|4|105|1|8|Cinque piani di arte thailandese moderna.|c1
+Bangkok Art and Culture Centre|Bangkok Art and Culture Centre|mus|3|60|0|0|Mostre gratuite in centro, di fronte a MBK.|c1
+Palazzo Vimanmek e Dusit|Dusit Palace|pal|4|60|0|0|Il quartiere reale. Controlla cosa è aperto prima di andare.|
+Corso di cucina thailandese|?Silom Thai Cooking School|div|2|210|2|30|Spesa al mercato e quattro piatti da cucinare.|m b3
+Massaggio al Wat Pho|?Wat Pho Thai Traditional Massage School|div|2|60|1|13|La scuola dove è nato il massaggio thailandese.|
+Sea Life Bangkok|Sea Life Bangkok Ocean World|div|4|105|1|27|Acquario sotterraneo nel centro commerciale Siam Paragon.|
+Safari World|Safari World|div|4|300|1|40|Zoo safari con spettacoli, fuori città.|
+Or Tor Kor Market|Or Tor Kor Market|mer|3|60|0|0|Il mercato della frutta migliore, accanto a Chatuchak.|m
+Bang Krachao|Bang Kachao|par|4|180|1|5|Il polmone verde della città, da girare in bicicletta tra le palme.|
+Kanchanaburi e il ponte sul fiume Kwai|Bridge over the River Kwai|esc|3|420|0|0|Il ponte della seconda guerra mondiale, a circa due ore e mezza.|
+++ singapore
+Museo Nazionale|National Museum of Singapore|mus|3|90|1|12|La storia della città raccontata con installazioni.|
+ArtScience Museum|ArtScience Museum|mus|3|90|1|22|L'edificio a fiore di loto con le sale luminose di teamLab.|
+Peranakan Museum|Peranakan Museum|mus|3|60|1|12|Abiti e ceramiche della cultura mista cinese-malese.|
+Universal Studios Singapore|Universal Studios Singapore|div|2|420|2|58|Il parco a tema di Sentosa.|b3
+S.E.A. Aquarium|S.E.A. Aquarium|div|3|150|1|35|Uno degli acquari più grandi del mondo, a Sentosa.|
+River Wonders|River Wonders|div|3|150|1|30|I panda giganti e gli animali dei grandi fiumi.|
+Newton Food Centre|Newton Food Centre|mer|3|60|1|10|Il mercato del cibo visto in Crazy Rich Asians.|s
+Tempio Thian Hock Keng|Thian Hock Keng|chi|3|30|0|0|Il tempio cinese più antico della città.|
+Tempio Sri Veeramakaliamman|Sri Veeramakaliamman Temple|chi|3|30|0|0|Il tempio indù coloratissimo di Little India.|
+Haji Lane|Haji Lane|pia|3|40|0|0|Vicolo di murales, boutique e caffè a Kampong Glam.|
+MacRitchie e la passerella tra gli alberi|MacRitchie Reservoir|par|4|180|0|0|Foresta tropicale in città con un ponte sospeso.|c1 m
+++ dubai
+Aquaventure|Aquaventure Waterpark|div|2|360|2|90|Il parco acquatico più grande del mondo, all'Atlantis.|b3
+Ski Dubai|Ski Dubai|div|3|120|1|60|Sciare al coperto nel deserto, al Mall of the Emirates.|
+Dubai Parks: Legoland e Motiongate|Dubai Parks and Resorts|div|4|420|1|75|Parchi a tema per famiglie, verso Abu Dhabi.|
+IMG Worlds of Adventure|IMG Worlds of Adventure|div|4|360|1|90|Enorme parco a tema al coperto, con supereroi e dinosauri.|
+Green Planet|The Green Planet, Dubai|div|3|90|1|35|Una foresta tropicale in una sfera di vetro.|
+Opera di Dubai|Dubai Opera|div|3|120|2|70|Teatro a forma di barca ai piedi del Burj Khalifa.|s b7
+Ras Al Khor e i fenicotteri|Ras Al Khor|par|3|60|0|0|Fenicotteri rosa con i grattacieli sullo sfondo, d'inverno.|m c5
+Dubai Creek Park|Dubai Creek Park|par|4|60|1|1|Grande parco lungo il canale storico.|
+Waterfront Market|Waterfront Market|mer|4|60|0|0|Il mercato del pesce: lo scegli e te lo cucinano.|
+Ferrari World (Abu Dhabi)|Ferrari World Abu Dhabi|esc|3|360|2|85|Le montagne russe più veloci del mondo, a un'ora.|b3
+++ datong
+Mercato notturno e cucina dello Shanxi|?大同 鼓楼东街|mer|2|75|0|0|Spaghetti tagliati al coltello e ravioli nella via pedonale della città vecchia.|s
+Torre del Tamburo|?大同 鼓楼|mon|3|25|0|0|La torre Ming nel cuore della città vecchia.|
+Miniera di Jinhuagong|?晋华宫国家矿山公园|mus|4|120|1|12|Discesa in una vera miniera di carbone, accanto alle grotte di Yungang.|
+Foresta di terra di Datong|Datong Volcanic Arc|esc|4|150|1|5|I vulcani spenti e i canyon di argilla a est della città.|
+Acrobati e opera dello Shanxi|?大同大剧院|div|3|90|2|15|Spettacoli nel grande teatro della città nuova.|s b2
+Parco di Wenying Hu|?文瀛湖 大同|par|4|60|0|0|Il lago con le passeggiate nella città nuova.|

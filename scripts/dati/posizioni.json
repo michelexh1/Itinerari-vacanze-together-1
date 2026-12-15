@@ -1,0 +1,9326 @@
+{
+"roma|MAXXI": [
+41.929,
+12.466,
+"w",
+""
+],
+"roma|Centrale Montemartini": [
+41.8931,
+12.4828,
+"w",
+""
+],
+"roma|Galleria Nazionale d'Arte Moderna": [
+41.917,
+12.4821,
+"w",
+""
+],
+"roma|Museo Nazionale Romano (Palazzo Massimo)": [
+41.90125,
+12.49829,
+"w",
+""
+],
+"roma|Villa Farnesina": [
+41.89361,
+12.4675,
+"w",
+""
+],
+"roma|Sant'Ignazio di Loyola": [
+41.899,
+12.47978,
+"w",
+""
+],
+"roma|Stadio Olimpico e Foro Italico": [
+41.93389,
+12.45472,
+"w",
+""
+],
+"roma|Bioparco di Roma": [
+41.9175,
+12.48528,
+"w",
+""
+],
+"parigi|Centre Pompidou": [
+48.86064,
+2.35224,
+"w",
+""
+],
+"parigi|Cité des Sciences e La Villette": [
+48.8956,
+2.3881,
+"w",
+""
+],
+"parigi|Moulin Rouge": [
+48.88417,
+2.3325,
+"w",
+""
+],
+"parigi|Marché des Enfants Rouges": [
+48.8628,
+2.362,
+"w",
+""
+],
+"parigi|Rue Mouffetard": [
+48.84194,
+2.34972,
+"w",
+""
+],
+"parigi|Mercato delle pulci di Saint-Ouen": [
+48.91233,
+2.33425,
+"w",
+""
+],
+"parigi|Champ-de-Mars": [
+48.85611,
+2.29833,
+"w",
+""
+],
+"parigi|Promenade plantée": [
+48.84938,
+2.37156,
+"w",
+""
+],
+"parigi|La Défense e Grande Arche": [
+48.89278,
+2.23583,
+"w",
+""
+],
+"londra|London Transport Museum": [
+51.51194,
+-0.12167,
+"w",
+""
+],
+"londra|Wallace Collection": [
+51.5175,
+-0.153,
+"w",
+""
+],
+"londra|Sir John Soane's Museum": [
+51.517,
+-0.1174,
+"w",
+""
+],
+"londra|Museo di Sherlock Holmes": [
+51.5237,
+-0.1585,
+"w",
+""
+],
+"londra|Madame Tussauds": [
+51.52278,
+-0.15528,
+"w",
+""
+],
+"londra|Stadio di Wembley": [
+51.5556,
+-0.2794,
+"w",
+""
+],
+"londra|Emirates Stadium": [
+51.555,
+-0.10833,
+"w",
+""
+],
+"londra|Highgate Cemetery": [
+51.567,
+-0.147,
+"w",
+""
+],
+"londra|Hampstead Heath": [
+51.56028,
+-0.16083,
+"w",
+""
+],
+"londra|Columbia Road Flower Market": [
+51.5294,
+-0.0694,
+"w",
+""
+],
+"londra|Little Venice": [
+51.52,
+-0.18,
+"w",
+""
+],
+"londra|Millennium Bridge": [
+51.51017,
+-0.09844,
+"w",
+""
+],
+"londra|Stonehenge": [
+51.17889,
+-1.82611,
+"w",
+""
+],
+"barcellona|MACBA e il Raval": [
+41.38333,
+2.16694,
+"w",
+""
+],
+"barcellona|Museu d'Història de Barcelona": [
+41.384,
+2.1775,
+"w",
+""
+],
+"barcellona|Aquàrium di Barcellona": [
+41.37667,
+2.18417,
+"w",
+""
+],
+"barcellona|Funivia di Montjuïc": [
+41.37056,
+2.17056,
+"w",
+""
+],
+"barcellona|Torre Glòries": [
+41.40333,
+2.18944,
+"w",
+""
+],
+"barcellona|Parc del Laberint d'Horta": [
+41.44028,
+2.14556,
+"w",
+""
+],
+"barcellona|PortAventura": [
+41.08684,
+1.15727,
+"w",
+""
+],
+"barcellona|Girona": [
+41.98444,
+2.82111,
+"w",
+""
+],
+"newyork|The Frick Collection": [
+40.7711,
+-73.9672,
+"w",
+""
+],
+"newyork|Brooklyn Museum": [
+40.67131,
+-73.96375,
+"w",
+""
+],
+"newyork|Sede delle Nazioni Unite": [
+40.74944,
+-73.96806,
+"w",
+""
+],
+"newyork|Madison Square Garden": [
+40.75056,
+-73.99361,
+"w",
+""
+],
+"newyork|Yankee Stadium": [
+40.82917,
+-73.92639,
+"w",
+""
+],
+"newyork|Zoo del Bronx": [
+40.85028,
+-73.87833,
+"w",
+""
+],
+"newyork|Prospect Park": [
+40.66167,
+-73.97083,
+"w",
+""
+],
+"newyork|Katz's Delicatessen": [
+40.72233,
+-73.98742,
+"w",
+""
+],
+"newyork|Smorgasburg": [
+40.72111,
+-73.96257,
+"w",
+""
+],
+"newyork|Governors Island": [
+40.69139,
+-74.01611,
+"w",
+""
+],
+"newyork|Museum of the City of New York": [
+40.7925,
+-73.95194,
+"w",
+""
+],
+"newyork|Woodbury Common Outlet": [
+41.3147,
+-74.1246,
+"w",
+""
+],
+"firenze|Palazzo Strozzi": [
+43.77139,
+11.25194,
+"w",
+""
+],
+"firenze|Museo Archeologico Nazionale": [
+43.77624,
+11.26227,
+"w",
+""
+],
+"firenze|Museo Ferragamo": [
+43.76959,
+11.25099,
+"w",
+""
+],
+"firenze|Cappella Brancacci": [
+43.76772,
+11.24357,
+"w",
+""
+],
+"firenze|Sinagoga e Museo Ebraico": [
+43.77278,
+11.26639,
+"w",
+""
+],
+"firenze|Parco delle Cascine": [
+43.78207,
+11.21817,
+"w",
+""
+],
+"firenze|Stadio Artemio Franchi": [
+43.78083,
+11.28222,
+"w",
+""
+],
+"firenze|Chianti e Greve": [
+43.58333,
+11.31667,
+"w",
+""
+],
+"firenze|San Gimignano": [
+43.468,
+11.042,
+"w",
+""
+],
+"venezia|Museo Correr": [
+45.4339,
+12.3375,
+"w",
+""
+],
+"venezia|Torre dell'Orologio": [
+45.4346,
+12.33892,
+"w",
+""
+],
+"venezia|Palazzo Grassi": [
+45.43361,
+12.32778,
+"w",
+""
+],
+"venezia|Ca' Pesaro": [
+45.44038,
+12.33114,
+"w",
+""
+],
+"venezia|Museo di Storia Naturale": [
+45.4418,
+12.3286,
+"w",
+""
+],
+"venezia|Chiesa della Pietà e concerti di Vivaldi": [
+45.43417,
+12.345,
+"w",
+""
+],
+"venezia|Isola di San Lazzaro degli Armeni": [
+45.41198,
+12.36142,
+"w",
+""
+],
+"venezia|Padova e la Cappella degli Scrovegni": [
+45.41184,
+11.87952,
+"w",
+""
+],
+"amsterdam|Madame Tussauds Amsterdam": [
+52.3725,
+4.8925,
+"w",
+""
+],
+"amsterdam|Zoo Artis": [
+52.36611,
+4.91667,
+"w",
+""
+],
+"siena|San Gimignano": [
+43.468,
+11.042,
+"w",
+""
+],
+"amsterdam|Johan Cruijff Arena": [
+52.31417,
+4.94194,
+"w",
+""
+],
+"amsterdam|Amsterdamse Bos": [
+52.3108,
+4.8325,
+"w",
+""
+],
+"amsterdam|Haarlem": [
+52.38139,
+4.63556,
+"w",
+""
+],
+"amsterdam|L'Aia e la Ragazza col turbante": [
+52.0804,
+4.3143,
+"w",
+""
+],
+"istanbul|Miniatürk": [
+41.06,
+28.94861,
+"w",
+""
+],
+"istanbul|Acquario di Istanbul": [
+40.96417,
+28.8,
+"w",
+""
+],
+"istanbul|Cisterna di Teodosio (Şerefiye)": [
+41.00725,
+28.9726,
+"w",
+""
+],
+"istanbul|Torre Sapphire": [
+41.085,
+29.00583,
+"w",
+""
+],
+"praga|Museo Nazionale della Tecnica": [
+50.09725,
+14.42473,
+"w",
+""
+],
+"praga|Museo Kafka": [
+50.088,
+14.41,
+"w",
+""
+],
+"praga|Galleria Nazionale: Palazzo delle Fiere": [
+50.1011,
+14.4325,
+"w",
+""
+],
+"praga|Zoo di Praga": [
+50.11694,
+14.40611,
+"w",
+""
+],
+"praga|Český Krumlov": [
+48.81111,
+14.31528,
+"w",
+""
+],
+"madrid|CaixaForum": [
+40.41101,
+-3.69308,
+"w",
+""
+],
+"madrid|Museo Lázaro Galdiano": [
+40.43691,
+-3.68585,
+"w",
+""
+],
+"madrid|Ermita de San Antonio de la Florida": [
+40.42536,
+-3.7256,
+"w",
+""
+],
+"madrid|Casa de Campo e teleferico": [
+40.4239,
+-3.73535,
+"w",
+""
+],
+"madrid|Parque Warner": [
+40.23,
+-3.5937,
+"w",
+""
+],
+"madrid|Stadio Metropolitano": [
+40.43611,
+-3.59944,
+"w",
+""
+],
+"lisbona|Museo delle Carrozze": [
+38.69778,
+-9.19972,
+"w",
+""
+],
+"lisbona|Museo del Fado": [
+38.71111,
+-9.1275,
+"w",
+""
+],
+"lisbona|Basilica da Estrela": [
+38.71316,
+-9.16056,
+"w",
+""
+],
+"lisbona|Elevador da Bica": [
+38.70861,
+-9.14694,
+"w",
+""
+],
+"lisbona|Monsanto": [
+38.74,
+-9.18653,
+"w",
+""
+],
+"lisbona|Estádio da Luz": [
+38.7527,
+-9.1847,
+"w",
+""
+],
+"lisbona|Zoo di Lisbona": [
+38.74483,
+-9.1715,
+"w",
+""
+],
+"milano|Stadio di San Siro": [
+45.47806,
+9.12389,
+"w",
+""
+],
+"milano|Triennale": [
+45.4724,
+9.174,
+"w",
+""
+],
+"milano|Galleria d'Arte Moderna": [
+45.4725,
+9.19972,
+"w",
+""
+],
+"milano|Museo di Storia Naturale": [
+45.47285,
+9.20224,
+"w",
+""
+],
+"milano|Casa Museo Bagatti Valsecchi": [
+45.4666,
+9.1666,
+"w",
+""
+],
+"milano|Orto Botanico di Brera": [
+45.4727,
+9.1871,
+"w",
+""
+],
+"milano|Abbazia di Chiaravalle": [
+45.4171,
+9.24098,
+"w",
+""
+],
+"milano|Via Dante e piazza Mercanti": [
+45.46495,
+9.18796,
+"w",
+""
+],
+"milano|Monza: Villa Reale e autodromo": [
+45.59344,
+9.27418,
+"w",
+""
+],
+"milano|Certosa di Pavia": [
+45.257,
+9.148,
+"w",
+""
+],
+"berlino|Museo di Storia Naturale": [
+52.53,
+13.37944,
+"w",
+""
+],
+"berlino|Hamburger Bahnhof": [
+52.52833,
+13.37222,
+"w",
+""
+],
+"berlino|Deutsches Technikmuseum": [
+52.49861,
+13.3775,
+"w",
+""
+],
+"berlino|Museo della Stasi": [
+52.51444,
+13.4875,
+"w",
+""
+],
+"berlino|Humboldt Forum": [
+52.5175,
+13.40278,
+"w",
+""
+],
+"berlino|Palazzo delle Lacrime": [
+52.5208,
+13.3869,
+"w",
+""
+],
+"berlino|Zoo di Berlino": [
+52.50833,
+13.3375,
+"w",
+""
+],
+"berlino|Olympiastadion": [
+52.51472,
+13.23944,
+"w",
+""
+],
+"berlino|Serata alla Berliner Philharmonie": [
+52.51,
+13.37,
+"w",
+""
+],
+"berlino|Viktoriapark": [
+52.48889,
+13.38056,
+"w",
+""
+],
+"vienna|Museo della Tecnica": [
+48.19083,
+16.3175,
+"w",
+""
+],
+"vienna|Casa di Mozart": [
+48.20778,
+16.37528,
+"w",
+""
+],
+"vienna|Museo Sigmund Freud": [
+48.21861,
+16.36306,
+"w",
+""
+],
+"vienna|Haus der Musik": [
+48.20417,
+16.37333,
+"w",
+""
+],
+"vienna|mumok": [
+48.20372,
+16.35744,
+"w",
+""
+],
+"vienna|Concerto di musica classica": [
+48.20056,
+16.37222,
+"w",
+""
+],
+"vienna|Isola del Danubio (Donauinsel)": [
+48.23333,
+16.4,
+"w",
+""
+],
+"vienna|Augarten": [
+48.226,
+16.376,
+"w",
+""
+],
+"vienna|Votivkirche": [
+48.21528,
+16.35861,
+"w",
+""
+],
+"vienna|Bratislava": [
+48.14389,
+17.10972,
+"w",
+""
+],
+"napoli|MADRE": [
+40.8549,
+14.2587,
+"w",
+""
+],
+"napoli|Museo di Pietrarsa": [
+40.8217,
+14.3205,
+"w",
+""
+],
+"napoli|Stadio Diego Armando Maradona": [
+40.828,
+14.193,
+"w",
+""
+],
+"napoli|Città della Scienza": [
+40.80556,
+14.17472,
+"w",
+""
+],
+"napoli|Orto Botanico": [
+40.86136,
+14.26246,
+"w",
+""
+],
+"napoli|Gesù Nuovo": [
+40.8473,
+14.2518,
+"w",
+""
+],
+"napoli|San Lorenzo Maggiore": [
+40.85093,
+14.25812,
+"w",
+""
+],
+"napoli|Reggia di Caserta": [
+41.07333,
+14.32639,
+"w",
+""
+],
+"napoli|Ischia": [
+40.7312,
+13.89572,
+"w",
+""
+],
+"napoli|Costiera Amalfitana: Positano e Amalfi": [
+40.63333,
+14.48333,
+"w",
+""
+],
+"singapore|Museo Nazionale": [
+1.29672,
+103.84864,
+"w",
+""
+],
+"singapore|ArtScience Museum": [
+1.28611,
+103.85917,
+"w",
+""
+],
+"singapore|Universal Studios Singapore": [
+1.254,
+103.824,
+"w",
+""
+],
+"singapore|S.E.A. Aquarium": [
+1.25831,
+103.82056,
+"w",
+""
+],
+"singapore|River Wonders": [
+1.40378,
+103.79414,
+"w",
+""
+],
+"singapore|Newton Food Centre": [
+1.31192,
+103.83957,
+"w",
+""
+],
+"singapore|Tempio Thian Hock Keng": [
+1.28106,
+103.84753,
+"w",
+""
+],
+"singapore|Tempio Sri Veeramakaliamman": [
+1.30787,
+103.85249,
+"w",
+""
+],
+"singapore|MacRitchie e la passerella tra gli alberi": [
+1.34361,
+103.83111,
+"w",
+""
+],
+"dubai|Green Planet": [
+25.20653,
+55.26063,
+"w",
+""
+],
+"dubai|Opera di Dubai": [
+25.19561,
+55.27189,
+"w",
+""
+],
+"dubai|Ras Al Khor e i fenicotteri": [
+25.193,
+55.323,
+"w",
+""
+],
+"dubai|Waterfront Market": [
+25.286,
+55.3205,
+"w",
+""
+],
+"dubai|Ferrari World (Abu Dhabi)": [
+24.4838,
+54.607,
+"w",
+""
+],
+"torino|Museo Egizio": [
+45.06833,
+7.68444,
+"w",
+""
+],
+"torino|Mole Antonelliana e Museo del Cinema": [
+45.06889,
+7.69306,
+"w",
+""
+],
+"torino|Piazza Castello": [
+45.07116,
+7.68596,
+"w",
+""
+],
+"torino|Palazzo Reale e Musei Reali": [
+45.0727,
+7.686,
+"w",
+""
+],
+"torino|Palazzo Madama": [
+45.07094,
+7.68578,
+"w",
+""
+],
+"torino|Piazza San Carlo": [
+45.06773,
+7.68259,
+"w",
+""
+],
+"torino|Duomo e Cappella della Sindone": [
+45.07332,
+7.68544,
+"w",
+""
+],
+"torino|Parco del Valentino e Borgo Medievale": [
+45.054,
+7.686,
+"w",
+""
+],
+"torino|Monte dei Cappuccini": [
+45.05972,
+7.69722,
+"w",
+""
+],
+"torino|Basilica di Superga": [
+45.08083,
+7.7675,
+"w",
+""
+],
+"torino|Museo Nazionale dell'Automobile": [
+45.03185,
+7.67139,
+"w",
+""
+],
+"torino|Piazza Vittorio Veneto e i Murazzi": [
+45.06478,
+7.69547,
+"w",
+""
+],
+"torino|Museo del Risorgimento": [
+45.0688,
+7.6859,
+"w",
+""
+],
+"torino|Pinacoteca Agnelli e pista del Lingotto": [
+45.0325,
+7.66444,
+"w",
+""
+],
+"torino|Juventus Museum e Allianz Stadium": [
+45.10944,
+7.64111,
+"w",
+""
+],
+"torino|Galleria Subalpina": [
+45.06949,
+7.68649,
+"w",
+""
+],
+"torino|Reggia di Venaria": [
+45.13583,
+7.62352,
+"w",
+""
+],
+"torino|Palazzina di Caccia di Stupinigi": [
+44.995,
+7.60389,
+"w",
+""
+],
+"torino|Sacra di San Michele": [
+45.09803,
+7.34349,
+"w",
+""
+],
+"bologna|Piazza Maggiore e Nettuno": [
+44.49383,
+11.34273,
+"w",
+""
+],
+"bologna|Due Torri: Asinelli e Garisenda": [
+44.4943,
+11.3468,
+"w",
+""
+],
+"bologna|Basilica di San Petronio": [
+44.49278,
+11.34361,
+"w",
+""
+],
+"bologna|Archiginnasio e Teatro Anatomico": [
+44.49222,
+11.34361,
+"w",
+""
+],
+"bologna|Basilica di Santo Stefano (Sette Chiese)": [
+44.49216,
+11.34885,
+"w",
+""
+],
+"bologna|Portico e Santuario di San Luca": [
+44.48,
+11.298,
+"w",
+""
+],
+"bologna|Pinacoteca Nazionale": [
+44.49778,
+11.35333,
+"w",
+""
+],
+"bologna|Basilica di San Domenico": [
+44.4895,
+11.3445,
+"w",
+""
+],
+"bologna|Museo della Storia di Bologna": [
+44.4926,
+11.3467,
+"w",
+""
+],
+"bologna|MAMbo e Museo Morandi": [
+44.5025,
+11.3369,
+"w",
+""
+],
+"bologna|Via Zamboni e quartiere universitario": [
+44.49389,
+11.34278,
+"w",
+""
+],
+"bologna|Giardini Margherita": [
+44.4835,
+11.3533,
+"w",
+""
+],
+"bologna|Modena: duomo e aceto balsamico": [
+44.64625,
+10.92567,
+"w",
+""
+],
+"bologna|Ferrara": [
+44.8392,
+11.6175,
+"w",
+""
+],
+"bologna|Ravenna e i mosaici": [
+44.4206,
+12.1964,
+"w",
+""
+],
+"verona|Arena di Verona": [
+45.43889,
+10.99444,
+"w",
+""
+],
+"verona|Piazza delle Erbe": [
+45.44306,
+10.99722,
+"w",
+""
+],
+"verona|Torre dei Lamberti": [
+45.44309,
+10.99772,
+"w",
+""
+],
+"verona|Arche Scaligere": [
+45.44364,
+10.99893,
+"w",
+""
+],
+"verona|Castelvecchio e il suo ponte": [
+45.43973,
+10.98785,
+"w",
+""
+],
+"verona|Ponte Pietra": [
+45.4477,
+10.9999,
+"w",
+""
+],
+"verona|Teatro Romano e Museo Archeologico": [
+45.44742,
+11.00164,
+"w",
+""
+],
+"verona|Basilica di San Zeno": [
+45.4425,
+10.97917,
+"w",
+""
+],
+"verona|Basilica di Sant'Anastasia": [
+45.44528,
+11,
+"w",
+""
+],
+"verona|Duomo di Verona": [
+45.44705,
+10.99685,
+"w",
+""
+],
+"verona|Giardino Giusti": [
+45.44361,
+11.00722,
+"w",
+""
+],
+"verona|Gardaland": [
+45.45444,
+10.71389,
+"w",
+""
+],
+"verona|Sirmione e il lago di Garda": [
+45.4925,
+10.60833,
+"w",
+""
+],
+"verona|Valpolicella": [
+45.5167,
+10.8833,
+"w",
+""
+],
+"verona|Parco Giardino Sigurtà": [
+45.357,
+10.734,
+"w",
+""
+],
+"verona|Mantova": [
+45.15639,
+10.79167,
+"w",
+""
+],
+"genova|Acquario di Genova": [
+44.41029,
+8.92655,
+"w",
+""
+],
+"genova|Via Garibaldi e i Palazzi dei Rolli": [
+44.41111,
+8.93278,
+"w",
+""
+],
+"genova|Cattedrale di San Lorenzo": [
+44.40748,
+8.93162,
+"w",
+""
+],
+"genova|Piazza De Ferrari": [
+44.4071,
+8.93423,
+"w",
+""
+],
+"genova|Palazzo Ducale": [
+44.4075,
+8.9334,
+"w",
+""
+],
+"genova|Boccadasse": [
+44.3897,
+8.97333,
+"w",
+""
+],
+"genova|Galata Museo del Mare": [
+44.41406,
+8.92342,
+"w",
+""
+],
+"genova|Palazzo Reale": [
+44.41486,
+8.92619,
+"w",
+""
+],
+"genova|Cimitero di Staglieno": [
+44.43016,
+8.95033,
+"w",
+""
+],
+"genova|Castello d'Albertis": [
+44.41872,
+8.92486,
+"w",
+""
+],
+"genova|Museo d'Arte Orientale Chiossone": [
+44.41083,
+8.93722,
+"w",
+""
+],
+"genova|Portofino": [
+44.30389,
+9.20778,
+"w",
+""
+],
+"cinqueterre|Vernazza": [
+44.13333,
+9.68333,
+"w",
+""
+],
+"cinqueterre|Manarola": [
+44.1,
+9.75,
+"w",
+""
+],
+"cinqueterre|Riomaggiore": [
+44.1,
+9.75,
+"w",
+""
+],
+"cinqueterre|Monterosso al Mare": [
+44.14583,
+9.65417,
+"w",
+""
+],
+"cinqueterre|Corniglia": [
+44.11972,
+9.70861,
+"w",
+""
+],
+"cinqueterre|Via dell'Amore": [
+44.10167,
+9.73333,
+"w",
+""
+],
+"cinqueterre|Lerici": [
+44.07639,
+9.91111,
+"w",
+""
+],
+"pisa|Torre pendente": [
+43.72306,
+10.39639,
+"w",
+""
+],
+"pisa|Duomo di Pisa": [
+43.72328,
+10.39584,
+"w",
+""
+],
+"pisa|Battistero": [
+43.72333,
+10.39389,
+"w",
+""
+],
+"pisa|Camposanto Monumentale": [
+43.724,
+10.395,
+"w",
+""
+],
+"pisa|Piazza dei Cavalieri": [
+43.71943,
+10.40005,
+"w",
+""
+],
+"pisa|Santa Maria della Spina": [
+43.71528,
+10.39639,
+"w",
+""
+],
+"pisa|Palazzo Blu": [
+43.7155,
+10.3999,
+"w",
+""
+],
+"pisa|Orto Botanico": [
+43.7198,
+10.3959,
+"w",
+""
+],
+"pisa|Museo Nazionale di San Matteo": [
+43.7145,
+10.4076,
+"w",
+""
+],
+"pisa|Marina di Pisa e Tirrenia": [
+43.62722,
+10.29111,
+"w",
+""
+],
+"pisa|Lucca": [
+43.84167,
+10.50278,
+"w",
+""
+],
+"pisa|Volterra": [
+43.4,
+10.86667,
+"w",
+""
+],
+"siena|Piazza del Campo": [
+43.31833,
+11.33139,
+"w",
+""
+],
+"siena|Duomo di Siena": [
+43.3177,
+11.329,
+"w",
+""
+],
+"siena|Torre del Mangia": [
+43.31821,
+11.33225,
+"w",
+""
+],
+"siena|Palazzo Pubblico e Museo Civico": [
+43.31833,
+11.33139,
+"w",
+""
+],
+"siena|Libreria Piccolomini": [
+43.3177,
+11.329,
+"w",
+""
+],
+"siena|Facciatone e Museo dell'Opera": [
+43.3177,
+11.3296,
+"w",
+""
+],
+"siena|Battistero di San Giovanni": [
+43.31806,
+11.32944,
+"w",
+""
+],
+"siena|Santa Maria della Scala": [
+43.31837,
+11.32849,
+"w",
+""
+],
+"siena|Basilica di San Domenico": [
+43.31973,
+11.32694,
+"w",
+""
+],
+"siena|Pinacoteca Nazionale": [
+43.31556,
+11.33056,
+"w",
+""
+],
+"siena|Abbazia di San Galgano": [
+43.14941,
+11.15563,
+"w",
+""
+],
+"siena|Chianti e cantine": [
+43.46917,
+11.28861,
+"w",
+""
+],
+"bari|Basilica di San Nicola": [
+41.13026,
+16.87028,
+"w",
+""
+],
+"bari|Cattedrale di San Sabino": [
+41.12853,
+16.86894,
+"w",
+""
+],
+"bari|Teatro Petruzzelli": [
+41.12354,
+16.87277,
+"w",
+""
+],
+"bari|Monopoli": [
+40.95,
+17.3,
+"w",
+""
+],
+"bari|Grotte di Castellana": [
+40.87556,
+17.14972,
+"w",
+""
+],
+"bari|Castel del Monte": [
+41.08475,
+16.27093,
+"w",
+""
+],
+"bari|Trani": [
+41.2822,
+16.4184,
+"w",
+""
+],
+"matera|Cattedrale": [
+40.6668,
+16.6113,
+"w",
+""
+],
+"matera|San Pietro Caveoso": [
+40.6644,
+16.61265,
+"w",
+""
+],
+"matera|Castello Tramontano": [
+40.66392,
+16.60592,
+"w",
+""
+],
+"matera|Gravina in Puglia e il ponte acquedotto": [
+40.81667,
+16.41667,
+"w",
+""
+],
+"matera|Craco, il paese fantasma": [
+40.37861,
+16.44,
+"w",
+""
+],
+"lecce|Basilica di Santa Croce": [
+40.35468,
+18.17296,
+"w",
+""
+],
+"lecce|Piazza del Duomo": [
+40.35,
+18.16667,
+"w",
+""
+],
+"lecce|Castello Carlo V": [
+40.35222,
+18.175,
+"w",
+""
+],
+"lecce|Gallipoli": [
+40.05556,
+17.99167,
+"w",
+""
+],
+"lecce|Santa Maria di Leuca": [
+39.801,
+18.35694,
+"w",
+""
+],
+"palermo|Cappella Palatina e Palazzo dei Normanni": [
+38.11083,
+13.35361,
+"w",
+""
+],
+"palermo|Cattedrale e tetti": [
+38.11444,
+13.35611,
+"w",
+""
+],
+"palermo|Quattro Canti": [
+38.11583,
+13.36139,
+"w",
+""
+],
+"palermo|Fontana Pretoria": [
+38.11549,
+13.36208,
+"w",
+""
+],
+"palermo|La Martorana e San Cataldo": [
+38.11483,
+13.36294,
+"w",
+""
+],
+"palermo|Mercato della Vucciria": [
+38.118,
+13.3649,
+"w",
+""
+],
+"palermo|Teatro Massimo": [
+38.12028,
+13.35722,
+"w",
+""
+],
+"palermo|Catacombe dei Cappuccini": [
+38.112,
+13.341,
+"w",
+""
+],
+"palermo|San Giovanni degli Eremiti": [
+38.10972,
+13.35472,
+"w",
+""
+],
+"palermo|Galleria Regionale Palazzo Abatellis": [
+38.1167,
+13.3711,
+"w",
+""
+],
+"palermo|La Kalsa e piazza Marina": [
+38.11611,
+13.36889,
+"w",
+""
+],
+"palermo|Orto Botanico": [
+38.1125,
+13.3725,
+"w",
+""
+],
+"palermo|La Zisa": [
+38.11667,
+13.34139,
+"w",
+""
+],
+"palermo|Monte Pellegrino e Santa Rosalia": [
+38.16667,
+13.35,
+"w",
+""
+],
+"palermo|Spiaggia di Mondello": [
+38.20083,
+13.32306,
+"w",
+""
+],
+"palermo|Duomo di Monreale": [
+38.08186,
+13.29207,
+"w",
+""
+],
+"palermo|Cefalù": [
+38.035,
+14.02111,
+"w",
+""
+],
+"palermo|Segesta": [
+37.94139,
+12.83222,
+"w",
+""
+],
+"catania|Piazza Duomo e l'Elefante": [
+37.5025,
+15.0871,
+"w",
+""
+],
+"catania|Cattedrale di Sant'Agata": [
+37.5025,
+15.08806,
+"w",
+""
+],
+"catania|Castello Ursino": [
+37.49889,
+15.08472,
+"w",
+""
+],
+"catania|Teatro Massimo Bellini": [
+37.50417,
+15.09,
+"w",
+""
+],
+"catania|Villa Bellini": [
+37.511,
+15.0834,
+"w",
+""
+],
+"catania|Anfiteatro Romano": [
+37.50737,
+15.08531,
+"w",
+""
+],
+"catania|Etna, crateri e funivia": [
+37.755,
+14.995,
+"w",
+""
+],
+"catania|Taormina e il Teatro Greco": [
+37.85222,
+15.29222,
+"w",
+""
+],
+"catania|Aci Castello e Aci Trezza": [
+37.55556,
+15.14583,
+"w",
+""
+],
+"catania|Gole dell'Alcantara": [
+37.8076,
+15.2575,
+"w",
+""
+],
+"siracusa|Ortigia": [
+37.05944,
+15.29306,
+"w",
+""
+],
+"siracusa|Cattedrale di Siracusa": [
+37.05962,
+15.29343,
+"w",
+""
+],
+"siracusa|Teatro Greco": [
+37.07583,
+15.275,
+"w",
+""
+],
+"siracusa|Orecchio di Dionisio": [
+37.07624,
+15.27625,
+"w",
+""
+],
+"siracusa|Fonte Aretusa": [
+37.05726,
+15.29291,
+"w",
+""
+],
+"siracusa|Castello Maniace": [
+37.05361,
+15.29528,
+"w",
+""
+],
+"siracusa|Tempio di Apollo": [
+37.0639,
+15.293,
+"w",
+""
+],
+"siracusa|Museo Archeologico Paolo Orsi": [
+37.0764,
+15.2864,
+"w",
+""
+],
+"siracusa|Marzamemi": [
+36.73761,
+15.11594,
+"w",
+""
+],
+"trieste|Piazza Unità d'Italia": [
+45.65,
+13.76778,
+"w",
+""
+],
+"trieste|Castello di Miramare": [
+45.7025,
+13.71222,
+"w",
+""
+],
+"trieste|Cattedrale di San Giusto": [
+45.64639,
+13.7725,
+"w",
+""
+],
+"trieste|Molo Audace": [
+45.6521,
+13.7664,
+"w",
+""
+],
+"trieste|Canal Grande e Ponte Rosso": [
+45.6525,
+13.77139,
+"w",
+""
+],
+"trieste|Caffè San Marco e caffè storici": [
+45.6527,
+13.7807,
+"w",
+""
+],
+"trieste|Risiera di San Sabba": [
+45.62083,
+13.78917,
+"w",
+""
+],
+"trieste|Museo Revoltella": [
+45.64694,
+13.76306,
+"w",
+""
+],
+"trieste|Grotta Gigante": [
+45.70922,
+13.76383,
+"w",
+""
+],
+"trieste|Faro della Vittoria": [
+45.67563,
+13.75701,
+"w",
+""
+],
+"trieste|Sinagoga": [
+45.65306,
+13.78028,
+"w",
+""
+],
+"trieste|Chiesa Serbo-Ortodossa di San Spiridione": [
+45.65139,
+13.77333,
+"w",
+""
+],
+"trieste|Barcola": [
+45.67944,
+13.75444,
+"w",
+""
+],
+"trieste|Muggia": [
+45.6,
+13.76667,
+"w",
+""
+],
+"trieste|Aquileia e i mosaici": [
+45.76972,
+13.37083,
+"w",
+""
+],
+"siviglia|Cattedrale e Giralda": [
+37.38589,
+-5.99306,
+"w",
+""
+],
+"siviglia|Plaza de España": [
+37.37694,
+-5.98694,
+"w",
+""
+],
+"siviglia|Barrio de Santa Cruz": [
+37.385,
+-5.99028,
+"w",
+""
+],
+"siviglia|Metropol Parasol (Las Setas)": [
+37.39325,
+-5.99188,
+"w",
+""
+],
+"siviglia|Parco di María Luisa": [
+37.37482,
+-5.98857,
+"w",
+""
+],
+"siviglia|Torre del Oro": [
+37.38244,
+-5.99647,
+"w",
+""
+],
+"siviglia|Triana e il suo mercato": [
+37.38358,
+-6.0052,
+"w",
+""
+],
+"siviglia|Casa de Pilatos": [
+37.3899,
+-5.98711,
+"w",
+""
+],
+"siviglia|Archivio delle Indie": [
+37.384,
+-5.992,
+"w",
+""
+],
+"siviglia|Museo di Belle Arti": [
+37.39265,
+-6.00013,
+"w",
+""
+],
+"siviglia|Plaza de Toros e museo": [
+37.386,
+-5.9983,
+"w",
+""
+],
+"siviglia|Macarena": [
+37.4025,
+-5.98944,
+"w",
+""
+],
+"siviglia|Isla Mágica": [
+37.40833,
+-6.00028,
+"w",
+""
+],
+"siviglia|Italica": [
+37.44389,
+-6.04667,
+"w",
+""
+],
+"siviglia|Cordova e la Mezquita": [
+37.87917,
+-4.77972,
+"w",
+""
+],
+"granada|Alhambra e Palazzi Nasridi": [
+37.1775,
+-3.59,
+"w",
+""
+],
+"granada|Generalife": [
+37.17694,
+-3.58528,
+"w",
+""
+],
+"granada|Cattedrale": [
+37.176,
+-3.599,
+"w",
+""
+],
+"granada|Cappella Reale": [
+37.17599,
+-3.59904,
+"w",
+""
+],
+"granada|Sacromonte e le grotte": [
+37.18083,
+-3.59278,
+"w",
+""
+],
+"granada|Alcaicería": [
+37.17589,
+-3.59839,
+"w",
+""
+],
+"granada|Bagni arabi El Bañuelo": [
+37.17844,
+-3.59297,
+"w",
+""
+],
+"granada|Monastero di San Jerónimo": [
+37.17917,
+-3.60389,
+"w",
+""
+],
+"granada|Parco delle Scienze": [
+37.16258,
+-3.60615,
+"w",
+""
+],
+"granada|Huerta de San Vicente": [
+37.17065,
+-3.60931,
+"w",
+""
+],
+"granada|Palazzo di Carlo V": [
+37.17694,
+-3.58944,
+"w",
+""
+],
+"granada|Sierra Nevada": [
+37.05333,
+-3.31139,
+"w",
+""
+],
+"valencia|Città delle Arti e delle Scienze": [
+39.45417,
+-0.35,
+"w",
+""
+],
+"valencia|Oceanogràfic": [
+39.45279,
+-0.34812,
+"w",
+""
+],
+"valencia|Hemisfèric": [
+39.45417,
+-0.35,
+"w",
+""
+],
+"valencia|Mercato Centrale": [
+39.47356,
+-0.37892,
+"w",
+""
+],
+"valencia|Lonja della Seta": [
+39.47442,
+-0.37844,
+"w",
+""
+],
+"valencia|Cattedrale e Micalet": [
+39.47583,
+-0.375,
+"w",
+""
+],
+"valencia|San Nicolás": [
+39.47614,
+-0.37882,
+"w",
+""
+],
+"valencia|Bioparc": [
+39.478,
+-0.407,
+"w",
+""
+],
+"valencia|Museo di Belle Arti": [
+39.479,
+-0.371,
+"w",
+""
+],
+"valencia|Museo Nazionale della Ceramica": [
+39.47332,
+-0.3744,
+"w",
+""
+],
+"valencia|IVAM": [
+39.48,
+-0.3828,
+"w",
+""
+],
+"valencia|Parco dell'Albufera": [
+39.33167,
+-0.35222,
+"w",
+""
+],
+"maiorca|Cattedrale La Seu": [
+39.56738,
+2.64814,
+"w",
+""
+],
+"maiorca|Palazzo dell'Almudaina": [
+39.5675,
+2.64722,
+"w",
+""
+],
+"maiorca|Castello di Bellver": [
+39.56375,
+2.61934,
+"w",
+""
+],
+"maiorca|Es Baluard": [
+39.57083,
+2.64167,
+"w",
+""
+],
+"maiorca|Palma Aquarium": [
+39.53139,
+2.72944,
+"w",
+""
+],
+"maiorca|Valldemossa": [
+39.71168,
+2.62258,
+"w",
+""
+],
+"maiorca|Deià": [
+39.75,
+2.65,
+"w",
+""
+],
+"maiorca|Sa Calobra": [
+39.8436,
+2.7925,
+"w",
+""
+],
+"maiorca|Cap de Formentor": [
+39.94722,
+3.18083,
+"w",
+""
+],
+"maiorca|Es Trenc": [
+39.33917,
+2.98917,
+"w",
+""
+],
+"maiorca|Grotte del Drach": [
+39.5359,
+3.3304,
+"w",
+""
+],
+"maiorca|Alcúdia": [
+39.8525,
+3.11917,
+"w",
+""
+],
+"porto|Ponte Dom Luís I": [
+41.13986,
+-8.60934,
+"w",
+""
+],
+"porto|Cantine del Porto a Vila Nova de Gaia": [
+41.13333,
+-8.61667,
+"w",
+""
+],
+"porto|Livraria Lello": [
+41.14694,
+-8.61472,
+"w",
+""
+],
+"porto|Torre dos Clérigos": [
+41.14567,
+-8.61458,
+"w",
+""
+],
+"porto|Stazione São Bento": [
+41.14556,
+-8.61033,
+"w",
+""
+],
+"porto|Cattedrale (Sé)": [
+41.1428,
+-8.6113,
+"w",
+""
+],
+"porto|Palazzo della Borsa": [
+41.14137,
+-8.61543,
+"w",
+""
+],
+"porto|Chiesa di São Francisco": [
+41.14102,
+-8.61574,
+"w",
+""
+],
+"porto|Serralves": [
+41.1585,
+-8.6577,
+"w",
+""
+],
+"porto|Museo Soares dos Reis": [
+41.1478,
+-8.6217,
+"w",
+""
+],
+"porto|Casa da Música": [
+41.15861,
+-8.63083,
+"w",
+""
+],
+"porto|Estádio do Dragão": [
+41.1618,
+-8.5839,
+"w",
+""
+],
+"porto|Foz do Douro": [
+41.15,
+-8.667,
+"w",
+""
+],
+"porto|Valle del Douro": [
+41.10167,
+-7.79889,
+"w",
+""
+],
+"porto|Braga e Guimarães": [
+41.55494,
+-8.37703,
+"w",
+""
+],
+"atene|Acropoli e Partenone": [
+37.9715,
+23.7266,
+"w",
+""
+],
+"atene|Museo dell'Acropoli": [
+37.96911,
+23.7283,
+"w",
+""
+],
+"atene|Agorà antica e Tempio di Efesto": [
+37.975,
+23.7225,
+"w",
+""
+],
+"atene|Plaka": [
+37.97222,
+23.73056,
+"w",
+""
+],
+"atene|Anafiotika": [
+37.97222,
+23.72778,
+"w",
+""
+],
+"atene|Monastiraki e il mercatino": [
+37.97639,
+23.72361,
+"w",
+""
+],
+"atene|Monte Licabetto": [
+37.97778,
+23.74167,
+"w",
+""
+],
+"atene|Museo Archeologico Nazionale": [
+37.98917,
+23.73222,
+"w",
+""
+],
+"atene|Piazza Syntagma e cambio della guardia": [
+37.97556,
+23.73472,
+"w",
+""
+],
+"atene|Tempio di Zeus Olimpio": [
+37.96937,
+23.73308,
+"w",
+""
+],
+"atene|Stadio Panathinaiko": [
+37.96833,
+23.74111,
+"w",
+""
+],
+"atene|Areopago": [
+37.97222,
+23.72361,
+"w",
+""
+],
+"atene|Collina di Filopappo": [
+37.96743,
+23.72118,
+"w",
+""
+],
+"atene|Biblioteca di Adriano": [
+37.97556,
+23.72611,
+"w",
+""
+],
+"atene|Giardino Nazionale": [
+37.97417,
+23.73833,
+"w",
+""
+],
+"atene|Psyrri": [
+37.97778,
+23.725,
+"w",
+""
+],
+"atene|Centro culturale Stavros Niarchos": [
+37.93972,
+23.69167,
+"w",
+""
+],
+"atene|Spettacolo all'Odeo di Erode Attico": [
+37.97076,
+23.72444,
+"w",
+""
+],
+"atene|Riviera di Vouliagmeni": [
+37.8,
+23.78333,
+"w",
+""
+],
+"atene|Tempio di Poseidone a Capo Sunio": [
+37.6502,
+24.02455,
+"w",
+""
+],
+"atene|Delfi": [
+38.4823,
+22.5013,
+"w",
+""
+],
+"atene|Egina": [
+37.73,
+23.49,
+"w",
+""
+],
+"santorini|Oia": [
+36.46667,
+25.36667,
+"w",
+""
+],
+"santorini|Fira": [
+36.42,
+25.43167,
+"w",
+""
+],
+"santorini|Akrotiri": [
+36.35139,
+25.40361,
+"w",
+""
+],
+"santorini|Museo della Preistoria": [
+36.4185,
+25.437,
+"w",
+""
+],
+"santorini|Museo Archeologico": [
+36.4202,
+25.4309,
+"w",
+""
+],
+"santorini|Antica Thera": [
+36.36459,
+25.47794,
+"w",
+""
+],
+"santorini|Pyrgos": [
+36.38306,
+25.44944,
+"w",
+""
+],
+"santorini|Gita in barca al vulcano": [
+36.4,
+25.4,
+"w",
+""
+],
+"santorini|Faro di Akrotiri": [
+36.35779,
+25.35706,
+"w",
+""
+],
+"budapest|Parlamento": [
+47.50694,
+19.04556,
+"w",
+""
+],
+"budapest|Bastione dei Pescatori": [
+47.5027,
+19.0344,
+"w",
+""
+],
+"budapest|Castello di Buda": [
+47.49611,
+19.03972,
+"w",
+""
+],
+"budapest|Chiesa di Mattia": [
+47.50194,
+19.03417,
+"w",
+""
+],
+"budapest|Ponte delle Catene": [
+47.49889,
+19.04361,
+"w",
+""
+],
+"budapest|Terme Széchenyi": [
+47.51861,
+19.08194,
+"w",
+""
+],
+"budapest|Terme Gellért": [
+47.48371,
+19.05097,
+"w",
+""
+],
+"budapest|Terme Rudas": [
+47.48909,
+19.04787,
+"w",
+""
+],
+"budapest|Basilica di Santo Stefano": [
+47.50083,
+19.05389,
+"w",
+""
+],
+"budapest|Piazza degli Eroi": [
+47.515,
+19.07778,
+"w",
+""
+],
+"budapest|Castello Vajdahunyad": [
+47.51528,
+19.08194,
+"w",
+""
+],
+"budapest|Grande Sinagoga": [
+47.49583,
+19.06083,
+"w",
+""
+],
+"budapest|Scarpe sulla riva del Danubio": [
+47.5039,
+19.04478,
+"w",
+""
+],
+"budapest|Mercato Centrale": [
+47.48667,
+19.05889,
+"w",
+""
+],
+"budapest|Ruin bar Szimpla Kert": [
+47.497,
+19.0634,
+"w",
+""
+],
+"budapest|Collina Gellért": [
+47.48639,
+19.04583,
+"w",
+""
+],
+"budapest|Museo Nazionale Ungherese": [
+47.49111,
+19.06278,
+"w",
+""
+],
+"budapest|Galleria Nazionale": [
+47.49623,
+19.03977,
+"w",
+""
+],
+"budapest|Museo di Belle Arti": [
+47.51587,
+19.07678,
+"w",
+""
+],
+"budapest|Casa del Terrore": [
+47.5069,
+19.0651,
+"w",
+""
+],
+"budapest|Ospedale nella Roccia": [
+47.50099,
+19.03148,
+"w",
+""
+],
+"budapest|Isola Margherita": [
+47.5275,
+19.0475,
+"w",
+""
+],
+"budapest|Memento Park": [
+47.42639,
+18.99889,
+"w",
+""
+],
+"budapest|Szentendre": [
+47.7044,
+19.06858,
+"w",
+""
+],
+"cracovia|Piazza del Mercato": [
+50.06167,
+19.93722,
+"w",
+""
+],
+"cracovia|Basilica di Santa Maria": [
+50.06167,
+19.93917,
+"w",
+""
+],
+"cracovia|Castello del Wawel": [
+50.05389,
+19.93472,
+"w",
+""
+],
+"cracovia|Cattedrale del Wawel": [
+50.0546,
+19.9354,
+"w",
+""
+],
+"cracovia|Kazimierz": [
+50.05167,
+19.94472,
+"w",
+""
+],
+"cracovia|Fabbrica di Schindler": [
+50.0474,
+19.96175,
+"w",
+""
+],
+"cracovia|Sinagoga Vecchia": [
+50.05141,
+19.94857,
+"w",
+""
+],
+"cracovia|Dama con l'ermellino al Museo Czartoryski": [
+50.06467,
+19.93994,
+"w",
+""
+],
+"cracovia|Rynek sotterraneo": [
+50.06202,
+19.93776,
+"w",
+""
+],
+"cracovia|Collegium Maius": [
+50.06167,
+19.93389,
+"w",
+""
+],
+"cracovia|Parco Planty": [
+50.06556,
+19.94,
+"w",
+""
+],
+"cracovia|Tumulo di Kościuszko": [
+50.05283,
+19.8895,
+"w",
+""
+],
+"cracovia|MOCAK": [
+50.025,
+19.574,
+"w",
+""
+],
+"cracovia|Auschwitz-Birkenau": [
+50.03583,
+19.17833,
+"w",
+""
+],
+"cracovia|Miniera di sale di Wieliczka": [
+49.97917,
+20.06389,
+"w",
+""
+],
+"monaco|Marienplatz e Municipio": [
+48.1373,
+11.5755,
+"w",
+""
+],
+"monaco|Frauenkirche": [
+48.13861,
+11.57389,
+"w",
+""
+],
+"monaco|Viktualienmarkt": [
+48.13528,
+11.57611,
+"w",
+""
+],
+"monaco|Hofbräuhaus": [
+48.1375,
+11.57972,
+"w",
+""
+],
+"monaco|Residenz": [
+48.14111,
+11.57806,
+"w",
+""
+],
+"monaco|Englischer Garten e surfisti": [
+48.15278,
+11.59194,
+"w",
+""
+],
+"monaco|Castello di Nymphenburg": [
+48.15806,
+11.50361,
+"w",
+""
+],
+"monaco|Deutsches Museum": [
+48.13,
+11.5833,
+"w",
+""
+],
+"monaco|Parco Olimpico": [
+48.17,
+11.55,
+"w",
+""
+],
+"monaco|Alte Pinakothek": [
+48.14833,
+11.57,
+"w",
+""
+],
+"monaco|Pinakothek der Moderne": [
+48.14694,
+11.57222,
+"w",
+""
+],
+"monaco|Lenbachhaus": [
+48.1469,
+11.5636,
+"w",
+""
+],
+"monaco|Chiesa di San Pietro": [
+48.13639,
+11.57583,
+"w",
+""
+],
+"monaco|Asamkirche": [
+48.135,
+11.56944,
+"w",
+""
+],
+"monaco|Odeonsplatz": [
+48.1422,
+11.5775,
+"w",
+""
+],
+"monaco|Allianz Arena": [
+48.21878,
+11.62475,
+"w",
+""
+],
+"monaco|Centro di documentazione sul nazismo": [
+48.14528,
+11.5675,
+"w",
+""
+],
+"monaco|Zoo Hellabrunn": [
+48.09722,
+11.55417,
+"w",
+""
+],
+"monaco|Oktoberfest (Theresienwiese)": [
+48.13139,
+11.54917,
+"w",
+""
+],
+"monaco|Bavaria Filmstadt": [
+48.0667,
+11.55,
+"w",
+""
+],
+"monaco|Castello di Neuschwanstein": [
+47.5575,
+10.74944,
+"w",
+""
+],
+"monaco|Dachau": [
+48.26889,
+11.46861,
+"w",
+""
+],
+"salisburgo|Fortezza Hohensalzburg": [
+47.795,
+13.04722,
+"w",
+""
+],
+"salisburgo|Casa natale di Mozart": [
+47.8,
+13.04333,
+"w",
+""
+],
+"salisburgo|Getreidegasse": [
+47.8,
+13.04389,
+"w",
+""
+],
+"salisburgo|Giardini di Mirabell": [
+47.80556,
+13.04194,
+"w",
+""
+],
+"salisburgo|Duomo": [
+47.79778,
+13.04694,
+"w",
+""
+],
+"salisburgo|DomQuartier e Residenz": [
+47.79833,
+13.04583,
+"w",
+""
+],
+"salisburgo|Abbazia di San Pietro e catacombe": [
+47.79694,
+13.04583,
+"w",
+""
+],
+"salisburgo|Mönchsberg e Museo d'Arte Moderna": [
+47.8,
+13.05,
+"w",
+""
+],
+"salisburgo|Kapuzinerberg": [
+47.80444,
+13.05722,
+"w",
+""
+],
+"salisburgo|Castello di Hellbrunn": [
+47.76222,
+13.06083,
+"w",
+""
+],
+"salisburgo|Hangar-7": [
+47.79361,
+13.00722,
+"w",
+""
+],
+"salisburgo|Spettacolo delle marionette": [
+47.80333,
+13.0425,
+"w",
+""
+],
+"salisburgo|Tour di Tutti insieme appassionatamente": [
+47.78826,
+13.03869,
+"w",
+""
+],
+"salisburgo|Hallstatt": [
+47.562,
+13.649,
+"w",
+""
+],
+"salisburgo|Nido dell'Aquila": [
+47.6115,
+13.04214,
+"w",
+""
+],
+"salisburgo|Miniere di sale di Hallein": [
+47.66705,
+13.09034,
+"w",
+""
+],
+"zurigo|Altstadt": [
+47.37,
+8.542,
+"w",
+""
+],
+"zurigo|Grossmünster": [
+47.37014,
+8.54399,
+"w",
+""
+],
+"zurigo|Fraumünster": [
+47.36972,
+8.54111,
+"w",
+""
+],
+"zurigo|Lindenhof": [
+47.37306,
+8.54083,
+"w",
+""
+],
+"zurigo|Bahnhofstrasse": [
+47.37139,
+8.53865,
+"w",
+""
+],
+"zurigo|Kunsthaus": [
+47.3703,
+8.5481,
+"w",
+""
+],
+"zurigo|Museo Nazionale Svizzero": [
+47.37917,
+8.53972,
+"w",
+""
+],
+"zurigo|Uetliberg": [
+47.34944,
+8.49139,
+"w",
+""
+],
+"zurigo|Museo FIFA": [
+47.36351,
+8.53175,
+"w",
+""
+],
+"zurigo|Zoo di Zurigo": [
+47.385,
+8.57306,
+"w",
+""
+],
+"zurigo|Museo Rietberg": [
+47.3589,
+8.5304,
+"w",
+""
+],
+"zurigo|Giardino cinese": [
+47.355,
+8.55194,
+"w",
+""
+],
+"zurigo|Orto Botanico": [
+47.35857,
+8.56082,
+"w",
+""
+],
+"zurigo|Cascate del Reno": [
+47.67722,
+8.61583,
+"w",
+""
+],
+"zurigo|Lucerna": [
+47.05,
+8.3,
+"w",
+""
+],
+"bruxelles|Grand-Place": [
+50.84667,
+4.3525,
+"w",
+""
+],
+"bruxelles|Manneken Pis": [
+50.84499,
+4.34999,
+"w",
+""
+],
+"bruxelles|Atomium": [
+50.89472,
+4.34111,
+"w",
+""
+],
+"bruxelles|Musei Reali di Belle Arti": [
+50.84168,
+4.35824,
+"w",
+""
+],
+"bruxelles|Museo Magritte": [
+50.84194,
+4.35861,
+"w",
+""
+],
+"bruxelles|Galeries Royales Saint-Hubert": [
+50.8475,
+4.355,
+"w",
+""
+],
+"bruxelles|Museo del Fumetto": [
+50.85111,
+4.36,
+"w",
+""
+],
+"bruxelles|Cattedrale di San Michele": [
+50.84778,
+4.36028,
+"w",
+""
+],
+"bruxelles|Palazzo Reale e parco": [
+50.84167,
+4.36222,
+"w",
+""
+],
+"bruxelles|Mont des Arts": [
+50.84389,
+4.35667,
+"w",
+""
+],
+"bruxelles|Sablon": [
+50.84,
+4.35611,
+"w",
+""
+],
+"bruxelles|Museo Horta": [
+50.82417,
+4.35472,
+"w",
+""
+],
+"bruxelles|Mini-Europe": [
+50.89389,
+4.33889,
+"w",
+""
+],
+"bruxelles|Parco del Cinquantenario e Autoworld": [
+50.84056,
+4.39278,
+"w",
+""
+],
+"bruxelles|Museo di Scienze Naturali": [
+50.83694,
+4.37611,
+"w",
+""
+],
+"bruxelles|Birreria Delirium": [
+50.84841,
+4.35393,
+"w",
+""
+],
+"bruxelles|Basilica di Koekelberg": [
+50.86667,
+4.31722,
+"w",
+""
+],
+"bruxelles|Gand": [
+51.05361,
+3.72528,
+"w",
+""
+],
+"bruxelles|Anversa": [
+51.21778,
+4.40028,
+"w",
+""
+],
+"bruges|Markt": [
+51.20833,
+3.22444,
+"w",
+""
+],
+"bruges|Beffroi (Belfort)": [
+51.20833,
+3.22472,
+"w",
+""
+],
+"bruges|Piazza Burg": [
+51.20861,
+3.22694,
+"w",
+""
+],
+"bruges|Basilica del Santo Sangue": [
+51.20817,
+3.22672,
+"w",
+""
+],
+"bruges|Madonna di Michelangelo a Nostra Signora": [
+51.20472,
+3.22444,
+"w",
+""
+],
+"bruges|Groeningemuseum": [
+51.20528,
+3.22667,
+"w",
+""
+],
+"bruges|Ospedale di San Giovanni (Memling)": [
+51.204,
+3.224,
+"w",
+""
+],
+"bruges|Museo Gruuthuse": [
+51.205,
+3.225,
+"w",
+""
+],
+"bruges|Museo delle patatine": [
+51.21111,
+3.22389,
+"w",
+""
+],
+"bruges|Damme in bici o in battello": [
+51.25,
+3.26667,
+"w",
+""
+],
+"bruges|Spiaggia di Blankenberge": [
+51.3,
+3.11667,
+"w",
+""
+],
+"copenaghen|Nyhavn": [
+55.67972,
+12.59056,
+"w",
+""
+],
+"copenaghen|Giardini di Tivoli": [
+55.67361,
+12.56833,
+"w",
+""
+],
+"copenaghen|La Sirenetta": [
+55.69286,
+12.59928,
+"w",
+""
+],
+"copenaghen|Castello di Rosenborg": [
+55.68556,
+12.57778,
+"w",
+""
+],
+"copenaghen|Amalienborg e cambio della guardia": [
+55.68403,
+12.59333,
+"w",
+""
+],
+"copenaghen|Strøget": [
+55.679,
+12.575,
+"w",
+""
+],
+"copenaghen|Christianshavn e Nostro Salvatore": [
+55.67278,
+12.59389,
+"w",
+""
+],
+"copenaghen|Christiania": [
+55.67361,
+12.59972,
+"w",
+""
+],
+"copenaghen|Reffen street food": [
+55.692,
+12.617,
+"w",
+""
+],
+"copenaghen|Museo Nazionale": [
+55.6747,
+12.5747,
+"w",
+""
+],
+"copenaghen|Ny Carlsberg Glyptotek": [
+55.6725,
+12.57194,
+"w",
+""
+],
+"copenaghen|Museo Statale d'Arte (SMK)": [
+55.68889,
+12.57861,
+"w",
+""
+],
+"copenaghen|Chiesa di Marmo": [
+55.685,
+12.58944,
+"w",
+""
+],
+"copenaghen|Designmuseum": [
+55.68637,
+12.59335,
+"w",
+""
+],
+"copenaghen|Superkilen e Nørrebro": [
+55.7,
+12.54583,
+"w",
+""
+],
+"copenaghen|Blox e centro di architettura": [
+55.67228,
+12.5785,
+"w",
+""
+],
+"copenaghen|Zoo di Copenaghen": [
+55.67278,
+12.52139,
+"w",
+""
+],
+"copenaghen|Spiaggia di Amager": [
+55.654,
+12.6475,
+"w",
+""
+],
+"copenaghen|Louisiana Museum": [
+55.96944,
+12.54306,
+"w",
+""
+],
+"copenaghen|Castello di Kronborg": [
+56.0386,
+12.6219,
+"w",
+""
+],
+"copenaghen|Malmö": [
+55.60482,
+13.00507,
+"w",
+""
+],
+"stoccolma|Gamla Stan": [
+59.325,
+18.07083,
+"w",
+""
+],
+"stoccolma|Museo Vasa": [
+59.32794,
+18.09139,
+"w",
+""
+],
+"stoccolma|Palazzo Reale": [
+59.32694,
+18.07167,
+"w",
+""
+],
+"stoccolma|ABBA The Museum": [
+59.325,
+18.09639,
+"w",
+""
+],
+"stoccolma|Municipio": [
+59.3275,
+18.055,
+"w",
+""
+],
+"stoccolma|Djurgården": [
+59.325,
+18.11667,
+"w",
+""
+],
+"stoccolma|Museo Nordico": [
+59.3292,
+18.0933,
+"w",
+""
+],
+"stoccolma|Museo del Premio Nobel": [
+59.32464,
+18.07143,
+"w",
+""
+],
+"stoccolma|Södermalm": [
+59.31306,
+18.06806,
+"w",
+""
+],
+"stoccolma|Metropolitana d'arte": [
+59.33167,
+18.06083,
+"w",
+""
+],
+"stoccolma|Museo Nazionale": [
+59.3286,
+18.0781,
+"w",
+""
+],
+"stoccolma|Moderna Museet": [
+59.32639,
+18.08361,
+"w",
+""
+],
+"stoccolma|Gröna Lund": [
+59.32333,
+18.09667,
+"w",
+""
+],
+"stoccolma|Skyview": [
+59.29361,
+18.08333,
+"w",
+""
+],
+"stoccolma|Hagaparken": [
+59.36111,
+18.03333,
+"w",
+""
+],
+"stoccolma|Crociera nell'arcipelago a Vaxholm": [
+59.40306,
+18.32639,
+"w",
+""
+],
+"stoccolma|Palazzo di Drottningholm": [
+59.32167,
+17.88611,
+"w",
+""
+],
+"stoccolma|Sigtuna": [
+59.61667,
+17.71667,
+"w",
+""
+],
+"dublino|Trinity College e Libro di Kells": [
+53.3444,
+-6.2577,
+"w",
+""
+],
+"dublino|Guinness Storehouse": [
+53.34187,
+-6.28671,
+"w",
+""
+],
+"dublino|Temple Bar": [
+53.34556,
+-6.26278,
+"w",
+""
+],
+"dublino|Castello di Dublino": [
+53.3429,
+-6.2675,
+"w",
+""
+],
+"dublino|Cattedrale di San Patrizio": [
+53.33944,
+-6.27139,
+"w",
+""
+],
+"dublino|Christ Church Cathedral": [
+53.34306,
+-6.27139,
+"w",
+""
+],
+"dublino|Museo Nazionale: Archeologia": [
+53.34028,
+-6.255,
+"w",
+""
+],
+"dublino|Galleria Nazionale": [
+53.34091,
+-6.25255,
+"w",
+""
+],
+"dublino|EPIC, museo dell'emigrazione": [
+53.348,
+-6.248,
+"w",
+""
+],
+"dublino|Kilmainham Gaol": [
+53.34167,
+-6.30944,
+"w",
+""
+],
+"dublino|St Stephen's Green": [
+53.33806,
+-6.25917,
+"w",
+""
+],
+"dublino|Grafton Street": [
+53.34139,
+-6.26028,
+"w",
+""
+],
+"dublino|Ha'penny Bridge e il Liffey": [
+53.3461,
+-6.263,
+"w",
+""
+],
+"dublino|Jameson Distillery": [
+53.3482,
+-6.2768,
+"w",
+""
+],
+"dublino|Phoenix Park": [
+53.36,
+-6.33,
+"w",
+""
+],
+"dublino|Zoo di Dublino": [
+53.35389,
+-6.30389,
+"w",
+""
+],
+"dublino|Merrion Square e Oscar Wilde": [
+53.33972,
+-6.24917,
+"w",
+""
+],
+"dublino|General Post Office": [
+53.34933,
+-6.26107,
+"w",
+""
+],
+"dublino|Chester Beatty": [
+53.342,
+-6.267,
+"w",
+""
+],
+"dublino|Croke Park": [
+53.3608,
+-6.2511,
+"w",
+""
+],
+"dublino|Cimitero di Glasnevin": [
+53.37222,
+-6.27778,
+"w",
+""
+],
+"dublino|Howth": [
+53.386,
+-6.066,
+"w",
+""
+],
+"dublino|Scogliere di Moher": [
+52.97175,
+-9.42633,
+"w",
+""
+],
+"dublino|Glendalough": [
+53.01028,
+-6.3275,
+"w",
+""
+],
+"dublino|Castello di Malahide": [
+53.44472,
+-6.165,
+"w",
+""
+],
+"edimburgo|Castello di Edimburgo": [
+55.94861,
+-3.20083,
+"w",
+""
+],
+"edimburgo|Royal Mile": [
+55.95056,
+-3.18556,
+"w",
+""
+],
+"edimburgo|Arthur's Seat": [
+55.94417,
+-3.16194,
+"w",
+""
+],
+"edimburgo|Palazzo di Holyroodhouse": [
+55.9525,
+-3.1725,
+"w",
+""
+],
+"edimburgo|Cattedrale di St Giles": [
+55.94944,
+-3.19083,
+"w",
+""
+],
+"edimburgo|Museo Nazionale di Scozia": [
+55.94694,
+-3.19,
+"w",
+""
+],
+"edimburgo|Calton Hill": [
+55.95528,
+-3.18222,
+"w",
+""
+],
+"edimburgo|Monumento a Scott": [
+55.95242,
+-3.19328,
+"w",
+""
+],
+"edimburgo|Real Mary King's Close": [
+55.95028,
+-3.19028,
+"w",
+""
+],
+"edimburgo|Galleria Nazionale": [
+55.95083,
+-3.19556,
+"w",
+""
+],
+"edimburgo|Dean Village": [
+55.952,
+-3.218,
+"w",
+""
+],
+"edimburgo|Camera Obscura": [
+55.949,
+-3.1956,
+"w",
+""
+],
+"edimburgo|Scotch Whisky Experience": [
+55.94889,
+-3.19556,
+"w",
+""
+],
+"edimburgo|Greyfriars e il cane Bobby": [
+55.94667,
+-3.19222,
+"w",
+""
+],
+"edimburgo|Royal Yacht Britannia": [
+55.98216,
+-3.17729,
+"w",
+""
+],
+"edimburgo|Leith": [
+55.98,
+-3.17,
+"w",
+""
+],
+"edimburgo|Giardino Botanico Reale": [
+55.965,
+-3.21,
+"w",
+""
+],
+"edimburgo|Spiaggia di Portobello": [
+55.953,
+-3.114,
+"w",
+""
+],
+"edimburgo|Cappella di Rosslyn": [
+55.85528,
+-3.16028,
+"w",
+""
+],
+"edimburgo|Castello di Stirling": [
+56.12389,
+-3.94778,
+"w",
+""
+],
+"edimburgo|Loch Ness e Highlands": [
+57.3,
+-4.45,
+"w",
+""
+],
+"nizza|Collina del Castello": [
+43.696,
+7.2797,
+"w",
+""
+],
+"nizza|Place Masséna": [
+43.6973,
+7.2701,
+"w",
+""
+],
+"nizza|Museo Matisse": [
+43.71944,
+7.27611,
+"w",
+""
+],
+"nizza|Museo Chagall": [
+43.70917,
+7.26954,
+"w",
+""
+],
+"nizza|Museo di Belle Arti": [
+43.69458,
+7.24889,
+"w",
+""
+],
+"nizza|Cattedrale di Santa Reparata": [
+43.69722,
+7.27583,
+"w",
+""
+],
+"nizza|Palazzo Lascaris": [
+43.6977,
+7.2773,
+"w",
+""
+],
+"nizza|Monastero e giardini di Cimiez": [
+43.71222,
+7.27194,
+"w",
+""
+],
+"nizza|Parc Phoenix": [
+43.66694,
+7.20278,
+"w",
+""
+],
+"nizza|Monaco e Montecarlo": [
+43.73111,
+7.42,
+"w",
+""
+],
+"nizza|Museo Oceanografico di Monaco": [
+43.73083,
+7.42528,
+"w",
+""
+],
+"nizza|Èze": [
+43.7286,
+7.3617,
+"w",
+""
+],
+"nizza|Villa Ephrussi de Rothschild": [
+43.69667,
+7.32847,
+"w",
+""
+],
+"nizza|Villefranche-sur-Mer": [
+43.705,
+7.3125,
+"w",
+""
+],
+"nizza|Antibes e Museo Picasso": [
+43.58083,
+7.12833,
+"w",
+""
+],
+"nizza|Cannes": [
+43.5513,
+7.0128,
+"w",
+""
+],
+"nizza|Saint-Paul-de-Vence": [
+43.698,
+7.122,
+"w",
+""
+],
+"dubrovnik|Stradun": [
+42.64139,
+18.10806,
+"w",
+""
+],
+"dubrovnik|Palazzo dei Rettori": [
+42.64028,
+18.11083,
+"w",
+""
+],
+"dubrovnik|Monastero francescano e farmacia": [
+42.6419,
+18.1078,
+"w",
+""
+],
+"dubrovnik|Cattedrale": [
+42.6399,
+18.1104,
+"w",
+""
+],
+"dubrovnik|Funivia e Monte Srđ": [
+42.65,
+18.11,
+"w",
+""
+],
+"dubrovnik|Palazzo Sponza": [
+42.6411,
+18.1106,
+"w",
+""
+],
+"dubrovnik|Penisola di Lapad": [
+42.64028,
+18.10833,
+"w",
+""
+],
+"dubrovnik|Isola di Lokrum": [
+42.63333,
+18.11667,
+"w",
+""
+],
+"dubrovnik|Cavtat": [
+42.57944,
+18.22083,
+"w",
+""
+],
+"dubrovnik|Isole Elafiti": [
+42.7167,
+17.89333,
+"w",
+""
+],
+"dubrovnik|Baia di Cattaro": [
+42.43,
+18.77,
+"w",
+""
+],
+"malta|Concattedrale di San Giovanni": [
+35.89778,
+14.51278,
+"w",
+""
+],
+"malta|La Valletta": [
+35.89833,
+14.5125,
+"w",
+""
+],
+"malta|Upper Barrakka Gardens": [
+35.89472,
+14.51222,
+"w",
+""
+],
+"malta|Palazzo del Gran Maestro": [
+35.89861,
+14.51417,
+"w",
+""
+],
+"malta|Forte Sant'Elmo e Museo della Guerra": [
+35.902,
+14.5188,
+"w",
+""
+],
+"malta|Le Tre Città: Vittoriosa": [
+35.88806,
+14.5225,
+"w",
+""
+],
+"malta|Forte Sant'Angelo": [
+35.89194,
+14.51833,
+"w",
+""
+],
+"malta|Ipogeo di Hal Saflieni": [
+35.86958,
+14.50681,
+"w",
+""
+],
+"malta|Mdina": [
+35.88583,
+14.40306,
+"w",
+""
+],
+"malta|Catacombe di San Paolo": [
+35.88069,
+14.39761,
+"w",
+""
+],
+"malta|Rotonda di Mosta": [
+35.91008,
+14.42589,
+"w",
+""
+],
+"malta|Sliema e St Julian's": [
+35.91861,
+14.49,
+"w",
+""
+],
+"malta|Mercato di Marsaxlokk": [
+35.84167,
+14.54472,
+"w",
+""
+],
+"malta|Villaggio di Popeye": [
+35.96085,
+14.3413,
+"w",
+""
+],
+"malta|Golden Bay": [
+35.934,
+14.343,
+"w",
+""
+],
+"malta|Mellieħa Bay": [
+35.96986,
+14.35033,
+"w",
+""
+],
+"malta|Acquario Nazionale": [
+35.95833,
+14.42278,
+"w",
+""
+],
+"malta|Ħaġar Qim e Mnajdra": [
+35.82778,
+14.44222,
+"w",
+""
+],
+"malta|Grotta Azzurra": [
+35.81667,
+14.45,
+"w",
+""
+],
+"malta|Gozo": [
+36.05,
+14.25,
+"w",
+""
+],
+"malta|Scogliere di Dingli": [
+35.86028,
+14.38139,
+"w",
+""
+],
+"reykjavik|Hallgrímskirkja": [
+64.1417,
+-21.9266,
+"w",
+""
+],
+"reykjavik|Harpa": [
+64.15028,
+-21.9325,
+"w",
+""
+],
+"reykjavik|Viaggiatore del Sole": [
+64.1476,
+-21.92231,
+"w",
+""
+],
+"reykjavik|Perlan": [
+64.1292,
+-21.9189,
+"w",
+""
+],
+"reykjavik|Museo Nazionale d'Islanda": [
+64.14194,
+-21.94806,
+"w",
+""
+],
+"reykjavik|Esposizione della Colonizzazione": [
+64.14751,
+-21.94281,
+"w",
+""
+],
+"reykjavik|Museo Fallologico": [
+64.14862,
+-21.93583,
+"w",
+""
+],
+"reykjavik|Piscina pubblica Laugardalslaug": [
+64.14583,
+-21.88028,
+"w",
+""
+],
+"reykjavik|Sky Lagoon": [
+64.11649,
+-21.94887,
+"w",
+""
+],
+"reykjavik|Museo delle Balene": [
+64.1556,
+-21.9488,
+"w",
+""
+],
+"reykjavik|Tjörnin": [
+64.14444,
+-21.9425,
+"w",
+""
+],
+"reykjavik|Hot dog Bæjarins Beztu": [
+64.14806,
+-21.93778,
+"w",
+""
+],
+"reykjavik|Mercatino Kolaportið": [
+64.14889,
+-21.93861,
+"w",
+""
+],
+"reykjavik|Spiaggia geotermica Nauthólsvík": [
+64.1212,
+-21.9285,
+"w",
+""
+],
+"reykjavik|Blue Lagoon": [
+63.8799,
+-22.4481,
+"w",
+""
+],
+"reykjavik|Circolo d'Oro: Þingvellir, Geysir, Gullfoss": [
+64.25381,
+-21.03725,
+"w",
+""
+],
+"reykjavik|Costa sud e Reynisfjara": [
+63.4035,
+-19.0474,
+"w",
+""
+],
+"hanoi|Lago Hoan Kiem e Tempio Ngoc Son": [
+21.02889,
+105.8525,
+"w",
+""
+],
+"hanoi|Tempio della Letteratura": [
+21.02861,
+105.83556,
+"w",
+""
+],
+"hanoi|Mausoleo di Ho Chi Minh": [
+21.03667,
+105.83472,
+"w",
+""
+],
+"hanoi|Pagoda a pilastro unico": [
+21.03583,
+105.83362,
+"w",
+""
+],
+"hanoi|Prigione di Hoa Lo": [
+21.0257,
+105.8461,
+"w",
+""
+],
+"hanoi|Cittadella Imperiale": [
+21.03944,
+105.83722,
+"w",
+""
+],
+"hanoi|Museo di Etnologia": [
+21.0406,
+105.7987,
+"w",
+""
+],
+"hanoi|Cattedrale di San Giuseppe": [
+21.02861,
+105.84889,
+"w",
+""
+],
+"hanoi|Pagoda Tran Quoc e Lago dell'Ovest": [
+21.04778,
+105.83667,
+"w",
+""
+],
+"hanoi|Teatro dell'Opera": [
+21.02417,
+105.85778,
+"w",
+""
+],
+"hanoi|Museo Nazionale di Storia": [
+21.02472,
+105.85972,
+"w",
+""
+],
+"hanoi|Ponte Long Bien": [
+21.04333,
+105.85889,
+"w",
+""
+],
+"hanoi|Baia di Ha Long": [
+20.9,
+107.2,
+"w",
+""
+],
+"hanoi|Ninh Binh e Trang An": [
+20.25667,
+105.89639,
+"w",
+""
+],
+"bali|Foresta delle Scimmie": [
+-8.51882,
+115.25838,
+"w",
+""
+],
+"bali|Palazzo di Ubud": [
+-8.5068,
+115.2626,
+"w",
+""
+],
+"bali|Goa Gajah": [
+-8.52339,
+115.28636,
+"w",
+""
+],
+"bali|Tirta Empul": [
+-8.41639,
+115.31472,
+"w",
+""
+],
+"bali|Gunung Kawi": [
+-8.42339,
+115.31233,
+"w",
+""
+],
+"bali|Museo Agung Rai": [
+-8.5184,
+115.2621,
+"w",
+""
+],
+"bali|Tanah Lot": [
+-8.62107,
+115.08716,
+"w",
+""
+],
+"bali|Tempio di Uluwatu": [
+-8.82889,
+115.08528,
+"w",
+""
+],
+"bali|Pura Besakih": [
+-8.37437,
+115.45094,
+"w",
+""
+],
+"bali|Alba sul monte Batur": [
+-8.23889,
+115.3775,
+"w",
+""
+],
+"bali|Nusa Penida": [
+-8.73333,
+115.53333,
+"w",
+""
+],
+"kualalumpur|Petronas Towers": [
+3.1578,
+101.7117,
+"w",
+""
+],
+"kualalumpur|Grotte di Batu": [
+3.2374,
+101.6839,
+"w",
+""
+],
+"kualalumpur|Piazza Merdeka": [
+3.14775,
+101.6935,
+"w",
+""
+],
+"kualalumpur|Palazzo del Sultano Abdul Samad": [
+3.14861,
+101.69444,
+"w",
+""
+],
+"kualalumpur|Chinatown e Petaling Street": [
+3.14444,
+101.6975,
+"w",
+""
+],
+"kualalumpur|Mercato Centrale": [
+3.1458,
+101.6956,
+"w",
+""
+],
+"kualalumpur|Tempio Sri Mahamariamman": [
+3.14333,
+101.69639,
+"w",
+""
+],
+"kualalumpur|Tempio di Thean Hou": [
+3.12167,
+101.68778,
+"w",
+""
+],
+"kualalumpur|Moschea Nazionale": [
+3.14194,
+101.69167,
+"w",
+""
+],
+"kualalumpur|Museo d'Arte Islamica": [
+3.1419,
+101.6898,
+"w",
+""
+],
+"kualalumpur|Museo Nazionale": [
+3.13758,
+101.68739,
+"w",
+""
+],
+"kualalumpur|KL Bird Park": [
+3.14243,
+101.68847,
+"w",
+""
+],
+"kualalumpur|Orto Botanico Perdana": [
+3.143,
+101.68466,
+"w",
+""
+],
+"kualalumpur|KL Forest Eco Park": [
+3.15278,
+101.7025,
+"w",
+""
+],
+"kualalumpur|Aquaria KLCC": [
+3.15339,
+101.71308,
+"w",
+""
+],
+"kualalumpur|Bukit Bintang": [
+3.14668,
+101.71119,
+"w",
+""
+],
+"kualalumpur|Sunway Lagoon": [
+3.06914,
+101.60675,
+"w",
+""
+],
+"kualalumpur|Malacca": [
+2.19444,
+102.24861,
+"w",
+""
+],
+"kualalumpur|Putrajaya": [
+2.93,
+101.69,
+"w",
+""
+],
+"marrakech|Piazza Jemaa el-Fna": [
+31.62583,
+-7.98944,
+"w",
+""
+],
+"marrakech|Giardino Majorelle e Museo YSL": [
+31.64278,
+-8.00306,
+"w",
+""
+],
+"marrakech|Palazzo della Bahia": [
+31.62159,
+-7.98223,
+"w",
+""
+],
+"marrakech|Moschea Koutoubia": [
+31.62412,
+-7.99354,
+"w",
+""
+],
+"marrakech|Medersa Ben Youssef": [
+31.63194,
+-7.98619,
+"w",
+""
+],
+"marrakech|Tombe Sa'diane": [
+31.6173,
+-7.9887,
+"w",
+""
+],
+"marrakech|Palazzo El Badi": [
+31.6183,
+-7.9858,
+"w",
+""
+],
+"marrakech|Museo Dar Si Said": [
+31.62333,
+-7.98381,
+"w",
+""
+],
+"marrakech|Giardini della Menara": [
+31.61333,
+-8.02167,
+"w",
+""
+],
+"marrakech|Cascate di Ouzoud": [
+32.0152,
+-6.7189,
+"w",
+""
+],
+"marrakech|Essaouira": [
+31.51306,
+-9.76972,
+"w",
+""
+],
+"cairo|Piramidi di Giza": [
+29.97611,
+31.13278,
+"w",
+""
+],
+"cairo|La Sfinge": [
+29.97526,
+31.13758,
+"w",
+""
+],
+"cairo|Grand Egyptian Museum": [
+29.995,
+31.1193,
+"w",
+""
+],
+"cairo|Museo Egizio di piazza Tahrir": [
+30.04778,
+31.23333,
+"w",
+""
+],
+"cairo|Khan el-Khalili": [
+30.0475,
+31.26222,
+"w",
+""
+],
+"cairo|Cittadella e Moschea di Muhammad Ali": [
+30.02944,
+31.26139,
+"w",
+""
+],
+"cairo|Via al-Muizz": [
+30.04667,
+31.26,
+"w",
+""
+],
+"cairo|Moschea del Sultano Hassan": [
+30.0319,
+31.2567,
+"w",
+""
+],
+"cairo|Moschea di Ibn Tulun": [
+30.02889,
+31.24944,
+"w",
+""
+],
+"cairo|Moschea di al-Azhar": [
+30.04571,
+31.26268,
+"w",
+""
+],
+"cairo|Cairo Copto e Chiesa Sospesa": [
+30.0054,
+31.2301,
+"w",
+""
+],
+"cairo|Sinagoga Ben Ezra": [
+30.00581,
+31.23097,
+"w",
+""
+],
+"cairo|Museo Copto": [
+30.00563,
+31.23055,
+"w",
+""
+],
+"cairo|Torre del Cairo": [
+30.04583,
+31.22444,
+"w",
+""
+],
+"cairo|Zamalek": [
+30.06667,
+31.21667,
+"w",
+""
+],
+"cairo|Museo d'Arte Islamica": [
+30.04472,
+31.25278,
+"w",
+""
+],
+"cairo|Palazzo Baron Empain": [
+30.08667,
+31.33028,
+"w",
+""
+],
+"cairo|Dervisci al Wekalet el-Ghouri": [
+30.04572,
+31.26089,
+"w",
+""
+],
+"cairo|Saqqara e la piramide a gradoni": [
+29.8711,
+31.2167,
+"w",
+""
+],
+"cairo|Dahshur": [
+29.80833,
+31.20583,
+"w",
+""
+],
+"cairo|Alessandria": [
+31.1975,
+29.8925,
+"w",
+""
+],
+"losangeles|Scritta Hollywood": [
+34.13406,
+-118.32159,
+"w",
+""
+],
+"losangeles|Osservatorio Griffith": [
+34.11833,
+-118.30033,
+"w",
+""
+],
+"losangeles|Universal Studios Hollywood": [
+34.13652,
+-118.35605,
+"w",
+""
+],
+"losangeles|Molo di Santa Monica": [
+34.00861,
+-118.49861,
+"w",
+""
+],
+"losangeles|Venice Beach": [
+33.99083,
+-118.45917,
+"w",
+""
+],
+"losangeles|Getty Center": [
+34.0775,
+-118.475,
+"w",
+""
+],
+"losangeles|LACMA e Urban Light": [
+34.0633,
+-118.3592,
+"w",
+""
+],
+"losangeles|Museo dell'Academy": [
+34.06333,
+-118.36083,
+"w",
+""
+],
+"losangeles|The Broad": [
+34.0544,
+-118.2506,
+"w",
+""
+],
+"losangeles|Walt Disney Concert Hall": [
+34.05528,
+-118.25,
+"w",
+""
+],
+"losangeles|Museo Petersen": [
+34.06247,
+-118.36103,
+"w",
+""
+],
+"losangeles|La Brea Tar Pits": [
+34.0628,
+-118.356,
+"w",
+""
+],
+"losangeles|California Science Center": [
+34.01556,
+-118.28583,
+"w",
+""
+],
+"losangeles|Mulholland Drive": [
+34.1313,
+-118.49,
+"w",
+""
+],
+"losangeles|The Grove e Farmers Market": [
+34.0725,
+-118.36028,
+"w",
+""
+],
+"losangeles|Olvera Street": [
+34.0575,
+-118.238,
+"w",
+""
+],
+"losangeles|Partita dei Lakers": [
+34.04306,
+-118.26722,
+"w",
+""
+],
+"losangeles|Giardini Huntington": [
+34.12722,
+-118.11,
+"w",
+""
+],
+"losangeles|Disneyland": [
+33.81,
+-117.92,
+"w",
+""
+],
+"sanfrancisco|Golden Gate Bridge": [
+37.81972,
+-122.47861,
+"w",
+""
+],
+"sanfrancisco|Alcatraz": [
+37.82667,
+-122.42278,
+"w",
+""
+],
+"sanfrancisco|Fisherman's Wharf e Pier 39": [
+37.81,
+-122.4104,
+"w",
+""
+],
+"sanfrancisco|Chinatown": [
+37.79417,
+-122.40694,
+"w",
+""
+],
+"sanfrancisco|Painted Ladies e Alamo Square": [
+37.77639,
+-122.43306,
+"w",
+""
+],
+"sanfrancisco|Golden Gate Park": [
+37.76972,
+-122.47694,
+"w",
+""
+],
+"sanfrancisco|California Academy of Sciences": [
+37.7701,
+-122.4664,
+"w",
+""
+],
+"sanfrancisco|de Young Museum": [
+37.77147,
+-122.46868,
+"w",
+""
+],
+"sanfrancisco|SFMOMA": [
+37.78572,
+-122.40105,
+"w",
+""
+],
+"sanfrancisco|Exploratorium": [
+37.8014,
+-122.3976,
+"w",
+""
+],
+"sanfrancisco|Palace of Fine Arts": [
+37.80278,
+-122.44833,
+"w",
+""
+],
+"sanfrancisco|Ferry Building": [
+37.7955,
+-122.3937,
+"w",
+""
+],
+"sanfrancisco|Twin Peaks": [
+37.75159,
+-122.44772,
+"w",
+""
+],
+"sanfrancisco|Coit Tower": [
+37.8025,
+-122.40583,
+"w",
+""
+],
+"sanfrancisco|North Beach": [
+37.80029,
+-122.41018,
+"w",
+""
+],
+"sanfrancisco|Haight-Ashbury": [
+37.77,
+-122.4469,
+"w",
+""
+],
+"sanfrancisco|Castro": [
+37.76083,
+-122.435,
+"w",
+""
+],
+"sanfrancisco|Baker Beach": [
+37.7932,
+-122.484,
+"w",
+""
+],
+"sanfrancisco|Oracle Park": [
+37.77861,
+-122.38917,
+"w",
+""
+],
+"sanfrancisco|Museo della Cable Car": [
+37.79467,
+-122.4114,
+"w",
+""
+],
+"sanfrancisco|Sausalito": [
+37.85917,
+-122.48528,
+"w",
+""
+],
+"sanfrancisco|Muir Woods": [
+37.89194,
+-122.57083,
+"w",
+""
+],
+"lasvegas|Fontane del Bellagio": [
+36.1129,
+-115.17387,
+"w",
+""
+],
+"lasvegas|Insegna Welcome to Las Vegas": [
+36.08206,
+-115.17278,
+"w",
+""
+],
+"lasvegas|Canali del Venetian": [
+36.12139,
+-115.16889,
+"w",
+""
+],
+"lasvegas|Sphere": [
+36.12111,
+-115.16194,
+"w",
+""
+],
+"lasvegas|Caesars Palace e Forum Shops": [
+36.11778,
+-115.175,
+"w",
+""
+],
+"lasvegas|High Roller": [
+36.1177,
+-115.16815,
+"w",
+""
+],
+"lasvegas|Torre Eiffel del Paris": [
+36.1125,
+-115.1722,
+"w",
+""
+],
+"lasvegas|Fremont Street": [
+36.17083,
+-115.14417,
+"w",
+""
+],
+"lasvegas|The STRAT": [
+36.14739,
+-115.15539,
+"w",
+""
+],
+"lasvegas|Vulcano e attrazioni gratuite al Wynn": [
+36.12861,
+-115.16639,
+"w",
+""
+],
+"lasvegas|Conservatorio del Bellagio": [
+36.11306,
+-115.17639,
+"w",
+""
+],
+"lasvegas|Spettacolo del Cirque du Soleil": [
+36.11306,
+-115.17639,
+"w",
+""
+],
+"lasvegas|Museo del Crimine Organizzato": [
+36.17282,
+-115.14125,
+"w",
+""
+],
+"lasvegas|Museo dei Test Atomici": [
+36.11416,
+-115.1486,
+"w",
+""
+],
+"lasvegas|Area15 e Omega Mart": [
+36.13217,
+-115.18078,
+"w",
+""
+],
+"lasvegas|New York-New York e montagne russe": [
+36.102,
+-115.1746,
+"w",
+""
+],
+"lasvegas|Shark Reef": [
+36.09033,
+-115.17654,
+"w",
+""
+],
+"lasvegas|Springs Preserve": [
+36.17079,
+-115.19053,
+"w",
+""
+],
+"lasvegas|Red Rock Canyon": [
+36.13557,
+-115.42724,
+"w",
+""
+],
+"lasvegas|Diga di Hoover": [
+36.01556,
+-114.73778,
+"w",
+""
+],
+"lasvegas|Valle del Fuoco": [
+36.47222,
+-114.5375,
+"w",
+""
+],
+"lasvegas|Grand Canyon West": [
+36.01222,
+-113.81111,
+"w",
+""
+],
+"miami|South Beach": [
+25.78187,
+-80.13626,
+"w",
+""
+],
+"miami|Ocean Drive e Art Déco": [
+25.78583,
+-80.13417,
+"w",
+""
+],
+"miami|Little Havana e Calle Ocho": [
+25.77258,
+-80.21459,
+"w",
+""
+],
+"miami|Vizcaya": [
+25.74361,
+-80.21028,
+"w",
+""
+],
+"miami|Bayside e crociera nella baia": [
+25.77831,
+-80.18645,
+"w",
+""
+],
+"miami|Brickell": [
+25.758,
+-80.193,
+"w",
+""
+],
+"miami|Lincoln Road": [
+25.79056,
+-80.13639,
+"w",
+""
+],
+"miami|Design District": [
+25.81667,
+-80.2,
+"w",
+""
+],
+"miami|Coconut Grove": [
+25.71667,
+-80.25,
+"w",
+""
+],
+"miami|Venetian Pool": [
+25.74611,
+-80.27417,
+"w",
+""
+],
+"miami|Biltmore e Coral Gables": [
+25.74111,
+-80.27917,
+"w",
+""
+],
+"miami|Key Biscayne e Bill Baggs": [
+25.67361,
+-80.15944,
+"w",
+""
+],
+"miami|South Pointe Park": [
+25.76616,
+-80.13293,
+"w",
+""
+],
+"miami|Memoriale dell'Olocausto": [
+25.79551,
+-80.13622,
+"w",
+""
+],
+"miami|The Bass": [
+25.7974,
+-80.12995,
+"w",
+""
+],
+"miami|Zoo Miami": [
+25.61,
+-80.4,
+"w",
+""
+],
+"miami|Partita dei Miami Heat": [
+25.78139,
+-80.18806,
+"w",
+""
+],
+"miami|Everglades in idroscivolante": [
+25.3125,
+-80.6875,
+"w",
+""
+],
+"miami|Key West": [
+24.555,
+-81.78194,
+"w",
+""
+],
+"miami|Fort Lauderdale": [
+26.14111,
+-80.14444,
+"w",
+""
+],
+"chicago|Millennium Park e Cloud Gate": [
+41.8827,
+-87.62333,
+"w",
+""
+],
+"chicago|Art Institute": [
+41.87944,
+-87.62389,
+"w",
+""
+],
+"chicago|Skydeck della Willis Tower": [
+41.8789,
+-87.6358,
+"w",
+""
+],
+"chicago|360 Chicago": [
+41.8988,
+-87.623,
+"w",
+""
+],
+"chicago|Crociera di architettura": [
+41.88792,
+-87.62367,
+"w",
+""
+],
+"chicago|Chicago Riverwalk": [
+41.8883,
+-87.6218,
+"w",
+""
+],
+"chicago|Navy Pier": [
+41.89139,
+-87.59972,
+"w",
+""
+],
+"chicago|Magnificent Mile": [
+41.89535,
+-87.62432,
+"w",
+""
+],
+"chicago|Field Museum": [
+41.86611,
+-87.61694,
+"w",
+""
+],
+"chicago|Planetario Adler": [
+41.86639,
+-87.60667,
+"w",
+""
+],
+"chicago|Museo della Scienza e dell'Industria": [
+41.79056,
+-87.58278,
+"w",
+""
+],
+"chicago|Museo d'Arte Contemporanea": [
+41.8972,
+-87.6212,
+"w",
+""
+],
+"chicago|Zoo di Lincoln Park": [
+41.92139,
+-87.63389,
+"w",
+""
+],
+"chicago|Wrigley Field": [
+41.94806,
+-87.65556,
+"w",
+""
+],
+"chicago|Robie House": [
+41.78983,
+-87.59592,
+"w",
+""
+],
+"chicago|Chicago Theatre": [
+41.88528,
+-87.62778,
+"w",
+""
+],
+"chicago|Chicago Cultural Center": [
+41.88389,
+-87.625,
+"w",
+""
+],
+"chicago|Pilsen e i murales": [
+41.85417,
+-87.66556,
+"w",
+""
+],
+"chicago|Wicker Park": [
+41.9075,
+-87.67694,
+"w",
+""
+],
+"chicago|Oak Park e le case di Wright": [
+41.89417,
+-87.79972,
+"w",
+""
+],
+"washington|Casa Bianca": [
+38.89778,
+-77.03639,
+"w",
+""
+],
+"washington|Campidoglio": [
+38.88972,
+-77.00889,
+"w",
+""
+],
+"washington|Lincoln Memorial": [
+38.88928,
+-77.05014,
+"w",
+""
+],
+"washington|Monumento a Washington": [
+38.88944,
+-77.03528,
+"w",
+""
+],
+"washington|Museo dell'Aria e dello Spazio": [
+38.88833,
+-77.02,
+"w",
+""
+],
+"washington|Museo di Storia Naturale": [
+38.8913,
+-77.0259,
+"w",
+""
+],
+"washington|Museo di Storia Americana": [
+38.89111,
+-77.03,
+"w",
+""
+],
+"washington|Galleria Nazionale d'Arte": [
+38.8914,
+-77.02,
+"w",
+""
+],
+"washington|Museo Afroamericano": [
+38.89111,
+-77.03278,
+"w",
+""
+],
+"washington|Memoriale dei Veterani del Vietnam": [
+38.89111,
+-77.04778,
+"w",
+""
+],
+"washington|Memoriale di Martin Luther King": [
+38.88611,
+-77.04417,
+"w",
+""
+],
+"washington|Jefferson Memorial e Tidal Basin": [
+38.88139,
+-77.03653,
+"w",
+""
+],
+"washington|Museo dell'Olocausto": [
+38.88667,
+-77.0325,
+"w",
+""
+],
+"washington|Biblioteca del Congresso": [
+38.88861,
+-77.00472,
+"w",
+""
+],
+"washington|Archivi Nazionali": [
+38.89278,
+-77.02306,
+"w",
+""
+],
+"washington|Cimitero di Arlington": [
+38.87917,
+-77.07222,
+"w",
+""
+],
+"washington|Georgetown": [
+38.90944,
+-77.065,
+"w",
+""
+],
+"washington|Museo delle Spie": [
+38.884,
+-77.026,
+"w",
+""
+],
+"washington|The Wharf": [
+38.87939,
+-77.0247,
+"w",
+""
+],
+"washington|Union Market": [
+38.9086,
+-76.9974,
+"w",
+""
+],
+"washington|Cattedrale Nazionale": [
+38.93056,
+-77.07083,
+"w",
+""
+],
+"washington|Zoo Nazionale": [
+38.93111,
+-77.04972,
+"w",
+""
+],
+"washington|Kennedy Center": [
+38.8957,
+-77.0559,
+"w",
+""
+],
+"washington|Mount Vernon": [
+38.708,
+-77.0861,
+"w",
+""
+],
+"washington|Alexandria": [
+38.80278,
+-77.04444,
+"w",
+""
+],
+"cittadelmessico|Zócalo": [
+19.43278,
+-99.13306,
+"w",
+""
+],
+"cittadelmessico|Cattedrale Metropolitana": [
+19.43439,
+-99.13308,
+"w",
+""
+],
+"cittadelmessico|Templo Mayor": [
+19.4333,
+-99.13278,
+"w",
+""
+],
+"cittadelmessico|Palazzo di Belle Arti": [
+19.4353,
+-99.1414,
+"w",
+""
+],
+"cittadelmessico|Museo Nazionale di Antropologia": [
+19.4261,
+-99.1861,
+"w",
+""
+],
+"cittadelmessico|Casa Azul, Museo Frida Kahlo": [
+19.35514,
+-99.16253,
+"w",
+""
+],
+"cittadelmessico|Coyoacán": [
+19.35,
+-99.16222,
+"w",
+""
+],
+"cittadelmessico|Castello di Chapultepec": [
+19.42056,
+-99.18167,
+"w",
+""
+],
+"cittadelmessico|Bosco di Chapultepec": [
+19.41306,
+-99.19778,
+"w",
+""
+],
+"cittadelmessico|Angelo dell'Indipendenza e Reforma": [
+19.427,
+-99.16771,
+"w",
+""
+],
+"cittadelmessico|Torre Latinoamericana": [
+19.43389,
+-99.14056,
+"w",
+""
+],
+"cittadelmessico|Lucha Libre all'Arena México": [
+19.42472,
+-99.15194,
+"w",
+""
+],
+"cittadelmessico|Basilica di Guadalupe": [
+19.484,
+-99.117,
+"w",
+""
+],
+"cittadelmessico|Museo Soumaya": [
+19.4407,
+-99.2046,
+"w",
+""
+],
+"cittadelmessico|Roma e Condesa": [
+19.41192,
+-99.15958,
+"w",
+""
+],
+"cittadelmessico|Piazza Garibaldi": [
+19.441,
+-99.139,
+"w",
+""
+],
+"cittadelmessico|Casa Luis Barragán": [
+19.41083,
+-99.19222,
+"w",
+""
+],
+"cittadelmessico|Casa dei Tiles": [
+19.43422,
+-99.14021,
+"w",
+""
+],
+"cittadelmessico|Museo Leon Trotsky": [
+19.35784,
+-99.15959,
+"w",
+""
+],
+"cittadelmessico|Teotihuacán": [
+19.6925,
+-98.84389,
+"w",
+""
+],
+"cittadelmessico|Puebla": [
+19.03333,
+-98.18333,
+"w",
+""
+],
+"rio|Cristo Redentore": [
+-22.95194,
+-43.21056,
+"w",
+""
+],
+"rio|Pan di Zucchero": [
+-22.9494,
+-43.1567,
+"w",
+""
+],
+"rio|Copacabana": [
+-22.96694,
+-43.18056,
+"w",
+""
+],
+"rio|Ipanema": [
+-22.98361,
+-43.20444,
+"w",
+""
+],
+"rio|Arpoador": [
+-22.99056,
+-43.19167,
+"w",
+""
+],
+"rio|Escadaria Selarón": [
+-22.91432,
+-43.17895,
+"w",
+""
+],
+"rio|Lapa di notte": [
+-22.91361,
+-43.18167,
+"w",
+""
+],
+"rio|Orto Botanico": [
+-22.9675,
+-43.22389,
+"w",
+""
+],
+"rio|Parco Lage": [
+-22.9606,
+-43.212,
+"w",
+""
+],
+"rio|Maracanã": [
+-22.9122,
+-43.2303,
+"w",
+""
+],
+"rio|Biblioteca Reale Portoghese": [
+-22.9053,
+-43.1822,
+"w",
+""
+],
+"rio|Teatro Municipale": [
+-22.90922,
+-43.17649,
+"w",
+""
+],
+"rio|Foresta della Tijuca": [
+-22.9594,
+-43.2778,
+"w",
+""
+],
+"rio|Scuola di samba": [
+-22.91122,
+-43.19775,
+"w",
+""
+],
+"rio|Laguna Rodrigo de Freitas": [
+-22.97112,
+-43.21172,
+"w",
+""
+],
+"rio|AquaRio": [
+-22.8931,
+-43.1927,
+"w",
+""
+],
+"rio|Petrópolis": [
+-22.505,
+-43.17889,
+"w",
+""
+],
+"buenosaires|Plaza de Mayo e Casa Rosada": [
+-34.60806,
+-58.37028,
+"w",
+""
+],
+"buenosaires|Cimitero della Recoleta": [
+-34.58806,
+-58.39306,
+"w",
+""
+],
+"buenosaires|Caminito e La Boca": [
+-34.6393,
+-58.3628,
+"w",
+""
+],
+"buenosaires|San Telmo e la sua fiera": [
+-34.62056,
+-58.37167,
+"w",
+""
+],
+"buenosaires|Teatro Colón": [
+-34.60108,
+-58.38308,
+"w",
+""
+],
+"buenosaires|Obelisco e Avenida 9 de Julio": [
+-34.60361,
+-58.38167,
+"w",
+""
+],
+"buenosaires|Boschi di Palermo e Roseto": [
+-34.57333,
+-58.41472,
+"w",
+""
+],
+"buenosaires|Giardino Giapponese": [
+-34.57533,
+-58.40939,
+"w",
+""
+],
+"buenosaires|MALBA": [
+-34.57697,
+-58.40339,
+"w",
+""
+],
+"buenosaires|Museo Nazionale di Belle Arti": [
+-34.58399,
+-58.39297,
+"w",
+""
+],
+"buenosaires|Museo Evita": [
+-34.5806,
+-58.4148,
+"w",
+""
+],
+"buenosaires|El Ateneo Grand Splendid": [
+-34.59611,
+-58.39417,
+"w",
+""
+],
+"buenosaires|Puerto Madero e Ponte della Donna": [
+-34.60794,
+-58.36491,
+"w",
+""
+],
+"buenosaires|Cattedrale Metropolitana": [
+-34.60741,
+-58.37328,
+"w",
+""
+],
+"buenosaires|Palazzo Barolo": [
+-34.60956,
+-58.38586,
+"w",
+""
+],
+"buenosaires|Floralis Genérica": [
+-34.58167,
+-58.39389,
+"w",
+""
+],
+"buenosaires|Tigre e il Delta": [
+-34.41667,
+-58.58333,
+"w",
+""
+],
+"buenosaires|Colonia del Sacramento": [
+-34.47139,
+-57.84417,
+"w",
+""
+],
+"avana|Plaza de la Catedral": [
+23.14089,
+-82.35163,
+"w",
+""
+],
+"avana|Plaza Vieja": [
+23.13608,
+-82.35006,
+"w",
+""
+],
+"avana|Capitolio": [
+23.13528,
+-82.35944,
+"w",
+""
+],
+"avana|Malecón": [
+23.14167,
+-82.36806,
+"w",
+""
+],
+"avana|Museo della Rivoluzione": [
+23.14167,
+-82.35667,
+"w",
+""
+],
+"avana|Museo Nazionale di Belle Arti": [
+23.14022,
+-82.35719,
+"w",
+""
+],
+"avana|Gran Teatro": [
+23.1369,
+-82.3594,
+"w",
+""
+],
+"avana|Bodeguita del Medio": [
+23.14077,
+-82.35222,
+"w",
+""
+],
+"avana|El Floridita": [
+23.13732,
+-82.35732,
+"w",
+""
+],
+"avana|Plaza de la Revolución": [
+23.12265,
+-82.38653,
+"w",
+""
+],
+"avana|Cimitero di Colón": [
+23.12306,
+-82.39861,
+"w",
+""
+],
+"avana|Fortezza del Morro": [
+23.15046,
+-82.35666,
+"w",
+""
+],
+"avana|La Cabaña e il cannone delle 21": [
+23.14722,
+-82.35,
+"w",
+""
+],
+"avana|Fábrica de Arte Cubano": [
+23.12745,
+-82.40994,
+"w",
+""
+],
+"avana|Casa di Hemingway": [
+23.06774,
+-82.29642,
+"w",
+""
+],
+"avana|Viñales": [
+22.61528,
+-83.71583,
+"w",
+""
+],
+"avana|Varadero": [
+23.13944,
+-81.28611,
+"w",
+""
+],
+"sydney|Opera House": [
+-33.85681,
+151.21514,
+"w",
+""
+],
+"sydney|Harbour Bridge": [
+-33.85222,
+151.21056,
+"w",
+""
+],
+"sydney|Giardino Botanico Reale": [
+-33.86389,
+151.21694,
+"w",
+""
+],
+"sydney|The Rocks": [
+-33.85985,
+151.20901,
+"w",
+""
+],
+"sydney|Circular Quay": [
+-33.861,
+151.211,
+"w",
+""
+],
+"sydney|Bondi Beach": [
+-33.89111,
+151.27417,
+"w",
+""
+],
+"sydney|Manly in traghetto": [
+-33.7962,
+151.2827,
+"w",
+""
+],
+"sydney|Darling Harbour": [
+-33.8723,
+151.19896,
+"w",
+""
+],
+"sydney|Sea Life Aquarium": [
+-33.8694,
+151.2019,
+"w",
+""
+],
+"sydney|Zoo di Taronga": [
+-33.84333,
+151.24111,
+"w",
+""
+],
+"sydney|Art Gallery of NSW": [
+-33.8686,
+151.2172,
+"w",
+""
+],
+"sydney|Museo Australiano": [
+-33.8743,
+151.2134,
+"w",
+""
+],
+"sydney|Museo d'Arte Contemporanea": [
+-33.86,
+151.2089,
+"w",
+""
+],
+"sydney|Museo Marittimo": [
+-33.86917,
+151.19861,
+"w",
+""
+],
+"sydney|Sydney Tower Eye": [
+-33.8704,
+151.2089,
+"w",
+""
+],
+"sydney|Queen Victoria Building": [
+-33.87176,
+151.20667,
+"w",
+""
+],
+"sydney|Hyde Park e Cattedrale di St Mary": [
+-33.87111,
+151.21333,
+"w",
+""
+],
+"sydney|Sydney Fish Market": [
+-33.87274,
+151.19216,
+"w",
+""
+],
+"sydney|Mercati di Paddy's e Chinatown": [
+-33.87972,
+151.20417,
+"w",
+""
+],
+"sydney|Surry Hills": [
+-33.88611,
+151.21111,
+"w",
+""
+],
+"sydney|Luna Park": [
+-33.8476,
+151.21,
+"w",
+""
+],
+"sydney|Isola di Cockatoo": [
+-33.8475,
+151.1725,
+"w",
+""
+],
+"sydney|Watsons Bay e The Gap": [
+-33.84275,
+151.28125,
+"w",
+""
+],
+"sydney|Degustazioni in Hunter Valley": [
+-32.56,
+151.17083,
+"w",
+""
+],
+"tokyo|Museo Edo-Tokyo all'aperto": [
+35.71582,
+139.51261,
+"w",
+"江戸東京たてもの園"
+],
+"tokyo|Museo Nazionale della Scienza": [
+35.71594,
+139.77653,
+"w",
+"国立科学博物館"
+],
+"tokyo|Tokyo DisneySea e Disneyland": [
+35.62667,
+139.88806,
+"w",
+"東京ディズニーシー"
+],
+"tokyo|Tokyo Dome City": [
+35.70562,
+139.75189,
+"w",
+"東京ドームシティ"
+],
+"tokyo|Koishikawa Korakuen": [
+35.70556,
+139.74917,
+"w",
+"小石川後楽園"
+],
+"tokyo|Nezu-jinja": [
+35.72028,
+139.76083,
+"w",
+"根津神社"
+],
+"tokyo|Gotoku-ji": [
+35.64878,
+139.64742,
+"w",
+"豪徳寺"
+],
+"tokyo|Kappabashi": [
+35.71444,
+139.78889,
+"w",
+"合羽橋"
+],
+"tokyo|Monte Takao": [
+35.62528,
+139.24361,
+"w",
+"高尾山"
+],
+"kyoto|Museo delle Ferrovie": [
+34.98722,
+135.7425,
+"w",
+"京都鉄道博物館"
+],
+"kyoto|Museo del Manga": [
+35.01165,
+135.75924,
+"w",
+"京都国際マンガミュージアム"
+],
+"kyoto|Villa Imperiale di Katsura": [
+34.98389,
+135.70944,
+"w",
+"桂離宮"
+],
+"kyoto|Toei Kyoto Studio Park": [
+35.016,
+135.708,
+"w",
+"東映太秦映画村"
+],
+"kyoto|Giardino Botanico": [
+35.04833,
+135.76111,
+"w",
+"京都府立植物園"
+],
+"kyoto|Enryaku-ji e il monte Hiei": [
+35.07056,
+135.84111,
+"w",
+"延暦寺"
+],
+"kyoto|Osaka": [
+34.66871,
+135.50131,
+"w",
+"道頓堀"
+],
+"osaka|Castello di Osaka": [
+34.68722,
+135.52583,
+"w",
+"大坂城"
+],
+"osaka|Dotonbori": [
+34.66871,
+135.50131,
+"w",
+"道頓堀"
+],
+"osaka|Shinsekai e Torre Tsutenkaku": [
+34.65222,
+135.50611,
+"w",
+"通天閣"
+],
+"osaka|Umeda Sky Building": [
+34.70528,
+135.48972,
+"w",
+"梅田スカイビル"
+],
+"osaka|Acquario Kaiyukan": [
+34.65447,
+135.42889,
+"w",
+"海遊館"
+],
+"osaka|Universal Studios Japan": [
+34.66472,
+135.43306,
+"w",
+"ユニバーサル・スタジオ・ジャパン"
+],
+"osaka|Santuario Sumiyoshi Taisha": [
+34.6128,
+135.49294,
+"w",
+"住吉大社"
+],
+"osaka|Tempio Shitenno-ji": [
+34.6539,
+135.51645,
+"w",
+"四天王寺"
+],
+"osaka|Shinsaibashi": [
+34.6725,
+135.5,
+"w",
+"心斎橋"
+],
+"osaka|America-mura": [
+34.67209,
+135.49796,
+"w",
+"アメリカ村"
+],
+"osaka|Abeno Harukas": [
+34.646,
+135.51339,
+"w",
+"あべのハルカス"
+],
+"osaka|Museo della Storia": [
+34.68263,
+135.5208,
+"w",
+"大阪歴史博物館"
+],
+"osaka|Museo Nazionale d'Arte": [
+34.69179,
+135.49202,
+"w",
+"国立国際美術館"
+],
+"osaka|Museo dei Cup Noodles": [
+34.81804,
+135.42667,
+"w",
+"安藤百福発明記念館 大阪池田"
+],
+"osaka|Den Den Town": [
+34.65972,
+135.50583,
+"w",
+"日本橋"
+],
+"osaka|Tempozan e la ruota": [
+34.66,
+135.43,
+"w",
+"天保山大観覧車"
+],
+"osaka|Spettacolo di Bunraku": [
+34.6675,
+135.50861,
+"w",
+"国立文楽劇場"
+],
+"osaka|Castello di Himeji": [
+34.83944,
+134.69389,
+"w",
+"姫路城"
+],
+"osaka|Nara e i cervi": [
+34.685,
+135.85,
+"w",
+"奈良公園"
+],
+"osaka|Kobe": [
+34.69,
+135.19556,
+"w",
+"神戸市"
+],
+"osaka|Monte Koya": [
+34.2125,
+135.58639,
+"w",
+"高野山"
+],
+"seul|Museo Leeum": [
+37.53797,
+126.99949,
+"w",
+"리움미술관"
+],
+"seul|MMCA": [
+37.5785,
+126.98,
+"w",
+"국립현대미술관"
+],
+"seul|Lotte World": [
+37.51,
+127.1,
+"w",
+"롯데월드"
+],
+"seul|Tempio Jogyesa": [
+37.57391,
+126.9819,
+"w",
+"조계사"
+],
+"seul|Starfield Library": [
+37.51194,
+127.05889,
+"w",
+"스타필드 코엑스몰"
+],
+"seul|Fortezza di Suwon": [
+37.27222,
+127.00833,
+"w",
+"수원 화성"
+],
+"pechino|Museo della Scienza e della Tecnologia": [
+40.00472,
+116.39222,
+"w",
+"中国科学技术馆"
+],
+"pechino|Museo Militare": [
+39.90767,
+116.31772,
+"w",
+"中国人民革命军事博物馆"
+],
+"pechino|Casa di Lu Xun": [
+39.92581,
+116.35873,
+"w",
+"北京鲁迅博物馆"
+],
+"pechino|Cubo d'Acqua": [
+39.9917,
+116.3842,
+"w",
+"国家游泳中心"
+],
+"pechino|Happy Valley": [
+39.86642,
+116.48863,
+"w",
+"北京欢乐谷"
+],
+"pechino|Liulichang": [
+39.89524,
+116.38637,
+"w",
+"琉璃厂"
+],
+"pechino|Tempio Dongyue": [
+39.92361,
+116.43778,
+"w",
+"北京东岳庙"
+],
+"pechino|Moschea di Niujie": [
+39.88444,
+116.35806,
+"w",
+"牛街礼拜寺"
+],
+"shanghai|Museo della Scienza e della Tecnologia": [
+31.22028,
+121.53778,
+"w",
+"上海科技馆"
+],
+"shanghai|Museo dell'Urbanistica": [
+31.23337,
+121.47048,
+"w",
+"上海城市规划展示馆"
+],
+"shanghai|Museo dei Rifugiati Ebrei": [
+31.25435,
+121.5092,
+"w",
+"摩西会堂"
+],
+"shanghai|Casa del Primo Congresso del Partito": [
+31.2221,
+121.4707,
+"w",
+"中国共产党第一次全国代表大会会址"
+],
+"shanghai|Shanghai Disneyland": [
+31.144,
+121.657,
+"w",
+"上海迪士尼樂園"
+],
+"shanghai|Acquario oceanico": [
+31.24255,
+121.49717,
+"w",
+"上海海洋水族馆"
+],
+"shanghai|Treno Maglev": [
+31.20389,
+121.55389,
+"w",
+"上海磁浮示范运营线"
+],
+"shanghai|Tempio della Città": [
+31.22778,
+121.48806,
+"w",
+"上海城隍廟"
+],
+"hongkong|Museo del Palazzo": [
+22.3021,
+114.1556,
+"w",
+"香港故宮文化博物館"
+],
+"hongkong|Museo d'Arte": [
+22.29355,
+114.17203,
+"w",
+"香港藝術館"
+],
+"hongkong|Museo Marittimo": [
+22.28639,
+114.16194,
+"w",
+"香港海事博物館"
+],
+"hongkong|Hong Kong Disneyland": [
+22.31333,
+114.04333,
+"w",
+"香港迪士尼樂園"
+],
+"hongkong|Ocean Park": [
+22.24586,
+114.17592,
+"w",
+"香港海洋公園"
+],
+"hongkong|Corse di Happy Valley": [
+22.27278,
+114.18222,
+"w",
+"跑馬地馬場"
+],
+"hongkong|PMQ e Hollywood Road": [
+22.28335,
+114.15186,
+"w",
+"元創方"
+],
+"taipei|Taipei 101": [
+25.0336,
+121.5647,
+"w",
+"台北101"
+],
+"taipei|Museo Nazionale del Palazzo": [
+25.1022,
+121.5486,
+"w",
+"國立故宮博物院"
+],
+"taipei|Memoriale di Chiang Kai-shek": [
+25.03444,
+121.52167,
+"w",
+"中正紀念堂"
+],
+"taipei|Mercato notturno di Shilin": [
+25.0866,
+121.5254,
+"w",
+"士林夜市"
+],
+"taipei|Mercato notturno di Raohe": [
+25.05017,
+121.57264,
+"w",
+"饒河街觀光夜市"
+],
+"taipei|Ximending": [
+25.04264,
+121.50754,
+"w",
+"西門町"
+],
+"taipei|Beitou e le terme": [
+25.1167,
+121.5,
+"w",
+"北投區"
+],
+"taipei|Via Dihua": [
+25.06655,
+121.50995,
+"w",
+"迪化街"
+],
+"taipei|Tempio di Confucio": [
+25.07294,
+121.51661,
+"w",
+"臺北孔子廟"
+],
+"taipei|Tempio Dalongdong Baoan": [
+25.07317,
+121.51556,
+"w",
+"大龍峒保安宮"
+],
+"taipei|Huashan 1914": [
+25.04444,
+121.52944,
+"w",
+"華山1914文化創意產業園區"
+],
+"taipei|Maokong in funivia": [
+24.99594,
+121.5762,
+"w",
+"貓空纜車"
+],
+"taipei|Zoo di Taipei": [
+24.995,
+121.58417,
+"w",
+"臺北市立動物園"
+],
+"taipei|Parco 228 e Museo Nazionale": [
+25.04275,
+121.51504,
+"w",
+"國立臺灣博物館"
+],
+"taipei|Memoriale di Sun Yat-sen": [
+25.04,
+121.56,
+"w",
+"國立國父紀念館"
+],
+"taipei|Tamsui": [
+25.17194,
+121.44389,
+"w",
+"淡水區"
+],
+"taipei|Jiufen": [
+25.107,
+121.843,
+"w",
+"九份"
+],
+"taipei|Shifen e le lanterne volanti": [
+25.04939,
+121.78774,
+"w",
+"十分瀑布"
+],
+"taipei|Yehliu": [
+25.2131,
+121.698,
+"w",
+"野柳半島"
+],
+"bangkok|Bangkok Art and Culture Centre": [
+13.74667,
+100.53,
+"w",
+"หอศิลปวัฒนธรรมแห่งกรุงเทพมหานคร"
+],
+"bangkok|Palazzo Vimanmek e Dusit": [
+13.774,
+100.512,
+"w",
+"พระราชวังดุสิต"
+],
+"bangkok|Sea Life Bangkok": [
+13.7458,
+100.5353,
+"w",
+"บางกอก ซี ไลฟ์ โอเชียนเวิลด์"
+],
+"bangkok|Safari World": [
+13.865,
+100.703,
+"w",
+"ซาฟารีเวิลด์"
+],
+"bangkok|Or Tor Kor Market": [
+13.7971,
+100.5475,
+"w",
+"ตลาด อ.ต.ก."
+],
+"bangkok|Bang Krachao": [
+13.6807,
+100.5663,
+"w",
+"บางกะเจ้า"
+],
+"roma|Galleria Spada": [
+41.89389,
+12.4722,
+"o",
+"Galleria Spada"
+],
+"roma|Tivoli: Villa d'Este e Villa Adriana": [
+41.96297,
+12.79599,
+"o",
+"Villa d'Este"
+],
+"parigi|Museo Carnavalet": [
+48.85732,
+2.36247,
+"o",
+"Musée Carnavalet"
+],
+"parigi|Museo di Storia Naturale e Jardin des Plantes": [
+48.84404,
+2.35973,
+"o",
+"Jardin des Plantes"
+],
+"parigi|Disneyland Paris": [
+48.86524,
+2.35001,
+"o",
+"Parigi Cafe"
+],
+"londra|Musical nel West End": [
+51.55886,
+-0.17734,
+"o",
+"New End Theatre"
+],
+"barcellona|CosmoCaixa": [
+41.41245,
+2.13167,
+"o",
+"Cosmocaixa"
+],
+"barcellona|Spettacolo di flamenco": [
+41.37914,
+2.17466,
+"o",
+"Tablao Flamenco Cordobes"
+],
+"barcellona|Hospital de la Santa Creu": [
+41.41398,
+2.17555,
+"o",
+"Hospital de la Santa Creu i Sant Pau"
+],
+"newyork|Spettacolo a Broadway": [
+40.7634,
+-73.98336,
+"o",
+"Broadway Theatre"
+],
+"firenze|Museo Novecento": [
+43.77287,
+11.24884,
+"o",
+"Museo Novecento"
+],
+"amsterdam|Straat Museum": [
+52.37043,
+4.89043,
+"o",
+"Amsterdam Museum"
+],
+"amsterdam|Museo della Resistenza": [
+52.36781,
+4.91273,
+"o",
+"Verzetsmuseum"
+],
+"amsterdam|Museo dei Canali": [
+52.36789,
+4.88622,
+"o",
+"Grachtenhuis"
+],
+"amsterdam|This is Holland": [
+52.3842,
+4.90233,
+"o",
+"This is Holland"
+],
+"amsterdam|Mulino De Gooyer": [
+52.36681,
+4.92617,
+"o",
+"De Gooyer"
+],
+"istanbul|Museo Rahmi M. Koç": [
+41.04197,
+28.94857,
+"o",
+"Rahmi M. Koç Müzesi"
+],
+"istanbul|Parco di Yıldız": [
+40.92692,
+29.28654,
+"o",
+"Yıldız Park Sitesi"
+],
+"istanbul|Mercato di Kadıköy": [
+40.9912,
+29.02585,
+"o",
+"Kadıköy Çarşı"
+],
+"praga|DOX": [
+50.10673,
+14.50549,
+"o",
+"Hotel penzion Praga"
+],
+"praga|Crociera sulla Moldava": [
+50.09215,
+14.41765,
+"o",
+"Dvořákovo nábřeží"
+],
+"praga|Teatro Nero": [
+50.08198,
+14.4186,
+"o",
+"Black Light Theatre Srnec"
+],
+"praga|Mercato di Havelská": [
+50.08477,
+14.42099,
+"o",
+"Havelské tržiště"
+],
+"madrid|Museo del Romanticismo": [
+40.42602,
+-3.69894,
+"o",
+"Museo del Romanticismo"
+],
+"madrid|Spettacolo di flamenco": [
+40.41274,
+-3.71415,
+"o",
+"Corral de la Morería"
+],
+"madrid|Mercado de San Antón": [
+40.42194,
+-3.69758,
+"o",
+"Mercado de San Antón"
+],
+"madrid|Quinta de los Molinos": [
+40.4405,
+-3.62955,
+"o",
+"Quinta de los Molinos"
+],
+"lisbona|Livraria Bertrand": [
+38.71066,
+-9.14115,
+"o",
+"Livraria Bertrand - Chiado"
+],
+"milano|Armani Silos": [
+45.45151,
+9.16469,
+"o",
+"Armani/Silos"
+],
+"milano|MUDEC": [
+45.46653,
+9.18971,
+"o",
+"Leonardo3 Museum - Il Mondo di Leonardo"
+],
+"milano|Pirelli HangarBicocca": [
+45.52215,
+9.22015,
+"o",
+"Pirelli HangarBicocca"
+],
+"milano|Mercato Centrale di Milano": [
+45.48729,
+9.20406,
+"o",
+"Mercato Centrale"
+],
+"milano|Mercato di via Fauché": [
+45.48468,
+9.1655,
+"o",
+"Via Giovanni Battista Fauche'"
+],
+"berlino|Markthalle Neun": [
+52.50217,
+13.43149,
+"o",
+"Markthalle Neun"
+],
+"vienna|Zoo di Schönbrunn": [
+48.18173,
+16.30477,
+"o",
+"Tiergarten Schönbrunn"
+],
+"vienna|Crociera sul Danubio": [
+48.21171,
+16.37867,
+"o",
+"Schwedenplatz"
+],
+"vienna|Karmelitermarkt": [
+48.21748,
+16.37696,
+"o",
+"Karmelitermarkt"
+],
+"napoli|Murale di Maradona": [
+40.8414,
+14.24525,
+"o",
+"Murale Diego Armando Maradona primo scudetto"
+],
+"tokyo|Miraikan": [
+35.61924,
+139.77667,
+"o",
+"日本科学未来館"
+],
+"tokyo|teamLab Borderless": [
+35.662,
+139.74342,
+"o",
+"teamLab Borderless Museum"
+],
+"tokyo|Serata al karaoke": [
+35.66045,
+139.69871,
+"o",
+"カラオケ館"
+],
+"tokyo|Acquario Sumida": [
+35.7101,
+139.80933,
+"o",
+"すみだ水族館"
+],
+"kyoto|Museo Nazionale di Kyoto": [
+34.9899,
+135.77286,
+"o",
+"京都国立博物館"
+],
+"kyoto|Cerimonia del tè": [
+35.03177,
+135.71927,
+"o",
+"Tea Ceremony Camellia GARDEN"
+],
+"kyoto|Distretto del sakè di Fushimi": [
+34.92888,
+135.76163,
+"o",
+"月桂冠大倉記念館"
+],
+"kyoto|Bagno pubblico Funaoka Onsen": [
+35.03695,
+135.7445,
+"o",
+"船岡温泉"
+],
+"seul|Museo del Folklore": [
+37.58083,
+126.97904,
+"o",
+"국립민속박물관"
+],
+"seul|Jjimjilbang, la spa coreana": [
+37.53197,
+126.96187,
+"o",
+"노보텔 앰배서더 서울 용산"
+],
+"seul|Mercato di Mangwon": [
+37.55717,
+126.90582,
+"o",
+"망원시장"
+],
+"seul|Haneul Park": [
+37.5736,
+126.87037,
+"o",
+"월드컵공원"
+],
+"shanghai|M50": [
+31.24987,
+121.44466,
+"o",
+"M50"
+],
+"shanghai|Spettacolo di acrobati": [
+31.2818,
+121.4473,
+"o",
+"上海马戏城"
+],
+"shanghai|Mercato dei tessuti South Bund": [
+31.21377,
+121.49519,
+"o",
+"南外滩轻纺面料市场"
+],
+"shanghai|Parco del Secolo": [
+31.2188,
+121.54863,
+"o",
+"世纪公园"
+],
+"shanghai|Cattedrale di Xujiahui": [
+31.19298,
+121.4315,
+"o",
+"徐家汇圣依纳爵主教座堂"
+],
+"hongkong|Museo di Storia": [
+22.30194,
+114.17741,
+"o",
+"香港歷史博物館 Hong Kong Museum of History"
+],
+"hongkong|Monster Building": [
+22.28403,
+114.21233,
+"o",
+"益昌大廈 Yick Cheong Building"
+],
+"hongkong|Colazione dim sum": [
+22.2862,
+114.13453,
+"o",
+"Lin Heung Tea House"
+],
+"bangkok|Museum Siam": [
+13.74399,
+100.49385,
+"o",
+"มิวเซียมสยาม"
+],
+"bangkok|MOCA": [
+13.85192,
+100.56259,
+"o",
+"พิพิธภัณฑ์ศิลปะไทยร่วมสมัย"
+],
+"bangkok|Corso di cucina thailandese": [
+13.72265,
+100.52444,
+"o",
+"Silom Soi 13, Silom Road Bangrak"
+],
+"bangkok|Massaggio al Wat Pho": [
+13.74428,
+100.49193,
+"o",
+"Wat Po Thai Traditional Medicine School"
+],
+"bangkok|Kanchanaburi e il ponte sul fiume Kwai": [
+14.04055,
+99.50713,
+"o",
+"River Kwai Bridge Resort"
+],
+"singapore|Peranakan Museum": [
+1.29429,
+103.84911,
+"o",
+"Peranakan Museum"
+],
+"singapore|Haji Lane": [
+1.30123,
+103.85873,
+"o",
+"Haji Lane"
+],
+"dubai|Aquaventure": [
+25.1336,
+55.12166,
+"o",
+"شاطئ أكوافنتشر"
+],
+"dubai|Ski Dubai": [
+25.11739,
+55.19814,
+"o",
+"سكي دبي"
+],
+"dubai|IMG Worlds of Adventure": [
+25.08139,
+55.31813,
+"o",
+"آي إم جي عالم من المغامرات"
+],
+"dubai|Dubai Creek Park": [
+25.24249,
+55.33557,
+"o",
+"Park Hyatt Dubai Creek Golf & Yatch Club"
+],
+"datong|Mercato notturno e cucina dello Shanxi": [
+40.0902,
+113.29689,
+"o",
+"鼓楼东街"
+],
+"datong|Torre del Tamburo": [
+40.0903,
+113.29525,
+"o",
+"鼓楼"
+],
+"datong|Miniera di Jinhuagong": [
+40.10061,
+113.13066,
+"o",
+"晋华宫国家矿山公园"
+],
+"datong|Foresta di terra di Datong": [
+40.08733,
+113.6142,
+"o",
+"山西大同火山群国家地质公园"
+],
+"torino|Quadrilatero Romano": [
+45.07533,
+7.67973,
+"o",
+"Quadrilatero Romano"
+],
+"torino|Mercato di Porta Palazzo": [
+45.07614,
+7.68396,
+"o",
+"Porta Palazzo"
+],
+"torino|Galleria d'Arte Moderna": [
+45.06483,
+7.66914,
+"o",
+"Galleria civica d'Arte Moderna e Contemporanea"
+],
+"torino|Bicerin e cioccolato": [
+45.07624,
+7.67898,
+"o",
+"Caffè Al Bicerin"
+],
+"bologna|Quadrilatero e le sue botteghe": [
+44.4936,
+11.3446,
+"o",
+"Via Pescherie Vecchie"
+],
+"bologna|Finestrella sul canale di via Piella": [
+44.49857,
+11.34516,
+"o",
+"Finestrella sul canale"
+],
+"bologna|Museo Civico Archeologico": [
+44.49271,
+11.34386,
+"o",
+"Museo Civico Archeologico"
+],
+"bologna|Mercato delle Erbe": [
+44.49607,
+11.33828,
+"o",
+"Mercato delle Erbe"
+],
+"bologna|San Michele in Bosco": [
+44.48224,
+11.34187,
+"o",
+"San Michele in Bosco"
+],
+"bologna|Museo Ducati": [
+44.51616,
+11.26843,
+"o",
+"Ducati Museum"
+],
+"bologna|Grand Tour Italia": [
+44.51677,
+11.40969,
+"o",
+"Grand Tour Italia"
+],
+"bologna|Museo Ferrari a Maranello": [
+44.53011,
+10.8611,
+"o",
+"Museo Ferrari"
+],
+"verona|Casa di Giulietta": [
+45.44201,
+10.99862,
+"o",
+"Casa di Giulietta"
+],
+"verona|Piazza dei Signori": [
+45.44347,
+10.99808,
+"o",
+"Piazza dei Signori"
+],
+"verona|Castel San Pietro": [
+45.44802,
+11.00297,
+"o",
+"Castel San Pietro"
+],
+"verona|Piazza Bra": [
+45.4387,
+10.99249,
+"o",
+"Piazza Bra"
+],
+"verona|Tomba di Giulietta e Museo degli Affreschi": [
+45.43362,
+10.99755,
+"o",
+"Tomba di Giulietta"
+],
+"verona|Galleria d'Arte Moderna": [
+45.44309,
+10.99777,
+"o",
+"Galleria d'Arte Moderna Achille Forti"
+],
+"verona|Veronetta": [
+45.4426,
+11.00677,
+"o",
+"Via San Nazaro"
+],
+"genova|Porto Antico": [
+44.4085,
+8.92393,
+"o",
+"Porto Antico"
+],
+"genova|Centro storico e i caruggi": [
+44.41087,
+8.92986,
+"o",
+"Via San Luca"
+],
+"genova|Spianata Castelletto": [
+44.41272,
+8.933,
+"o",
+"Spianata di Castelletto"
+],
+"genova|Lanterna di Genova": [
+44.41219,
+8.92982,
+"o",
+"Genova : Strade Nuove e complesso dei Palazzi dei Rolli di Genova"
+],
+"genova|Palazzo Spinola": [
+44.41078,
+8.93024,
+"o",
+"Galleria Nazionale di Palazzo Spinola"
+],
+"genova|Casa di Colombo e Porta Soprana": [
+44.40555,
+8.93445,
+"o",
+"Porta Soprana"
+],
+"genova|Mercato Orientale": [
+44.40577,
+8.94197,
+"o",
+"Mercato Orientale"
+],
+"genova|Parchi di Nervi": [
+44.38331,
+9.03913,
+"o",
+"Nervi"
+],
+"genova|Villa Durazzo Pallavicini": [
+44.42948,
+8.81734,
+"o",
+"Villa Durazzo-Pallavicini"
+],
+"genova|Camogli e San Fruttuoso": [
+44.35114,
+9.15249,
+"o",
+"Camogli"
+],
+"cinqueterre|Sentiero Azzurro Monterosso-Vernazza": [
+44.12414,
+9.71304,
+"o",
+"Sentiero Azzurro"
+],
+"cinqueterre|Sentiero Vernazza-Corniglia": [
+44.12941,
+9.69853,
+"o",
+"Prevo"
+],
+"cinqueterre|Spiaggia di Fegina": [
+44.14514,
+9.64719,
+"o",
+"Spiaggia di Fegina"
+],
+"cinqueterre|Il Gigante di Monterosso": [
+44.14412,
+9.64393,
+"o",
+"Statua del Gigante"
+],
+"cinqueterre|Punta Bonfiglio": [
+44.10748,
+9.72548,
+"o",
+"Punta Bonfiglio"
+],
+"cinqueterre|Castello Doria di Vernazza": [
+44.13447,
+9.68188,
+"o",
+"Castello Doria"
+],
+"cinqueterre|Castello di Riomaggiore": [
+44.0999,
+9.73753,
+"o",
+"Castello di Riomaggiore"
+],
+"cinqueterre|Guvano e terrazza Santa Maria": [
+44.11951,
+9.70673,
+"o",
+"Terrazza di Santa Maria"
+],
+"cinqueterre|Santuario di Nostra Signora di Montenero": [
+44.0961,
+9.74553,
+"o",
+"Santuario di Nostra Signora di Montenero"
+],
+"cinqueterre|Volastra e i vigneti": [
+44.1156,
+9.72918,
+"o",
+"Volastra"
+],
+"cinqueterre|Assaggio di Sciacchetrà": [
+44.11528,
+9.73707,
+"o",
+"Cantina Cinque Terre"
+],
+"cinqueterre|Giro in battello dei borghi": [
+44.11109,
+9.85351,
+"o",
+"Consorzio Marittimo Turistico Cinque Terre - Golfo dei Poeti"
+],
+"cinqueterre|Portovenere": [
+44.05066,
+9.83446,
+"o",
+"Porto Venere"
+],
+"cinqueterre|Levanto": [
+44.16991,
+9.61204,
+"o",
+"Levanto"
+],
+"pisa|Museo delle Sinopie": [
+43.7224,
+10.39515,
+"o",
+"Museo delle Sinopie"
+],
+"pisa|Museo dell'Opera del Duomo": [
+43.72272,
+10.39736,
+"o",
+"Museo dell'Opera del Duomo"
+],
+"pisa|Borgo Stretto": [
+43.71743,
+10.40225,
+"o",
+"Borgo Stretto"
+],
+"pisa|Lungarni": [
+43.71662,
+10.39937,
+"o",
+"Lungarno Antonio Pacinotti"
+],
+"pisa|Murale Tuttomondo di Keith Haring": [
+43.71117,
+10.39831,
+"o",
+"Tuttomondo"
+],
+"pisa|Museo delle Navi Antiche": [
+43.71463,
+10.39237,
+"o",
+"Museo delle navi antiche di Pisa"
+],
+"pisa|Mura di Pisa": [
+43.72441,
+10.39369,
+"o",
+"Torre di Santa Maria"
+],
+"pisa|Piazza delle Vettovaglie": [
+43.71697,
+10.40178,
+"o",
+"Piazza delle Vettovaglie"
+],
+"pisa|Parco di San Rossore": [
+43.72574,
+10.31415,
+"o",
+"Parco Naturale di Migliarino San Rossore Massaciuccoli"
+],
+"siena|Santuario di Santa Caterina": [
+43.32139,
+11.32428,
+"o",
+"Monumento di Santa Caterina"
+],
+"siena|Fontebranda": [
+43.31936,
+11.32768,
+"o",
+"Fontebranda"
+],
+"siena|Orto de' Pecci": [
+43.31274,
+11.33583,
+"o",
+"Orto dei Pecci - Orto Medievale"
+],
+"siena|Fortezza Medicea": [
+43.32227,
+11.32339,
+"o",
+"Fortezza Medicea"
+],
+"siena|Museo di una Contrada": [
+43.31969,
+11.33244,
+"o",
+"Museo della Contrada Priora della Civetta"
+],
+"siena|Via Banchi di Sopra": [
+43.32087,
+11.33068,
+"o",
+"Banchi di Sopra"
+],
+"siena|Monteriggioni": [
+43.38998,
+11.22359,
+"o",
+"Monteriggioni"
+],
+"siena|Val d'Orcia: Pienza e Montepulciano": [
+43.07655,
+11.67891,
+"o",
+"Pienza"
+],
+"bari|Bari Vecchia": [
+41.13485,
+16.76466,
+"o",
+"Bari Vecchia"
+],
+"bari|Strada delle Orecchiette": [
+41.12743,
+16.86705,
+"o",
+"Arco Basso"
+],
+"bari|Castello Svevo": [
+41.1283,
+16.86638,
+"o",
+"Castello Normanno-Svevo di Bari"
+],
+"bari|Lungomare Nazario Sauro": [
+41.12097,
+16.88375,
+"o",
+"Lungomare Nazario Sauro"
+],
+"bari|Via Sparano": [
+41.12026,
+16.86987,
+"o",
+"Via Sparano da Bari"
+],
+"bari|Mercato del pesce e N'derre a la lanze": [
+41.12566,
+16.87388,
+"o",
+"'N Ddèrr’a La Lanze"
+],
+"bari|Pinacoteca Corrado Giaquinto": [
+41.12139,
+16.88123,
+"o",
+"Pinacoteca Metropolitana \"Corrado Giaquinto\""
+],
+"bari|Museo Archeologico di Santa Scolastica": [
+41.13215,
+16.87096,
+"o",
+"Museo Archeologico di Santa Scolastica"
+],
+"bari|Piazza Mercantile": [
+41.12799,
+16.87134,
+"o",
+"Piazza Mercantile"
+],
+"bari|Spiaggia Pane e Pomodoro": [
+41.11646,
+16.90358,
+"o",
+"Pane e Pomodoro"
+],
+"bari|Chiesa Russa": [
+41.13123,
+16.87088,
+"o",
+"Consulato Onorazio Federazione Russa in Bari"
+],
+"bari|Alberobello e i trulli": [
+40.78412,
+17.2377,
+"o",
+"Alberobello"
+],
+"bari|Polignano a Mare": [
+40.99445,
+17.22249,
+"o",
+"Polignano a Mare"
+],
+"bari|Ostuni": [
+40.72778,
+17.57968,
+"o",
+"Ostuni"
+],
+"bari|Zoosafari di Fasano": [
+40.92256,
+16.77166,
+"o",
+"Casino Fasano"
+],
+"matera|Sasso Barisano": [
+40.66825,
+16.61014,
+"o",
+"Sasso Barisano"
+],
+"matera|Sasso Caveoso": [
+40.66353,
+16.6113,
+"o",
+"Sasso Caveoso"
+],
+"matera|Casa Grotta di Vico Solitario": [
+40.66386,
+16.61231,
+"o",
+"Casa Grotta nei Sassi"
+],
+"matera|Belvedere di Murgia Timone": [
+40.66403,
+16.61779,
+"o",
+"Belvedere di Murgia Timone"
+],
+"matera|Palombaro Lungo": [
+40.66689,
+16.60644,
+"o",
+"Palombaro Lungo"
+],
+"matera|Santa Maria de Idris": [
+40.66254,
+16.61115,
+"o",
+"Chiesa di Santa Maria de Armenis"
+],
+"matera|Cripta del Peccato Originale": [
+40.62067,
+16.56342,
+"o",
+"Cripta del Peccato Originale"
+],
+"matera|MUSMA": [
+40.66612,
+16.61225,
+"o",
+"Musma"
+],
+"matera|Museo Ridola": [
+40.66389,
+16.60921,
+"o",
+"Museo Archeologico Nazionale Domenico Ridola"
+],
+"matera|Palazzo Lanfranchi": [
+40.66292,
+16.61046,
+"o",
+"Museo Nazionale d'arte medievale e moderna della Basilicata"
+],
+"matera|Casa Noha": [
+40.66634,
+16.61214,
+"o",
+"Casa Noha"
+],
+"matera|Piazza Vittorio Veneto": [
+40.66665,
+16.60632,
+"o",
+"Piazza Vittorio Veneto"
+],
+"matera|San Giovanni Battista": [
+40.66773,
+16.60794,
+"o",
+"Chiesa di San Giovanni Battista"
+],
+"matera|San Francesco d'Assisi": [
+40.66546,
+16.60929,
+"o",
+"Chiesa di San Francesco d'Assisi"
+],
+"matera|Convicinio di Sant'Antonio": [
+40.66164,
+16.61281,
+"o",
+"Convicinio di Sant'Antonio"
+],
+"matera|Ponte tibetano della Gravina": [
+40.6657,
+16.61471,
+"o",
+"Ponte sulla gravina"
+],
+"matera|Forni del pane di Matera": [
+40.6658,
+16.60723,
+"o",
+"Panificio \"da Paoluccio\""
+],
+"lecce|Anfiteatro romano e Piazza Sant'Oronzo": [
+40.35255,
+18.17248,
+"o",
+"Anfiteatro Romano di Lecce"
+],
+"lecce|Teatro Romano": [
+40.35135,
+18.17051,
+"o",
+"Teatro Romano di Lecce"
+],
+"lecce|Museo Faggiano": [
+40.35011,
+18.17238,
+"o",
+"Museo Archeologico Faggiano"
+],
+"lecce|Porta Napoli": [
+40.35645,
+18.16855,
+"o",
+"Porta Napoli"
+],
+"lecce|Museo Castromediano": [
+40.34698,
+18.17035,
+"o",
+"Museo Sigismondo Castromediano"
+],
+"lecce|San Matteo": [
+40.35059,
+18.17196,
+"o",
+"Chiesa di San Matteo"
+],
+"lecce|Botteghe della cartapesta": [
+40.30171,
+18.16069,
+"o",
+"Via Vittorio Emanuele II"
+],
+"lecce|Pasticciotto e caffè leccese": [
+40.35283,
+18.17312,
+"o",
+"Caffè Alvino"
+],
+"lecce|Villa Comunale": [
+40.35512,
+18.17502,
+"o",
+"Villa Comunale Giuseppe Garibaldi"
+],
+"lecce|Santi Niccolò e Cataldo": [
+40.36241,
+18.16527,
+"o",
+"Chiesa dei Santi Niccolò e Cataldo"
+],
+"lecce|Must e conventi": [
+40.3517,
+18.17085,
+"o",
+"MUST - Museo Storico della Città di Lecce"
+],
+"lecce|Otranto": [
+40.14567,
+18.49076,
+"o",
+"Otranto"
+],
+"lecce|Grotta della Poesia": [
+40.28576,
+18.42979,
+"o",
+"Grotta della Poesia"
+],
+"lecce|Punta Prosciutto": [
+40.28003,
+17.87198,
+"o",
+"Strada Provinciale SP340 Porto Cesareo - Punta Prosciutto"
+],
+"lecce|Torre dell'Orso e le Due Sorelle": [
+40.27451,
+18.43015,
+"o",
+"Torre dell'Orso"
+],
+"lecce|Galatina e Santa Caterina": [
+40.17284,
+18.17226,
+"o",
+"Basilica di Santa Caterina d'Alessandria"
+],
+"palermo|Mercato di Ballarò": [
+38.11136,
+13.36158,
+"o",
+"Ballarò"
+],
+"palermo|Mercato del Capo": [
+38.11862,
+13.35407,
+"o",
+"Mercato del Capo"
+],
+"palermo|Museo Archeologico Salinas": [
+38.12091,
+13.36115,
+"o",
+"Museo Archeologico Regionale Antonio Salinas"
+],
+"palermo|Museo delle Marionette": [
+38.11854,
+13.37056,
+"o",
+"Museo internazionale delle marionette Antonio Pasqualino"
+],
+"palermo|Spettacolo dell'Opera dei Pupi": [
+38.1102,
+13.3542,
+"o",
+"Teatro dei Pupi Kemonia - Franco Cuticchio figlio d'arte"
+],
+"palermo|Oratorio di Santa Cita": [
+38.12077,
+13.36308,
+"o",
+"Oratorio del Rosario di Santa Cita"
+],
+"palermo|Palazzina Cinese e Parco della Favorita": [
+38.11549,
+13.3608,
+"o",
+"Eurostars Centrale Palace Hotel"
+],
+"catania|La Pescheria": [
+37.5016,
+15.08716,
+"o",
+"La Pescheria"
+],
+"catania|Via Etnea": [
+37.50309,
+15.08729,
+"o",
+"Via Etnea"
+],
+"catania|Monastero dei Benedettini": [
+37.50427,
+15.07939,
+"o",
+"Monastero di San Nicolò l'Arena"
+],
+"catania|Teatro Romano": [
+37.50247,
+15.08379,
+"o",
+"Antiquarium regionale al Teatro Romano"
+],
+"catania|Via dei Crociferi": [
+37.50363,
+15.08478,
+"o",
+"Via Crociferi"
+],
+"catania|Badia di Sant'Agata": [
+37.50311,
+15.08808,
+"o",
+"Badia di Sant'Agata"
+],
+"catania|Le Ciminiere e Museo dello Sbarco": [
+37.50909,
+15.10249,
+"o",
+"Le Ciminiere"
+],
+"catania|Museo Civico Belliniano": [
+37.5026,
+15.08439,
+"o",
+"Museo Civico Belliniano"
+],
+"catania|Street food: arancini e cipolline": [
+37.51798,
+15.08688,
+"o",
+"Pasticceria Testaì"
+],
+"catania|Spiaggia della Playa": [
+37.48126,
+15.08016,
+"o",
+"Boschetto della Plaia"
+],
+"catania|Isola Bella": [
+37.53565,
+15.06098,
+"o",
+"Via Isola Bella"
+],
+"siracusa|Piazza Duomo": [
+37.05922,
+15.29317,
+"o",
+"Ipogeo di piazza Duomo"
+],
+"siracusa|Parco Archeologico della Neapolis": [
+37.07568,
+15.27609,
+"o",
+"Area Monumentale della Neapolis"
+],
+"siracusa|Mercato di Ortigia": [
+37.06553,
+15.29349,
+"o",
+"Al Mercato di Ortigia"
+],
+"siracusa|Galleria di Palazzo Bellomo": [
+37.05779,
+15.29449,
+"o",
+"Galleria di Palazzo Bellomo"
+],
+"siracusa|Catacombe di San Giovanni": [
+37.0768,
+15.28486,
+"o",
+"Catacombe di San Giovanni"
+],
+"siracusa|Santuario della Madonna delle Lacrime": [
+37.07472,
+15.28552,
+"o",
+"Basilica Santuario della Madonna delle Lacrime"
+],
+"siracusa|Miqwe, bagno ebraico": [
+37.06064,
+15.29472,
+"o",
+"Ortigia"
+],
+"siracusa|Museo dei Pupi": [
+37.05916,
+15.29603,
+"o",
+"Museo Aretuseo dei Pupi"
+],
+"siracusa|Giro in barca di Ortigia": [
+37.06764,
+15.29119,
+"o",
+"Porto Piccolo"
+],
+"siracusa|Spiaggia di Fontane Bianche": [
+36.96551,
+15.21278,
+"o",
+"Fontane Bianche"
+],
+"siracusa|Noto": [
+36.89089,
+15.07065,
+"o",
+"Noto"
+],
+"siracusa|Riserva di Vendicari": [
+36.7923,
+15.08658,
+"o",
+"Vendicari - Sichilli"
+],
+"siracusa|Ragusa Ibla e Modica": [
+36.92571,
+14.73075,
+"o",
+"Ragusa"
+],
+"trieste|Castello di San Giusto": [
+45.64707,
+13.7734,
+"o",
+"San Giusto"
+],
+"trieste|Teatro Romano": [
+45.70163,
+13.79393,
+"o",
+"Cisterna romana di Opicina / Ovčjak"
+],
+"trieste|Strada Napoleonica": [
+45.67973,
+13.78105,
+"o",
+"Strada Napoleonica"
+],
+"trieste|Museo Joyce e Svevo": [
+45.64674,
+13.76471,
+"o",
+"Museo Lets Letteratura Trieste"
+],
+"trieste|Città Vecchia e Arco di Riccardo": [
+45.64774,
+13.76876,
+"o",
+"Arco di Riccardo"
+],
+"trieste|Immaginario Scientifico": [
+45.66588,
+13.762,
+"o",
+"Immaginario scientifico"
+],
+"trieste|Buffet da Pepi": [
+45.65078,
+13.77034,
+"o",
+"Buffet da Pepi"
+],
+"trieste|Osmize del Carso": [
+45.70962,
+13.74188,
+"o",
+"Galleria Prosecco, canna per Trieste"
+],
+"siviglia|Real Alcázar": [
+37.38321,
+-5.99018,
+"o",
+"Real Alcázar de Sevilla"
+],
+"siviglia|Spettacolo di flamenco": [
+37.39249,
+-5.99369,
+"o",
+"Casa de la Memoria"
+],
+"siviglia|Palacio de las Dueñas": [
+37.39538,
+-5.98941,
+"o",
+"Palacio de las Dueñas"
+],
+"siviglia|Ospedale dei Venerabili": [
+37.38524,
+-5.99033,
+"o",
+"Hospital de los Venerables"
+],
+"siviglia|Museo del Baile Flamenco": [
+37.38895,
+-5.99113,
+"o",
+"Museo del Baile Flamenco"
+],
+"siviglia|Iglesia del Salvador": [
+37.39007,
+-5.99269,
+"o",
+"Iglesia del Salvador"
+],
+"siviglia|Crociera sul Guadalquivir": [
+37.3824,
+-5.99632,
+"o",
+"Torre del Oro"
+],
+"siviglia|Tapas in Alameda de Hércules": [
+37.39888,
+-5.99374,
+"o",
+"Alameda de Hércules"
+],
+"granada|Mirador de San Nicolás": [
+37.18104,
+-3.59266,
+"o",
+"Mirador de San Nicolás"
+],
+"granada|Albaicín": [
+37.18157,
+-3.59467,
+"o",
+"Albaicín"
+],
+"granada|Flamenco nelle grotte": [
+37.18121,
+-3.58816,
+"o",
+"Cuevas Los Tarantos"
+],
+"granada|Carrera del Darro": [
+37.17832,
+-3.59278,
+"o",
+"Carrera del Darro 33 - Bañuelo"
+],
+"granada|Hammam Al Ándalus": [
+37.17763,
+-3.59397,
+"o",
+"Hammam Al Ándalus"
+],
+"granada|Certosa": [
+37.1735,
+-3.59953,
+"o",
+"Granada"
+],
+"granada|Museo dell'Alhambra": [
+37.17605,
+-3.58811,
+"o",
+"Alhambra"
+],
+"granada|Calle Navas e le tapas": [
+37.17346,
+-3.59784,
+"o",
+"Calle Navas"
+],
+"granada|Carmen de los Mártires": [
+37.17274,
+-3.58596,
+"o",
+"Carmen de los Mártires"
+],
+"granada|San Miguel Alto": [
+37.18476,
+-3.58799,
+"o",
+"Mirador de San Miguel Alto"
+],
+"valencia|Museo delle Scienze": [
+39.45564,
+-0.3513,
+"o",
+"Museu de les Ciències «Príncep Felip»"
+],
+"valencia|Plaza de la Virgen": [
+39.46922,
+-0.60916,
+"o",
+"Plaza Virgen del Pilar"
+],
+"valencia|Barrio del Carmen": [
+39.47822,
+-0.381,
+"o",
+"el Carme"
+],
+"valencia|Torri di Serranos": [
+39.48188,
+-0.3752,
+"o",
+"Serranos"
+],
+"valencia|Torri di Quart": [
+39.4759,
+-0.38393,
+"o",
+"Torres de Quart"
+],
+"valencia|Giardini del Turia": [
+39.47536,
+-0.39725,
+"o",
+"La fonteta de la veritat"
+],
+"valencia|Museo Fallero": [
+39.47248,
+-0.40824,
+"o",
+"Museu d'Història de València"
+],
+"valencia|Spiaggia della Malvarrosa": [
+39.47939,
+-0.32372,
+"o",
+"Platja de la Malva-rosa"
+],
+"valencia|Cabanyal": [
+39.46918,
+-0.33097,
+"o",
+"el Cabanyal - Canyamelar"
+],
+"valencia|Horchata da Santa Catalina": [
+39.47383,
+-0.37626,
+"o",
+"Horchateria de Santa Catalina"
+],
+"valencia|Stadio Mestalla": [
+39.47453,
+-0.35816,
+"o",
+"Mestalla"
+],
+"maiorca|Centro storico di Palma": [
+39.57138,
+2.65173,
+"o",
+"Plaça Major"
+],
+"maiorca|Fondazione Miró": [
+39.55531,
+2.60883,
+"o",
+"Fundació Pilar i Joan Miró a Mallorca"
+],
+"maiorca|Mercat de l'Olivar": [
+39.57387,
+2.6535,
+"o",
+"Mercat de l'Olivar"
+],
+"maiorca|Bagni arabi": [
+39.56681,
+2.65099,
+"o",
+"Banys Àrabs"
+],
+"maiorca|Llotja di Palma": [
+39.56837,
+2.64432,
+"o",
+"Sa Llotja"
+],
+"maiorca|Ensaïmada da Can Joan de s'Aigo": [
+39.5724,
+2.65658,
+"o",
+"Can Joan de s'Aigo"
+],
+"maiorca|Cala Major": [
+39.55423,
+2.60911,
+"o",
+"Cala Major"
+],
+"maiorca|Treno di Sóller": [
+39.76493,
+2.71513,
+"o",
+"Ferrocarril de Sóller - Estació de Sóller"
+],
+"maiorca|Cala Mondragó": [
+39.35311,
+3.1788,
+"o",
+"Parc natural de Mondragó"
+],
+"porto|Ribeira": [
+41.14075,
+-8.61293,
+"o",
+"Ribeira"
+],
+"porto|Mercato do Bolhão": [
+41.14977,
+-8.60583,
+"o",
+"Bolhão"
+],
+"porto|Rua Santa Catarina e Café Majestic": [
+41.14717,
+-8.60664,
+"o",
+"Café Majestic"
+],
+"porto|Cappella delle Anime": [
+41.14983,
+-8.60558,
+"o",
+"Capela das Almas"
+],
+"porto|Igreja do Carmo": [
+41.14746,
+-8.61625,
+"o",
+"Igreja do Carmo"
+],
+"porto|Giardini del Palazzo di Cristallo": [
+41.14703,
+-8.62628,
+"o",
+"Jardins do Palácio de Cristal"
+],
+"porto|Crociera dei sei ponti": [
+41.14055,
+-8.61184,
+"o",
+"Cais da Ribeira"
+],
+"porto|WOW Porto": [
+41.13517,
+-8.6134,
+"o",
+"WOW - World of Wine"
+],
+"porto|Francesinha": [
+41.14645,
+-8.60478,
+"o",
+"Café Santiago"
+],
+"atene|Agorà romana e Torre dei Venti": [
+37.9743,
+23.72633,
+"o",
+"Ρωμαϊκή Αγορά Αθηνών"
+],
+"atene|Museo Benaki": [
+37.97603,
+23.74034,
+"o",
+"Μουσείο Μπενάκη"
+],
+"atene|Museo d'Arte Cicladica": [
+37.9757,
+23.74231,
+"o",
+"Μουσείο Κυκλαδικής Τέχνης"
+],
+"atene|Mercato Centrale di Varvakios": [
+37.98037,
+23.72762,
+"o",
+"Βαρβάκειος Αγορά"
+],
+"santorini|Castello di Oia": [
+36.46061,
+25.39285,
+"o",
+"Mr & Mrs White Oia - Santorini"
+],
+"santorini|Sentiero Fira-Oia": [
+36.43191,
+25.42514,
+"o",
+"Santorini Sailing Center"
+],
+"santorini|Imerovigli e Skaros": [
+36.43121,
+25.42504,
+"o",
+"Skaros"
+],
+"santorini|Spiaggia Rossa": [
+36.35862,
+25.3967,
+"o",
+"Δημοτικό Σχολείο Ακρωτηρίου Σαντορίνης"
+],
+"santorini|Spiaggia di Perissa": [
+36.35233,
+25.47235,
+"o",
+"Perissa beach"
+],
+"santorini|Spiaggia di Kamari": [
+36.37525,
+25.47957,
+"o",
+"SUNFLOWER SANTORINI"
+],
+"santorini|Megalochori": [
+36.37639,
+25.43173,
+"o",
+"Μεγαλοχώρι"
+],
+"santorini|Degustazione di vini": [
+36.40711,
+25.45666,
+"o",
+"Σαντορίνη"
+],
+"santorini|Baia di Ammoudi": [
+36.46458,
+25.37039,
+"o",
+"Ammoudi Bay Parking (10€, '26.07.)"
+],
+"santorini|Profitis Ilias": [
+36.42263,
+25.34778,
+"o",
+"Profitis Ilias Chapel"
+],
+"santorini|Vlychada": [
+36.33442,
+25.44246,
+"o",
+"Sea Breeze Santorini Beach Resort, Curio Collection by Hilton"
+],
+"budapest|Viale Andrássy e Opera": [
+47.50287,
+19.05816,
+"o",
+"Magyar Állami Operaház"
+],
+"budapest|Crociera serale sul Danubio": [
+47.49582,
+19.0492,
+"o",
+"Vigadó tér"
+],
+"budapest|Café New York": [
+47.49868,
+19.07046,
+"o",
+"New York Café"
+],
+"cracovia|Mercato dei Tessuti (Sukiennice)": [
+50.0617,
+19.93735,
+"o",
+"Sukiennice"
+],
+"cracovia|Barbacane e Porta di San Floriano": [
+50.06502,
+19.94217,
+"o",
+"Planty - Ogród Barbakan"
+],
+"cracovia|Sinagoga Remuh": [
+50.05265,
+19.94729,
+"o",
+"Synagoga Remuh"
+],
+"cracovia|Drago del Wawel": [
+50.05302,
+19.93359,
+"o",
+"Smok Wawelski"
+],
+"cracovia|Plac Nowy e le zapiekanki": [
+50.05174,
+19.94462,
+"o",
+"Plac Nowy"
+],
+"cracovia|Nowa Huta": [
+50.08062,
+20.12933,
+"o",
+"Nowa Huta"
+],
+"cracovia|Concerto di Chopin": [
+50.06401,
+19.93745,
+"o",
+"Chopin Concert Hall"
+],
+"monaco|BMW Welt e Museo BMW": [
+48.1769,
+11.55907,
+"o",
+"BMW Museum"
+],
+"salisburgo|Residenza di Mozart": [
+47.80265,
+13.04377,
+"o",
+"Mozart Wohnhaus"
+],
+"salisburgo|Casa della Natura": [
+47.8018,
+13.03919,
+"o",
+"Haus der Natur"
+],
+"salisburgo|Birreria Augustiner Bräu": [
+47.80541,
+13.03384,
+"o",
+"Augustiner Bräustübl"
+],
+"salisburgo|Grünmarkt": [
+47.79939,
+13.04349,
+"o",
+"Grünmarkt am Universitätsplatz"
+],
+"salisburgo|Cimitero di San Sebastiano": [
+47.80452,
+13.04722,
+"o",
+"Friedhof St. Sebastian"
+],
+"zurigo|Lago di Zurigo e battello": [
+47.3665,
+8.54077,
+"o",
+"Bürkliplatz"
+],
+"zurigo|Lindt Home of Chocolate": [
+47.3191,
+8.55126,
+"o",
+"Lindt & Sprüngli"
+],
+"zurigo|Zürich-West e Viadukt": [
+47.38647,
+8.52267,
+"o",
+"Balboa im Viadukt"
+],
+"zurigo|Bagno sul lago o sul fiume": [
+47.36176,
+8.54701,
+"o",
+"Seebad Utoquai"
+],
+"zurigo|Mercato di Bürkliplatz": [
+47.3665,
+8.54077,
+"o",
+"Bürkliplatz"
+],
+"zurigo|Fonduta al Niederdorf": [
+47.37595,
+8.54403,
+"o",
+"Niederdorfstrasse"
+],
+"bruxelles|Marolles e Place du Jeu de Balle": [
+50.838,
+4.34677,
+"o",
+"Marolles - Marollen"
+],
+"bruxelles|Parlamento Europeo e Parlamentarium": [
+50.84009,
+4.37433,
+"o",
+"Parlamentarium"
+],
+"bruxelles|Museo degli Strumenti Musicali": [
+50.84284,
+4.3591,
+"o",
+"Musée des instruments de musique - Muziekinstrumentenmuseum"
+],
+"bruxelles|Murales dei fumetti": [
+50.84535,
+4.35032,
+"o",
+"Tintin - Kuifje"
+],
+"bruges|Rozenhoedkaai": [
+51.20698,
+3.22704,
+"o",
+"Rozenhoedkaai"
+],
+"bruges|Giro in barca sui canali": [
+51.20365,
+3.2246,
+"o",
+"Boottochten Stael"
+],
+"bruges|Beghinaggio": [
+51.20109,
+3.22302,
+"o",
+"Begijnhof Ten Wijngaerde"
+],
+"bruges|Minnewater": [
+51.19953,
+3.22398,
+"o",
+"Minnewater"
+],
+"bruges|Birrificio De Halve Maan": [
+51.20217,
+3.22394,
+"o",
+"Brouwerij De Halve Maan"
+],
+"bruges|Choco-Story": [
+51.21081,
+3.22628,
+"o",
+"Choco-Story"
+],
+"bruges|Historium": [
+51.20924,
+3.22507,
+"o",
+"Historium"
+],
+"bruges|Mulini di Kruisvest": [
+51.21548,
+3.23811,
+"o",
+"Sint Janshuismolen"
+],
+"bruges|Porta della Santa Croce": [
+51.21258,
+3.2401,
+"o",
+"Kruispoort"
+],
+"bruges|Vismarkt": [
+51.23397,
+2.92955,
+"o",
+"De Cierk Fish & Food Market"
+],
+"copenaghen|Palazzo di Christiansborg": [
+55.67565,
+12.58004,
+"o",
+"Christiansborg Slot"
+],
+"copenaghen|Torre Rotonda": [
+55.68136,
+12.57579,
+"o",
+"Rundetårn"
+],
+"copenaghen|Giro in barca dei canali": [
+55.68053,
+12.58793,
+"o",
+"Canal Tours Copenhagen tickets"
+],
+"copenaghen|Torvehallerne": [
+55.68387,
+12.56955,
+"o",
+"Torvehallerne"
+],
+"stoccolma|Skansen": [
+59.32662,
+18.10528,
+"o",
+"Skansen"
+],
+"stoccolma|Fotografiska": [
+59.318,
+18.0847,
+"o",
+"Fotografiska"
+],
+"stoccolma|Storkyrkan": [
+59.32576,
+18.07039,
+"o",
+"Storkyrkan"
+],
+"stoccolma|Monteliusvägen": [
+59.32073,
+18.06046,
+"o",
+"Monteliusvägen"
+],
+"stoccolma|Östermalms Saluhall": [
+59.34018,
+18.09012,
+"o",
+"Klang Market"
+],
+"stoccolma|Museo dei Vichinghi": [
+59.32658,
+18.09493,
+"o",
+"Vikingaliv"
+],
+"edimburgo|Victoria Street e Grassmarket": [
+55.94868,
+-3.19279,
+"o",
+"Victoria Street"
+],
+"edimburgo|Princes Street Gardens": [
+55.95025,
+-3.19949,
+"o",
+"Princes Street Gardens"
+],
+"edimburgo|Tour dei fantasmi": [
+55.96208,
+-3.21733,
+"o",
+"Inverleith Park - View over the City of Edinburgh"
+],
+"edimburgo|Circus Lane": [
+55.9581,
+-3.205,
+"o",
+"Circus Lane"
+],
+"nizza|Promenade des Anglais": [
+43.68599,
+7.23748,
+"o",
+"Promenade des Anglais"
+],
+"nizza|Città Vecchia": [
+43.69676,
+7.27692,
+"o",
+"Vieux Nice"
+],
+"nizza|Cours Saleya": [
+43.69561,
+7.2751,
+"o",
+"Cours Saleya"
+],
+"nizza|MAMAC": [
+43.70144,
+7.27823,
+"o",
+"Musée d'art moderne et d'art contemporain"
+],
+"nizza|Cattedrale russa": [
+43.73025,
+7.42265,
+"o",
+"Cathédrale Notre-Dame-Immaculée"
+],
+"nizza|Porto Lympia": [
+43.69416,
+7.28455,
+"o",
+"Port de Nice"
+],
+"nizza|Socca da Chez Pipo": [
+43.69995,
+7.2855,
+"o",
+"Chez Pipo"
+],
+"nizza|Spiagge della Baia degli Angeli": [
+43.6947,
+7.26981,
+"o",
+"Plage Beau Rivage"
+],
+"dubrovnik|Mura della città": [
+42.62847,
+18.11923,
+"o",
+"Ptice okolice Dubrovnika"
+],
+"dubrovnik|Fortezza Lovrijenac": [
+42.6408,
+18.10423,
+"o",
+"Lovrijenac"
+],
+"dubrovnik|Monastero domenicano": [
+42.62486,
+18.12106,
+"o",
+"Monastery"
+],
+"dubrovnik|Chiesa di San Biagio": [
+42.64066,
+18.11026,
+"o",
+"Crkva sv. Vlaha"
+],
+"dubrovnik|Scalinata dei Gesuiti": [
+42.63964,
+18.10908,
+"o",
+"Crkva sv. Ignacija"
+],
+"dubrovnik|Spiaggia di Banje": [
+42.64161,
+18.11638,
+"o",
+"Banje"
+],
+"dubrovnik|Museo della Guerra d'Indipendenza": [
+42.64991,
+18.11065,
+"o",
+"Tvrđava Imperial"
+],
+"dubrovnik|Museo Marittimo": [
+42.63985,
+18.11238,
+"o",
+"Pomorski muzej"
+],
+"dubrovnik|Acquario": [
+42.63982,
+18.11245,
+"o",
+"AKVARIJ Dubrovnik Aquarium"
+],
+"dubrovnik|Buža Bar": [
+42.63899,
+18.10884,
+"o",
+"Buža Bar"
+],
+"dubrovnik|Giro in kayak": [
+42.64173,
+18.10684,
+"o",
+"Vrata od Pila"
+],
+"dubrovnik|Mercato di Gundulić": [
+42.64033,
+18.10991,
+"o",
+"Ivan Gundulić 1589-1638"
+],
+"malta|Museo Nazionale di Archeologia": [
+35.89754,
+14.5112,
+"o",
+"National Museum of Archaeology"
+],
+"malta|Templi di Tarxien": [
+35.86917,
+14.51201,
+"o",
+"It-Tempji ta' Ħal Tarxien"
+],
+"malta|Laguna Blu di Comino": [
+36.01064,
+14.32624,
+"o",
+"Blue Lagoon Tunnel Dive Site"
+],
+"reykjavik|Laugavegur": [
+64.14644,
+-21.93273,
+"o",
+"Laugavegur"
+],
+"reykjavik|Avvistamento balene": [
+64.15143,
+-21.94444,
+"o",
+"Elding Whale Watching"
+],
+"reykjavik|FlyOver Iceland": [
+64.14784,
+-21.93605,
+"o",
+"FlyOver Iceland"
+],
+"reykjavik|Faro di Grótta": [
+64.16425,
+-22.02194,
+"o",
+"Grótta"
+],
+"reykjavik|Caccia all'aurora boreale": [
+64.13736,
+-21.93461,
+"o",
+"BSÍ Bus Terminal"
+],
+"osaka|Mercato Kuromon": [
+34.66533,
+135.50698,
+"o",
+"黒門市場"
+],
+"osaka|Namba Yasaka": [
+34.66148,
+135.49673,
+"o",
+"難波八坂神社"
+],
+"osaka|Tempio Hozen-ji": [
+34.5947,
+135.62637,
+"o",
+"法善寺"
+],
+"osaka|Spa World": [
+34.64991,
+135.50561,
+"o",
+"スパワールド"
+],
+"taipei|Tempio di Longshan": [
+25.03725,
+121.49988,
+"o",
+"艋舺龍山寺"
+],
+"taipei|Elephant Mountain": [
+25.02654,
+121.57554,
+"o",
+"象山"
+],
+"taipei|Din Tai Fung e i ravioli": [
+25.03347,
+121.56452,
+"o",
+"鼎泰豐"
+],
+"hanoi|Quartiere Vecchio": [
+21.03147,
+105.8505,
+"o",
+"Khách Sạn Hanoi Old Quarter"
+],
+"hanoi|Museo delle Donne": [
+21.02335,
+105.8516,
+"o",
+"Bảo tàng Phụ nữ Việt Nam"
+],
+"hanoi|Marionette sull'acqua": [
+21.0317,
+105.85345,
+"o",
+"Nhà hát Múa rối nước Thăng Long"
+],
+"hanoi|Via del treno": [
+21.03015,
+105.84407,
+"o",
+"Hanoi Train Street"
+],
+"hanoi|Mercato Dong Xuan": [
+21.0381,
+105.8494,
+"o",
+"Chợ Đồng Xuân"
+],
+"hanoi|Bia hoi in via Ta Hien": [
+21.03419,
+105.85208,
+"o",
+"Phố Tạ Hiện"
+],
+"hanoi|Egg coffee al Café Giang": [
+21.03361,
+105.85462,
+"o",
+"Cà Phê Giảng - Cà Phê Trứng"
+],
+"hanoi|Corso di cucina vietnamita": [
+21.03315,
+105.85325,
+"o",
+"Apron up restaurant & cooking class"
+],
+"hanoi|Villaggio della ceramica Bat Trang": [
+20.97963,
+105.91464,
+"o",
+"Bát Tràng"
+],
+"bali|Mercato di Ubud": [
+-8.50654,
+115.26165,
+"o",
+"Art market"
+],
+"bali|Tempio di Saraswati": [
+-8.50586,
+115.26152,
+"o",
+"Pura Taman Saraswati"
+],
+"bali|Risaie di Tegallalang": [
+-8.43358,
+115.27946,
+"o",
+"Tegallalang Rice Terraces"
+],
+"bali|Campuhan Ridge Walk": [
+-8.49502,
+115.25584,
+"o",
+"Campuhan Ridge Walk"
+],
+"bali|Corso di cucina balinese": [
+-8.5025,
+115.2784,
+"o",
+"Paon Bali Cooking Class"
+],
+"bali|Massaggio e yoga": [
+-8.51914,
+115.26568,
+"o",
+"The Yoga Barn Shortcut - Ubud to Peliatan"
+],
+"bali|Ulun Danu Beratan": [
+-8.27551,
+115.16626,
+"o",
+"Pura Ulun Danu Beratan"
+],
+"bali|Porte del Paradiso di Lempuyang": [
+-8.39519,
+115.64806,
+"o",
+"Pura Lempuyang Luhur"
+],
+"bali|Cascata Tegenungan": [
+-8.57537,
+115.28844,
+"o",
+"Entrance to Tegenungan Blangsinga Waterfall"
+],
+"bali|Seminyak e Canggu": [
+-8.68986,
+115.16678,
+"o",
+"Seminyak"
+],
+"bali|Waterbom": [
+-8.72826,
+115.17051,
+"o",
+"Waterbom Bali"
+],
+"kualalumpur|Parco KLCC": [
+3.15558,
+101.71478,
+"o",
+"KLCC Park"
+],
+"kualalumpur|Jalan Alor": [
+3.14555,
+101.70849,
+"o",
+"Jalan Alor"
+],
+"kualalumpur|KL Tower": [
+3.15266,
+101.70358,
+"o",
+"Kuala Lumpur Tower"
+],
+"kualalumpur|Little India di Brickfields": [
+3.12886,
+101.68455,
+"o",
+"Brickfields"
+],
+"marrakech|Souk della Medina": [
+31.62792,
+-7.98809,
+"o",
+"Souk Semmarine"
+],
+"marrakech|Giardino Segreto": [
+31.63087,
+-7.99005,
+"o",
+"Le Jardin Secret"
+],
+"marrakech|Museo di Marrakech": [
+31.68583,
+-7.96918,
+"o",
+"palmeraie golf palace"
+],
+"marrakech|Maison de la Photographie": [
+31.63199,
+-7.98437,
+"o",
+"Maison de la Photographie"
+],
+"marrakech|Concerie": [
+31.6341,
+-7.97859,
+"o",
+"Bab Debbagh"
+],
+"marrakech|Mellah e mercato delle spezie": [
+31.62102,
+-7.98424,
+"o",
+"Mellah"
+],
+"marrakech|Hammam tradizionale": [
+31.61729,
+-7.99051,
+"o",
+"Les Bains de Marrakech"
+],
+"marrakech|Corso di cucina": [
+31.63057,
+-7.99613,
+"o",
+"La Maison Arabe"
+],
+"marrakech|Gueliz": [
+31.63567,
+-8.01512,
+"o",
+"Gueliz - Cinema Le Colisee"
+],
+"marrakech|Giro in mongolfiera": [
+31.61828,
+-7.98342,
+"o",
+"Ciel d'Orient"
+],
+"marrakech|Deserto di Agafay": [
+31.43737,
+-8.14359,
+"o",
+"Dunes & Desert"
+],
+"marrakech|Valle dell'Ourika": [
+31.20214,
+-7.72882,
+"o",
+"Oued Ourika ⵓⵔⵉⴽⴰ نهر أوريكا"
+],
+"cairo|Museo della Civiltà Egizia": [
+30.00761,
+31.24836,
+"o",
+"المتحف القومي للحضارة المصرية"
+],
+"cairo|Giro in feluca sul Nilo": [
+30.08218,
+31.28254,
+"o",
+"حدائق القبة"
+],
+"cairo|Parco al-Azhar": [
+30.0401,
+31.26408,
+"o",
+"حديقة الأزهر"
+],
+"losangeles|Hollywood Walk of Fame": [
+34.10166,
+-118.34343,
+"o",
+"Walk of Fame"
+],
+"losangeles|Grand Central Market": [
+34.05099,
+-118.24917,
+"o",
+"Grand Central Market"
+],
+"losangeles|Beverly Hills e Rodeo Drive": [
+34.06763,
+-118.40135,
+"o",
+"Rodeo Drive"
+],
+"losangeles|Visita agli studi Warner Bros.": [
+34.15197,
+-118.33661,
+"o",
+"Warner Bros Studio Tour"
+],
+"sanfrancisco|Cable Car": [
+37.79476,
+-122.41185,
+"o",
+"Cable Car Powerhouse and Barn"
+],
+"sanfrancisco|Lombard Street": [
+37.80211,
+-122.4188,
+"o",
+"Lombard Street"
+],
+"sanfrancisco|Mission District e i murales": [
+37.76299,
+-122.4206,
+"o",
+"Clarion Alley Mural Project"
+],
+"lasvegas|Las Vegas Strip": [
+36.11942,
+-115.17425,
+"o",
+"Las Vegas Strip"
+],
+"lasvegas|Museo del Neon": [
+36.17651,
+-115.13528,
+"o",
+"Neon Museum"
+],
+"miami|Wynwood Walls": [
+25.80114,
+-80.19966,
+"o",
+"Wynwood Walls"
+],
+"miami|Pérez Art Museum": [
+25.78603,
+-80.18634,
+"o",
+"Pérez Art Museum Miami"
+],
+"miami|Museo Frost della Scienza": [
+25.78531,
+-80.18785,
+"o",
+"Patricia and Phillip Frost Museum of Science"
+],
+"chicago|Acquario Shedd": [
+41.86764,
+-87.61368,
+"o",
+"Shedd Aquarium"
+],
+"chicago|Serata blues": [
+41.92871,
+-87.64921,
+"o",
+"Kingston Mines"
+],
+"chicago|Pizza deep dish": [
+41.89035,
+-87.6337,
+"o",
+"Lou Malnati's Pizzeria"
+],
+"chicago|North Avenue Beach": [
+41.91851,
+-87.62803,
+"o",
+"North Avenue Beach"
+],
+"cittadelmessico|Palazzo Nazionale": [
+19.43255,
+-99.13127,
+"o",
+"Palacio Nacional"
+],
+"cittadelmessico|Xochimilco in trajinera": [
+19.26336,
+-99.10474,
+"o",
+"Xochimilco"
+],
+"cittadelmessico|Mercado de San Juan": [
+19.39981,
+-99.05593,
+"o",
+"Mercado de San Juan"
+],
+"cittadelmessico|Mercato La Ciudadela": [
+19.43076,
+-99.14916,
+"o",
+"Mercado de Artesanías de La Ciudadela"
+],
+"rio|Santa Teresa e il tram": [
+-22.92155,
+-43.18603,
+"o",
+"Santa Teresa"
+],
+"rio|Museo del Domani": [
+-22.89407,
+-43.1794,
+"o",
+"Museu do Amanhã"
+],
+"rio|Museo d'Arte di Rio": [
+-22.90793,
+-43.12587,
+"o",
+"Museu de Arte Contemporânea"
+],
+"rio|Boulevard Olímpico e murale Etnias": [
+-22.89448,
+-43.18665,
+"o",
+"Mural das Etnias"
+],
+"rio|Confeitaria Colombo": [
+-22.90517,
+-43.17874,
+"o",
+"Confeitaria Colombo"
+],
+"rio|Cattedrale Metropolitana": [
+-22.9108,
+-43.18069,
+"o",
+"Catedral de São Sebastião"
+],
+"rio|Fiera hippie di Ipanema": [
+-22.98543,
+-43.19844,
+"o",
+"Feira livre (tuesday) - Feira Hippie (sunday)"
+],
+"rio|Volo in deltaplano": [
+-22.98918,
+-43.28409,
+"o",
+"Pedra Bonita"
+],
+"rio|Niterói e il museo di Niemeyer": [
+-22.90793,
+-43.12587,
+"o",
+"Museu de Arte Contemporânea"
+],
+"buenosaires|Spettacolo di tango": [
+-34.69085,
+-58.33909,
+"o",
+"El Viejo Almacén"
+],
+"buenosaires|Milonga": [
+-34.59289,
+-58.42749,
+"o",
+"Salon Canning"
+],
+"buenosaires|Palermo": [
+-34.55944,
+-58.41463,
+"o",
+"Aeroparque Jorge Newbery"
+],
+"buenosaires|Caffè Tortoni": [
+-34.60869,
+-58.37814,
+"o",
+"Café Tortoni"
+],
+"buenosaires|La Bombonera e Museo del Boca": [
+-34.63552,
+-58.36492,
+"o",
+"La Bombonera"
+],
+"buenosaires|Cena in parrilla": [
+-34.59484,
+-58.52792,
+"o",
+"Parrilla Don Omar"
+],
+"avana|Plaza de Armas": [
+23.14021,
+-82.34956,
+"o",
+"Plaza de Armas"
+],
+"avana|Castello della Real Fuerza": [
+23.1411,
+-82.34961,
+"o",
+"Castillo de la Real Fuerza"
+],
+"avana|Calle Obispo": [
+23.1398,
+-82.34962,
+"o",
+"Calle Obispo"
+],
+"avana|Giro in auto d'epoca": [
+23.13747,
+-82.35868,
+"o",
+"Parque Central"
+],
+"avana|Fusterlandia": [
+23.08979,
+-82.48323,
+"o",
+"Fusterlandia"
+],
+"avana|Callejón de Hamel": [
+23.13845,
+-82.3763,
+"o",
+"Callejón de Hamel"
+],
+"avana|Museo del Rum": [
+23.13564,
+-82.34758,
+"o",
+"Museo del Ron Havana Club"
+],
+"avana|Spiagge di Playas del Este": [
+23.17398,
+-82.18776,
+"o",
+"Santa María del Mar"
+],
+"sydney|Passeggiata Bondi-Coogee": [
+-33.93249,
+151.26063,
+"o",
+"Coogee To Maroubra Walk"
+],
+"sydney|Blue Mountains": [
+-33.73536,
+150.31496,
+"o",
+"Three Sisters"
+],
+"miami|Fairchild Tropical Garden": [
+25.67866,
+-80.27374,
+"w",
+""
+],
+"washington|National Mall": [
+38.89,
+-77.02361,
+"w",
+""
+],
+"datong|Acrobati e opera dello Shanxi": [
+40.08937,
+113.36154,
+"o",
+"大同市大剧院"
+],
+"datong|Parco di Wenying Hu": [
+40.08446,
+113.37456,
+"o",
+"文瀛湖"
+],
+"verona|Osterie e vino della Valpolicella": [
+45.44296,
+10.99557,
+"o",
+"Osteria del Bugiardo"
+],
+"pisa|Giro sull'Arno in battello": [
+43.71546,
+10.40198,
+"o",
+"Lungarno Galileo Galilei"
+],
+"siena|Enoteca e dolci senesi": [
+43.32142,
+11.32834,
+"o",
+"Bar Pasticceria Nannini Posta"
+],
+"siena|Il Palio di Siena": [
+43.31844,
+11.33156,
+"o",
+"Il Campo"
+],
+"bari|Parco 2 Giugno": [
+41.10247,
+16.87477,
+"o",
+"Parco 2 Giugno"
+],
+"matera|Parco della Murgia Materana": [
+40.66668,
+16.6214,
+"o",
+"Parco Murgia Timone 001"
+],
+"lecce|Corso di cucina salentina": [
+40.35186,
+18.167,
+"o",
+"Via Giuseppe Libertini"
+],
+"siracusa|Forte Vigliena e il lungomare": [
+37.05925,
+15.29779,
+"o",
+"Forte Vigliena"
+],
+"siracusa|Riserva del Plemmirio": [
+37.01691,
+15.34164,
+"o",
+"Area marina protetta Plemmirio"
+],
+"trieste|Parco di San Giovanni": [
+45.6597,
+13.80327,
+"o",
+"Parco di San Giovanni"
+],
+"trieste|Tram di Opicina": [
+45.65395,
+13.7761,
+"o",
+"Piazza Guglielmo Oberdan"
+],
+"maiorca|Parc de la Mar": [
+39.56585,
+2.64849,
+"o",
+"Parc de la Mar"
+],
+"maiorca|Mirador de Sa Foradada": [
+39.75224,
+2.62924,
+"o",
+"Mirador de sa Foradada"
+],
+"copenaghen|Giardino del Re": [
+55.68508,
+12.57998,
+"o",
+"Kongens Have"
+],
+"dublino|Torre Gravity Bar e tetti": [
+53.35161,
+-6.26026,
+"o",
+"Hotel RIU Plaza The Gresham Dublin"
+],
+"dublino|Mercato di Temple Bar": [
+53.34491,
+-6.26486,
+"o",
+"Meeting House Square"
+],
+"edimburgo|Mercato di Stockbridge": [
+55.95763,
+-3.20844,
+"o",
+"Stockbridge Market"
+],
+"nizza|Gita in barca sulla costa": [
+43.69558,
+7.28362,
+"o",
+"Guichet Trans Côte d’Azur"
+],
+"malta|Buskett Gardens": [
+35.85882,
+14.39797,
+"o",
+"Ġonna tal-Buskett"
+],
+"osaka|Parco Nakanoshima": [
+34.6924,
+135.50776,
+"o",
+"中之島公園"
+],
+"taipei|Parco di Da'an": [
+25.03361,
+121.5353,
+"o",
+"大安森林公園"
+],
+"marrakech|Terrazza del Café de France": [
+31.62634,
+-7.98731,
+"o",
+"Café de France"
+],
+"lasvegas|I buffet dei casinò": [
+36.13744,
+-115.16481,
+"o",
+"Circus Buffet"
+],
+"miami|Panino cubano al Versailles": [
+25.76499,
+-80.25277,
+"o",
+"Versailles Restaurant"
+],
+"avana|Parque Almendares": [
+23.11812,
+-82.40787,
+"o",
+"Parque Almendares"
+]
+}

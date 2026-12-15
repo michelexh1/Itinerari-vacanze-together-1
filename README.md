@@ -18,6 +18,6 @@ App che crea itinerari di viaggio giorno per giorno: luoghi da vedere, mappe, or
 Gli aggiornamenti si installano sopra la versione precedente: i viaggi salvati restano.
 
 ## Per chi sviluppa
-- `www/` è l'app; `scripts/` contiene luoghi, prezzi e consigli. Dettagli in `LEGGIMI.txt`.
+- `www/` è l'app; `scripts/` contiene luoghi, prezzi e consigli. Le città nuove si scrivono in `scripts/dati/*.txt`, poi `python scripts/crea-citta.py` e `python build.py`. Dettagli in `LEGGIMI.txt`.
 - `python build.py` rigenera le versioni PC, Android web e iPhone; `crea-app.ps1` crea l'app Android.
 - La chiave di firma Android non è in questa cartella: va conservata a parte.
