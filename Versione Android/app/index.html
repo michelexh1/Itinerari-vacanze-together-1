@@ -422,6 +422,7 @@ input,select{border-width:1px;border-radius:12px;background:light-dark(#fbfcfe,#
 #stops .stop:not(:last-of-type)::before{content:"";position:absolute;left:17px;top:96px;bottom:-44px;border-left:2px dashed var(--line)}
 .ggc{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:9px 12px;border-radius:12px;background:light-dark(#e9f7f1,#12302a);font-size:14px;line-height:1.4;color:var(--ink)}.ggc.po{background:light-dark(#fff3da,#392c10)}.ggc span{flex:1 1 220px}
 .fareb{scroll-margin-top:90px}.farh{display:flex;align-items:center;justify-content:space-between;gap:12px}.farh h2{margin:0;outline:none}
+.btn.salva{font-size:17px;padding:13px 26px;box-shadow:0 10px 24px -10px rgba(255,194,61,.75)}.btn.salva[hidden]{display:none}@media(max-width:560px){.btn.salva{width:100%;justify-content:center}}
 .stopd{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--ink)}
 .stopd svg{color:var(--link)}
 .addc{border-style:dashed!important;width:100%;color:var(--mut)}
@@ -560,7 +561,7 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
     <div class="optp"><div class="opts">
      <div><label for="start"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg> Data di arrivo</label><input type="date" id="start"></div>
      <div><label for="pace"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-5"/></svg> Ritmo</label><select id="pace"><option value="360">Rilassato · 6 h</option><option value="480">Normale · 8 h</option><option value="600">Intenso · 10 h</option><option value="780">Estremo · 13 h</option></select></div>
-     <div><label for="t0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> Partenza al mattino</label><input type="time" id="t0" step="900"></div>
+     <div><label for="t0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg> Esci ogni mattina alle</label><input type="time" id="t0" step="900"></div>
     </div></div>
     <div class="gusti"><h3 id="gTit">Cosa vuoi vedere?</h3><p class="note" id="gMsg" aria-live="polite"></p><div class="gchips" id="gchips" role="group" aria-labelledby="gTit"></div></div>
     <div class="cta"><button class="btn pri" id="findBtn" type="button">Avanti: i consigli per partire →</button><span class="note" id="findMsg"></span></div>
@@ -605,6 +606,7 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
     <label for="tname" style="color:#fff;opacity:.75;margin:0 0 4px">Il tuo itinerario</label><input id="tname" class="tname" maxlength="80">
     <div class="figs" id="figs"></div>
     <div class="acts">
+     <button class="btn sun salva" id="saveBtn" type="button" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6"/></svg> Salva il viaggio</button>
      <div class="grp"><span>Scarica</span>
       <button class="btn pri" id="pdfcBtn" type="button">PDF da stampare</button>
       <button class="btn glass" id="pdfBtn" type="button">PDF completo</button>
@@ -615,7 +617,6 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
       <button class="btn sun aionly" id="dirAll" type="button">Indicazioni strada per strada</button>
       <button class="btn glass" id="optBtn" type="button">Riottimizza</button>
       <button class="btn glass" id="undoBtn" type="button">Annulla</button>
-      <button class="btn glass" id="saveBtn" type="button" hidden>Salva</button>
       <button class="btn glass" id="fareBtn" type="button" aria-controls="fareB" aria-expanded="false" hidden></button>
      </div>
     </div>
@@ -3988,12 +3989,36 @@ ISL:{tz:"Atlantic/Reykjavik",doc:["Carta d'identità elettronica valida o passap
 MAR:{tz:"Africa/Casablanca",doc:["Serve il passaporto valido per tutto il soggiorno.","Niente visto fino a 3 mesi. Possono chiederti il biglietto di ritorno."],soldi:["Dirham. Contanti nella medina, carta in hotel e ristoranti.","I dirham non si possono portare fuori: cambia poco per volta e tieni le ricevute."],app:[["Google Maps","scarica la mappa per usarla senza internet nella medina"],["inDrive o Careem","corse con prezzo chiaro, dove ci sono"]],net:NET_X,presa:P_OK,acqua:"Nelle grandi città è potabile, ma per il viaggiatore è meglio quella in bottiglia.",sal:ASS,usi:["Al souk si tratta sul prezzo.","Non seguire chi si offre di accompagnarti: poi chiede soldi."]},
 EGY:{tz:"Africa/Cairo",doc:["Passaporto valido ancora almeno 6 mesi, oppure carta d'identità elettronica con 2 foto tessera.","Il visto si fa in aeroporto: 25 dollari, fino a 28 giorni. Tienili in contanti."],soldi:["Sterline egiziane. Contanti e monete piccole per le mance, che tutti si aspettano."],app:[["Uber o Careem","molto meglio che trattare coi taxi"]],net:NET_X,presa:P_OK,acqua:A_NO,sal:ASS,usi:["Non portare droni: servono permessi militari.","Evita di viaggiare in auto o pullman di notte.","Alle piramidi concorda il prezzo prima di cammelli e foto."]},
 MEX:{tz:"America/Mexico_City",doc:["Serve il passaporto, valido ancora almeno 6 mesi.","Niente visto fino a 180 giorni. Tieni a portata di mano prenotazione dell'hotel e volo di ritorno: li chiedono."],soldi:["Pesos. Contanti per mercati e chioschi, preleva dentro le banche.","Mancia al ristorante 10-15%."],app:[["Uber o DiDi","più sicuri dei taxi fermati per strada"]],net:NET_X,presa:P_US,ad:1,acqua:A_NO,sal:ASS,usi:["La città è a 2.200 metri: il primo giorno vai piano.","Non fermare taxi per strada."]},
-BRA:{tz:"America/Sao_Paulo",doc:["Serve il passaporto, valido ancora almeno 6 mesi, e il biglietto di andata e ritorno.","Niente visto fino a 90 giorni."],soldi:["Real. La carta si usa quasi ovunque."],app:[["Uber o 99","non fermare taxi per strada; controlla targa e autista"]],net:NET_X,presa:"La spina sottile a due poli entra. A Rio la corrente è a 127 volt: i caricatori 100-240V vanno bene.",acqua:A_NO,sal:ASS+" Per molte zone è consigliato il vaccino contro la febbre gialla: chiedi al centro vaccinale.",usi:["Niente gioielli e telefono in vista, soprattutto in spiaggia e di sera.","In caso di rapina non reagire mai."]},
+BRA:{tz:"America/Sao_Paulo",doc:["Serve il passaporto, valido ancora almeno 6 mesi, e il biglietto di andata e ritorno.","Niente visto fino a 90 giorni."],soldi:["Real. La carta si usa quasi ovunque."],app:[["Uber o 99","non fermare taxi per strada; controlla targa e autista"]],net:NET_X,presa:"La spina sottile a due poli entra. A Rio la corrente è a 127 volt: i caricatori 100-240V vanno bene.",acqua:A_NO,sal:ASS,usi:["Niente gioielli e telefono in vista, soprattutto in spiaggia e di sera.","In caso di rapina non reagire mai."]},
 ARG:{tz:"America/Argentina/Buenos_Aires",doc:["Serve il passaporto, valido ancora almeno 6 mesi.","Niente visto fino a 90 giorni. Possono chiederti di dichiarare che hai un'assicurazione sanitaria."],soldi:["Pesos. Paga con la carta o preleva; porta anche qualche dollaro o euro in contanti."],app:[["SUBE","tessera dei mezzi"],["Cabify o Uber","taxi"]],net:NET_X,presa:"Prese con lamelle oblique: porta l'adattatore.",ad:1,acqua:"A Buenos Aires si può bere.",sal:"Assicurazione da avere con te: senza, le cure non urgenti si pagano.",usi:["Si cena dopo le 21.","Le stagioni sono al contrario: da dicembre a marzo è estate."]},
 CUB:{tz:"America/Havana",av:"Da giugno 2026 Visa e Mastercard non funzionano, nemmeno per prelevare: porta contanti per tutto il viaggio. Ci sono blackout lunghi, anche di giorni.",doc:["Serve il passaporto, valido ancora almeno 6 mesi.","Serve il visto elettronico, da fare prima di partire.","Dopo un viaggio a Cuba l'ESTA per gli Stati Uniti non vale più: servirà il visto."],mod:[["Visto elettronico","alcune settimane prima, o dall'agenzia del volo","https://www.consular.cu/"],["D'Viajeros","dopo il visto, prima del volo","https://dviajeros.mitrans.gob.cu"]],soldi:["Pesos cubani. Porta euro in contanti, in banconote piccole e non rovinate."],app:[["Maps.me o Organic Maps","mappe senza internet: scaricale prima"]],net:"Internet è lento e va e viene; il roaming è carissimo. Scarica tutto prima.",presa:"Prese miste, spesso americane: porta l'adattatore.",ad:1,acqua:A_NO,sal:"Assicurazione sanitaria obbligatoria per entrare. Porta le medicine che usi: lì mancano.",usi:["Porta torcia e batteria carica per i blackout."]},
 AUS:{tz:"Australia/Sydney",doc:["Serve il passaporto valido.","Serve il visto turistico eVisitor: si chiede online, vale per soggiorni fino a 3 mesi."],mod:[["Visto eVisitor","qualche settimana prima","https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"]],soldi:["Dollari australiani. Si paga tutto con la carta, mezzi compresi."],app:[["Opal Travel","mezzi di Sydney"],["Uber","taxi"]],net:NET_X,presa:"Prese con lamelle oblique: serve l'adattatore.",ad:1,acqua:A_SI,sal:"Con il nostro servizio sanitario c'è un accordo per le cure di base, ma serve lo stesso un'assicurazione.",usi:["Dichiara sempre il cibo che porti: le multe sono alte.","Crema solare forte e bagno solo tra le bandiere.","Si guida a sinistra; le stagioni sono al contrario."]}
 };
 const TZC={losangeles:"America/Los_Angeles",lasvegas:"America/Los_Angeles",sanfrancisco:"America/Los_Angeles",chicago:"America/Chicago"};
+/* Vaccini per chi parte dall'Italia: dalle stesse schede della Farnesina (16 dicembre 2026). Nessun Paese ne chiede di obbligatori.
+   co consigliati (decide il medico) · no altre cose da sapere · fg chiede la febbre gialla a chi arriva da Paesi a rischio */
+const VACC={
+ARE:{fg:1},SGP:{co:"Epatite A e B.",no:"Ci sono zanzare che portano la dengue: usa il repellente, soprattutto nei parchi.",fg:1},
+CHN:{co:"Tetano e poliomielite. Encefalite giapponese solo se d'estate vai in campagna, in zone umide.",no:"Nel sud ci sono zanzare che portano la dengue: usa il repellente.",fg:1},
+HKG:{co:"Epatite A e B."},
+KOR:{co:"Epatite B e tifo."},
+TWN:{no:"Ci sono zanzare che portano la dengue: usa il repellente."},
+THA:{no:"La dengue, portata dalle zanzare, è in aumento: usa il repellente e copriti la sera. Chiedi al centro vaccinale cosa ti consigliano.",ch:1,fg:1},
+MYS:{co:"Epatite e colera. Chiedi anche della malaria se esci dalle grandi città.",no:"La dengue, portata dalle zanzare, è frequente anche in città: usa il repellente.",fg:1},
+IDN:{no:"A Bali cani, gatti e scimmie possono avere la rabbia e lì il vaccino si trova a fatica: non toccarli, e se ti mordono vai subito in ospedale. Ci sono anche epatite, morbillo e dengue: chiedi al centro vaccinale cosa ti consigliano e usa il repellente.",ch:1,fg:1},
+VNM:{co:"Epatite A e B, tifo e tetano. Controlla di essere coperto per il morbillo. Encefalite giapponese se resti a lungo.",no:"Ci sono zanzare che portano la dengue: usa il repellente.",fg:1},
+MAR:{co:"Epatite A e B se resti a lungo. Rabbia se vai in zone di campagna, soprattutto per i bambini.",no:"Non toccare gli animali randagi."},
+EGY:{co:"Epatite A e B, tetano e febbre tifoide.",fg:1},
+MEX:{no:"La dengue, portata dalle zanzare, è in aumento: usa il repellente."},
+BRA:{co:"Febbre gialla se esci da Rio verso molte altre zone: Amazzonia, Brasilia, Minas Gerais, Foz do Iguaçu. Malaria: cura preventiva solo per l'Amazzonia.",no:"Le zanzare portano la dengue tutto l'anno: usa il repellente."},
+ARG:{co:"Febbre gialla solo se resti più di 15 giorni alle cascate di Iguazú.",no:"D'estate (dicembre-marzo) ci sono zanzare che portano la dengue: usa il repellente.",lo:1},
+CUB:{co:"Epatite A e dengue: decidi prima di partire, perché lì questi vaccini non si trovano.",no:"Le zanzare sono tante nei mesi caldi e piovosi: porta il repellente da casa."},
+MLT:{fg:1},
+AUT:{co:"Encefalite da zecche, solo se vai nei boschi da primavera ad autunno.",lo:1},
+CZE:{co:"Encefalite da zecche, solo se d'estate vai nei boschi.",no:"Occhio alle zecche anche nei parchi di città.",lo:1},
+SWE:{co:"Encefalite da zecche, solo se vai nei boschi e nei prati.",lo:1},
+CHE:{no:"Nei boschi ci sono le zecche: controllati la pelle dopo le passeggiate."},
+POL:{no:"D'estate nei boschi ci sono le zecche: controllati la pelle dopo le passeggiate."}};
 const GIORNI=Object.fromEntries(`roma|5|6|1|Tivoli o Ostia Antica
 parigi|6|7|1|Versailles
 londra|6|8|1|Windsor o Stonehenge
@@ -4081,7 +4106,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "2.9", "d": "16 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "3.0", "d": "16 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 const ALIAS={rome:"roma",paris:"parigi",london:"londra",barcelona:"barcellona","new york":"newyork","new york city":"newyork",nyc:"newyork",florence:"firenze",venice:"venezia",prague:"praga",praha:"praga",lisbon:"lisbona",lisboa:"lisbona",milan:"milano",berlin:"berlino",wien:"vienna",naples:"napoli",seoul:"seul",beijing:"pechino",peking:"pechino",shanghai:"shanghai","hong kong":"hongkong",hongkong:"hongkong",bangkok:"bangkok",singapore:"singapore",singapur:"singapore",dubai:"dubai",tokio:"tokyo",tokyo:"tokyo",kyoto:"kyoto",istambul:"istanbul",stambul:"istanbul",costantinopoli:"istanbul",constantinople:"istanbul",bisanzio:"istanbul",lisbonne:"lisbona",barcelone:"barcellona",venise:"venezia",venedig:"venezia",florenz:"firenze",mailand:"milano",neapel:"napoli",rom:"roma",londres:"londra",madrid:"madrid",amsterdam:"amsterdam",prag:"praga",vienne:"vienna",berlino:"berlino",tokio:"tokyo",seoul:"seul",pekino:"pechino",bejing:"pechino",shangai:"shanghai",bangok:"bangkok",ny:"newyork","nuova york":"newyork",manhattan:"newyork",dubay:"dubai",singapor:"singapore",honkong:"hongkong","hong-kong":"hongkong",datung:"datong"};
@@ -4219,11 +4244,14 @@ function paesiV(){const M=new Map();S.stops.forEach(s=>{if(s.status!=="ok"||!s.k
 function oreDa(tz){try{const D=S.start?new Date(S.start+"T12:00:00Z"):new Date(),o=z=>{const p={};new Intl.DateTimeFormat("en-US",{timeZone:z,hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric"}).formatToParts(D).forEach(x=>p[x.type]=+x.value);return Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)};const h=(o(tz)-o("Europe/Rome"))/36e5;return h?`${String(Math.abs(h)).replace(".",",")} ${Math.abs(h)===1?"ora":"ore"} ${h>0?"avanti":"indietro"} rispetto all'Italia`:"stessa ora dell'Italia"}catch(e){return""}}
 const oreP=P=>[...new Set(P.s.map(s=>oreDa(TZC[s.key]||P.c.tz)))].length>1?P.s.map(s=>s.city+": "+oreDa(TZC[s.key]||P.c.tz)).join(" · "):oreDa(TZC[P.s[0].key]||P.c.tz);
 /* [id, titolo, spiegazione, indirizzo, testo del pulsante] */
+/* vaccini: righe per la scheda Consigli e per il PDF */
+function vacc(P){if(P.k==="ITA")return[];const v=VACC[P.k]||{};return["Obbligatori: nessuno, se parti dall'Italia.",v.co?"Consigliati, se il medico è d'accordo: "+v.co[0].toLowerCase()+v.co.slice(1):v.ch?"":"Consigliati: nessuno in particolare. Basta essere in regola con quelli normali.",v.no||"",v.fg?"Se prima passi da un Paese con la febbre gialla (per esempio il Brasile) ti chiedono il certificato di quel vaccino.":""].filter(Boolean)}
 function daFare(){const L=paesiV(),est=L.filter(P=>P.k!=="ITA"),o=[];
  if(!L.length)return o;
  if(!est.length)o.push(["doc","Documento valido","Controlla la scadenza.",""]);
  est.forEach(P=>o.push(["doc"+P.k,"Documenti: "+P.n,P.c.doc.join(" "),""]));
  est.forEach(P=>(P.c.mod||[]).forEach((m,i)=>o.push(["mod"+P.k+i,m[0],"Quando: "+m[1]+".",m[2],"Apri il sito"])));
+ const vc=est.filter(P=>{const v=VACC[P.k];return v&&(v.co&&!v.lo||v.ch)});if(vc.length)o.push(["vac","Chiedi dei vaccini: "+vc.map(P=>P.n).join(", "),"Non sono obbligatori. Parlane con il medico o con il centro vaccinale della ASL almeno 4-6 settimane prima di partire.",""]);
  if(est.length)o.push(["reg","Registra il viaggio alla Farnesina","È gratis: se succede qualcosa sanno dove sei e ti avvisano. C'è anche l'app Viaggiare Sicuri.","https://www.dovesiamonelmondo.it","Registrati"]);
  const x=est.filter(P=>P.c.sal!==UE_SAL);if(x.length)o.push(["ass","Assicurazione sanitaria","Serve in: "+x.map(P=>P.n).join(", ")+". Salva sul telefono il numero da chiamare.",""]);
  if(L.length>x.length)o.push(["ts","Tessera sanitaria nel portafoglio","",""]);
@@ -4242,12 +4270,12 @@ document.addEventListener("click",e=>{const a=e.target.closest("#fareBtn"),x=e.t
  if(FARE){$("#fareB").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});$("#fareT").focus({preventScroll:true})}else $("#fareBtn").focus()});
 function renderCons(){const L=paesiV(),fuori=S.stops.filter(s=>s.status==="ok"&&!L.some(P=>P.s.some(y=>y.key===s.key)));
  const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul>`,bl=(t,h)=>h?`<div><h4>${t}</h4>${h}</div>`:"";
- const visti=new Map([...document.querySelectorAll("#consB .cpa")].map(d=>[d.dataset.k,d.open]));
- $("#consB").innerHTML=`<div style="padding-top:30px"><h1 style="font-size:clamp(32px,4.6vw,48px)">Prima di partire</h1><p class="lead">Cosa sapere${L.length?" su "+esc(L.map(P=>P.n).join(", ")):""}: app, pagamenti, documenti e abitudini del posto.</p></div>`
+ const vt=S.id+L.map(P=>P.k).join(),visti=new Map(($("#consB").dataset.t===vt?[...document.querySelectorAll("#consB .cpa")]:[]).map(d=>[d.dataset.k,d.open]));
+ $("#consB").dataset.t=vt;$("#consB").innerHTML=`<div style="padding-top:30px"><h1 style="font-size:clamp(32px,4.6vw,48px)">Prima di partire</h1><p class="lead">Cosa sapere${L.length?" su "+esc(L.map(P=>P.n).join(", ")):""}: app, pagamenti, documenti, vaccini e abitudini del posto.</p></div>`
  +L.map((P,i)=>{const c=P.c,tip=P.s.filter(s=>CINFO[s.key]?.tip).map(s=>`<b>${esc(s.city)}:</b> ${esc(CINFO[s.key].tip)}`),op=visti.has(P.k)?visti.get(P.k):L.length<3||!i;
   return`<details class="box cpa" data-k="${P.k}"${op?" open":""}><summary>${esc(P.n)}<small>${esc(P.s.map(s=>s.city).join(", "))}${P.k==="ITA"?"":" · "+esc(oreP(P))}</small></summary>${c.av?`<p class="cav">${esc(c.av)}</p>`:""}<div class="cgr">`
   +bl("App da scaricare",ul(c.app.map(a=>`<b>${esc(a[0])}</b>: ${esc(a[1])}`)))+bl("Come si paga",ul(c.soldi.map(esc)))+(P.k==="ITA"?"":bl("Documenti",ul(c.doc.map(esc))))
-  +bl("Internet e telefono",`<p>${esc(c.net)}</p>`)+bl("Salute",`<p>${esc(c.sal)}</p>`)+bl("Acqua",`<p>${esc(c.acqua)}</p>`)+(P.k==="ITA"?"":bl("Prese di corrente",`<p>${esc(c.presa)}</p>`))
+  +bl("Internet e telefono",`<p>${esc(c.net)}</p>`)+(P.k==="ITA"?"":bl("Vaccini",ul(vacc(P).map(esc))))+bl("Salute",`<p>${esc(c.sal)}</p>`)+bl("Acqua",`<p>${esc(c.acqua)}</p>`)+(P.k==="ITA"?"":bl("Prese di corrente",`<p>${esc(c.presa)}</p>`))
   +bl("Buono a sapersi",ul(c.usi.map(esc)))+bl("Nelle tue città",tip.length?ul(tip):"")+`</div>`
   +(P.k==="ITA"?"":`<p class="note" style="margin-top:16px">${S.paese?`<b>Attenzione:</b> documenti e visti qui sopra valgono per il passaporto italiano. Per chi ha il passaporto di ${esc(S.paese)} possono essere diversi: chiedete all'ambasciata di ${esc(P.n)} in Italia. `:"Documenti e visti valgono per chi ha il passaporto italiano. "}Controllati a ${CONSD} sulle schede della Farnesina: le regole cambiano, riguarda la scheda prima di prenotare.</p><a class="btn sm" href="https://www.viaggiaresicuri.it/schede_paese/pdf/${P.k}.pdf" target="_blank" rel="noopener">Scheda ufficiale · ${esc(P.n)} ${IC.ext}</a>`)+`</details>`}).join("")
  +(fuori.length?`<div class="box" style="margin-top:16px"><h2>${esc(fuori.map(s=>s.city).join(", "))}</h2><p>Per ${fuori.length>1?"queste città":"questa città"} non ho ancora i consigli. Trovi documenti, salute e sicurezza sul sito della Farnesina.</p><a class="btn sm" href="https://www.viaggiaresicuri.it" target="_blank" rel="noopener">Viaggiare Sicuri ${IC.ext}</a></div>`:"");
@@ -4262,6 +4290,7 @@ function cityInfoHtml(si){const s=S.stops[si],ci=s.key&&CINFO[s.key];if(!ci)retu
 const tipHtml=p=>(p.nt?`<span class="tip">${esc(p.nt)}</span>`:"")+(p.mt||p.bu?`<span class="tip"><b>${p.mt?"Metro":"Autobus"}:</b> ${esc(metroTxt(p))} <small style="opacity:.75">${p.mt&&p.mt[5]?"Da verificare sul posto":"Provato a marzo 2026"}</small></span>`:"");
 const TIER=["Imperdibili","Molto visitate","Di nicchia","Fuori dai circuiti"],TIER1=["Imperdibile","Molto visitata","Di nicchia","Fuori dai circuiti"];
 const COL=["#ff5a4a","#2c6bd8","#0f9d8a","#c2418a","#e0960f","#6a4fc9","#1f8fc9","#b5542b","#3f8a9e","#7d6a1f"];
+const pausaTx=a=>a<930?"Pausa pranzo":a<1110?"Pausa":"Pausa cena";
 const PACE={360:"rilassato",480:"normale",600:"intenso",780:"estremo"};
 const IC={pin:'<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="#ea4335"/><circle cx="12" cy="9" r="2.7" fill="#fff"/></svg>',walk:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M10 22l2-7-3-3 1-5 4 3 3 1M9 12l-2 4"/></svg>',
 bus:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 18v3M16 18v3"/><circle cx="8" cy="14.5" r=".6" fill="currentColor"/><circle cx="16" cy="14.5" r=".6" fill="currentColor"/></svg>',
@@ -4405,7 +4434,9 @@ function gcj(lat,lon){if(lon<72||lon>137.9||lat<0.8||lat>55.9)return[lat,lon];co
 const ll=p=>p.lat.toFixed(5)+","+p.lon.toFixed(5);
 const anm=p=>String(p.n).replace(/[,|]/g," ");
 const amapPt=p=>{const[a,b]=gcj(p.lat,p.lon);return b.toFixed(6)+","+a.toFixed(6)+","+encodeURIComponent(anm(p))};
-function legUrl(cn,a,b,mode){
+// in Corea del Sud Google non dà percorsi a piedi: si aprono i mezzi
+const inKR=p=>p.lat>33&&p.lat<38.7&&p.lon>125.5&&p.lon<129.7;
+function legUrl(cn,a,b,mode){if(inKR(a))mode="bus";
  if(cn)return`https://uri.amap.com/navigation?from=${amapPt(a)}&to=${amapPt(b)}&mode=${mode==="walk"?"walk":"bus"}&coordinate=gaode&callnative=0&src=itinerari`;
  return`https://www.google.com/maps/dir/?api=1&origin=${ll(a)}&destination=${ll(b)}&travelmode=${mode==="walk"?"walking":"transit"}`}
 function dayUrl(cn,pts,h){
@@ -4422,11 +4453,16 @@ function gDay(inf){const P=inf.hotel&&inf.pts.length?[inf.hotel,...inf.pts,inf.h
 function mapFit(inf){const pts=inf.pts,H=inf.hotel;if(!H)return{fit:pts,hin:true};const c=cen(pts),r=Math.max(0.6,...pts.map(p=>km(c,p))),dh=km(c,H);return dh<=Math.max(1.5,r*1.8)?{fit:pts.concat([H]),hin:true}:{fit:pts,hin:false,dh}}
 function mapAsp(fit){const la=fit.map(p=>p.lat),lo=fit.map(p=>p.lon),cx=Math.cos((Math.min(...la)+Math.max(...la))/2*Math.PI/180),wk=Math.max(1.2,(Math.max(...lo)-Math.min(...lo))*cx*111),hk=Math.max(1.2,(Math.max(...la)-Math.min(...la))*111);return hk/wk}
 function edgePt(p,W,H,m){const cx=W/2,cy=H/2,dx=p[0]-cx,dy=p[1]-cy;if(Math.abs(dx)<=W/2-m&&Math.abs(dy)<=H/2-m)return p;const k=Math.min((W/2-m)/Math.abs(dx||1e-6),(H/2-m)/Math.abs(dy||1e-6));return[cx+dx*k,cy+dy*k]}
-// nome del luogo per Google: "Musei Vaticani e Cappella Sistina" -> "Musei Vaticani, Roma"
-const gName=(p,city)=>String(p.n).split(/ e | \(|,| · /)[0].trim()+", "+city;
-function gEmbed(pts,city,h){const q=x=>x.id==="hotel"?ll(x):encodeURIComponent(gName(x,city)),P=h?[h,...pts.slice(0,8),h]:pts.slice(0,10);
- if(P.length===1)return"https://maps.google.com/maps?output=embed&hl=it&z=15&q="+q(P[0]);
- return"https://www.google.com/maps?output=embed&hl=it&dirflg=w&saddr="+q(P[0])+"&daddr="+P.slice(1).map(q).join("+to:")}
+/* ogni tappa va a Google con nome E posizione esatta: con il solo nome a volte non la capiva e la mappa restava vuota */
+const gName=p=>encodeURIComponent(String(p.n).replace(/[!*'()&"]/g," ").replace(/\s+/g," ").trim()||"Tappa");
+// a Dubai molti tratti a piedi non esistono: si usa l'auto
+function gEmbed(pts,h,k0){const P=h?[{...h,n:"Hotel"},...pts.slice(0,8),{...h,n:"Hotel"}]:pts.slice(0,10);
+ if(P.length===1)return"https://maps.google.com/maps?output=embed&hl=it&z=15&q="+ll(P[0]);const k=1+P.length*6;
+ return`https://www.google.com/maps/embed?origin=mfe&pb=!1m${k+1}!4m${k}!3e${k0==="dubai"?0:2}${P.map(p=>`!4m5!1s0x0:0x0!2s${gName(p)}!3m2!1d${p.lat.toFixed(5)}!2d${p.lon.toFixed(5)}`).join("")}!3m1!1sit!5m1!1sit`}
+// senza internet Google resta vuoto: si passa da soli alla mappa illustrata
+const mapG=()=>MAPMODE==="g"&&navigator.onLine!==false;
+function mapCls(){const D=$("#days"),g=mapG();D.classList.toggle("map-g",g);D.classList.toggle("map-i",!g);D.querySelectorAll("[data-mapmode]").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.mapmode==="g")===g)))}
+["online","offline"].forEach(e=>window.addEventListener(e,()=>{mapCls();if(e==="online")document.querySelectorAll(".gmap").forEach(f=>{f.src=f.src})}));
 let MAPMODE=(()=>{try{return localStorage.getItem("itinerari.mappa")||(navigator.onLine===false?"i":"g")}catch(e){return"g"}})();
 
 /* ---------- stato ---------- */
@@ -4689,7 +4725,7 @@ $("#cities").addEventListener("click",e=>{if(e.target.closest("#gCambia")){go("v
 $("#addStop").onclick=()=>{S.stops.push(newStop("",2));changed();renderTrip();$("#city"+(S.stops.length-1)).focus()};
 $("#start").onchange=e=>{S.start=e.target.value;changed(true);renderTrip()};
 $("#pace").onchange=e=>{S.pace=+e.target.value;if(S.pace===780){if(S.t0>480){S.t0=480;$("#t0").value=hm(480)}toast("Ritmo Estremo: si parte presto e si torna tardi. Scarpe comode!")}changed()};
-$("#t0").onchange=e=>{const[h,m]=(e.target.value||"09:00").split(":").map(Number);S.t0=h*60+m;changed(true)};
+$("#t0").onchange=e=>{const[h,m]=(e.target.value||"09:00").split(":").map(Number);S.t0=h*60+m;changed(true);if(S.t0>=810)toast("Attenzione: è l'ora in cui esci ogni giorno, non quella del volo")};
 $("#findBtn").onclick=async()=>{
  S.stops.forEach((s,i)=>{const el=$("#city"+i);if(el&&norm(el.value)!==norm(s.city)){setCity(s,el.value);ggAuto(s)}});
  if(!S.stops.some(s=>s.city.trim()))return toast("Scrivi almeno una città");
@@ -4876,7 +4912,7 @@ function renderPlan(){
  const tardi=infos.flatMap((x,k)=>x.late.map(l=>`Giorno ${k+1}: a ${esc(l.p.n)} arrivi verso le ${hm(l.a)}, ma hai prenotato alle ${hm(l.bk)}.`));
  const over=infos.map((i,k)=>i.work>S.pace+20?k+1:0).filter(Boolean);
  const piene=S.plan.flatMap((d,k)=>{if(d.g)return[];const L=d.ids.map(x=>poi(d.s,x)),X=L.find(solo);return X&&L.length>1?[`Giorno ${k+1}: ${esc(X.n)} richiede da solo tutta la giornata, ma c'è anche altro.`]:[]});
- $("#planWarn").innerHTML=(piene.length?`<div class="warn"><span>${piene.join("<br>")}<br>Aggiungi un giorno in questa città oppure sposta o togli le altre tappe.</span><a class="btn sm" href="#viaggio">Aggiungi un giorno</a></div>`:"")+(S.stale?`<div class="warn"><span>Hai cambiato città, giorni o luoghi: l'itinerario qui sotto non è aggiornato.</span><button class="btn pri sm" type="button" id="rebuild">Aggiorna itinerario</button></div>`:"")+(tardi.length?`<div class="warn"><span>${tardi.join("<br>")}<br>Sposta la prenotazione a un altro orario o giorno, oppure togli una tappa prima.</span></div>`:"")+(over.length?`<div class="warn"><span>${over.length>1?"I giorni "+over.join(", ")+" superano":"Il giorno "+over[0]+" supera"} il tempo del ritmo ${PACE[S.pace]}. Sposta o togli qualche tappa.</span><a class="btn sm" href="#luoghi">Rivedi i luoghi</a></div>`:"");
+ $("#planWarn").innerHTML=(S.t0>=810?`<div class="warn"><span>Hai scelto di uscire alle ${hm(S.t0)} <b>tutti i giorni</b>: il giro finisce tardi e molti posti li trovi chiusi. Se è l'ora di arrivo del volo, non va messa qui.</span><button class="btn pri sm" type="button" id="alle9">Esci alle 9:00</button></div>`:"")+(piene.length?`<div class="warn"><span>${piene.join("<br>")}<br>Aggiungi un giorno in questa città oppure sposta o togli le altre tappe.</span><a class="btn sm" href="#viaggio">Aggiungi un giorno</a></div>`:"")+(S.stale?`<div class="warn"><span>Hai cambiato città, giorni o luoghi: l'itinerario qui sotto non è aggiornato.</span><button class="btn pri sm" type="button" id="rebuild">Aggiorna itinerario</button></div>`:"")+(tardi.length?`<div class="warn"><span>${tardi.join("<br>")}<br>Sposta la prenotazione a un altro orario o giorno, oppure togli una tappa prima.</span></div>`:"")+(over.length?`<div class="warn"><span>${over.length>1?"I giorni "+over.join(", ")+" superano":"Il giorno "+over[0]+" supera"} il tempo del ritmo ${PACE[S.pace]}. Sposta o togli qualche tappa.</span><a class="btn sm" href="#luoghi">Rivedi i luoghi</a></div>`:"");
  $("#daysnav").innerHTML=S.plan.map((d,i)=>`<a href="#itinerario" data-go="day${i}"><b style="background:${COL[i%COL.length]}">${i+1}</b>${esc(S.stops[d.s].city)}${dayDate(i)?" · "+esc(fmtDate(dayDate(i))):""}</a>`).join("");
  let h="",prev=-1;
  S.plan.forEach((d,i)=>{const inf=infos[i],c=COL[i%COL.length],dt=dayDate(i),s=S.stops[d.s];
@@ -4884,7 +4920,7 @@ function renderPlan(){
   const opts=S.plan.map((x,j)=>x.s===d.s?`<option value="${j}" ${j===i?"selected":""}>Giorno ${j+1}</option>`:"").join("");
   const nz=inf.zones.filter(z=>z.pts).length,hasDir=Object.keys(d.dir||{}).length>0;
   const legLine=(r)=>`<div class="walk"><span></span><span class="ln"></span><span>${modeTxt(r.l)} · ${r.l.min} min · ${fmtKm(r.l.d)} · <a href="${legUrl(s.cn,r.a,r.b,r.l.mode)}" target="_blank" rel="noopener">percorso ${IC.ext}</a>${r.l.ai&&r.l.ai.percorso?`<span class="dir">${esc(r.l.ai.percorso)}</span>`:""}</span></div>`;
-  const miscRow=r=>r.type==="arrive"?`<div class="free"><b>${hm(r.a)}</b> Viaggio da ${esc(r.from)} ${esc(r.tr.how)}, circa ${dur(r.b-r.a)}: arrivo verso le ${hm(r.b)}</div>`:r.type==="free"?r.bk?`<div class="free"><b>${hm(r.a)}</b> <span>Tempo libero fino alle ${hm(r.b)}, orario prenotato per ${esc(r.bk)} · presentati 10-15 minuti prima</span></div>`:`<div class="free"><b>${hm(r.a)}</b> Tempo libero fino alle ${hm(r.b)} · riposo, shopping o rientro in hotel, poi la tappa della sera</div>`:`<div class="lunch"><b>${hm(r.a)}</b> Pausa pranzo · 1 h</div>`;
+  const miscRow=r=>r.type==="arrive"?`<div class="free"><b>${hm(r.a)}</b> Viaggio da ${esc(r.from)} ${esc(r.tr.how)}, circa ${dur(r.b-r.a)}: arrivo verso le ${hm(r.b)}</div>`:r.type==="free"?r.bk?`<div class="free"><b>${hm(r.a)}</b> <span>Tempo libero fino alle ${hm(r.b)}, orario prenotato per ${esc(r.bk)} · presentati 10-15 minuti prima</span></div>`:`<div class="free"><b>${hm(r.a)}</b> Tempo libero fino alle ${hm(r.b)} · riposo, shopping o rientro in hotel, poi la tappa della sera</div>`:`<div class="lunch"><b>${hm(r.a)}</b> ${pausaTx(r.a)} · 1 h</div>`;
   const busBtn=(a,b,l)=>l.mode==="walk"&&l.d>=0.8?`<a class="btn sm" href="${legUrl(s.cn,a,b,"bus")}" target="_blank" rel="noopener">Coi mezzi ${IC.ext}</a>`:"";
   const poiRow=(r)=>{const p=r.p,k=r.i;return`<div class="it"><span class="tm">${hm(r.a)}<small>${hm(r.b)}</small></span><span class="num" style="background:${c}">${k+1}</span><div><button type="button" class="popen" data-sk="${d.s}" data-id="${esc(p.id)}" data-di="${i}" aria-label="Apri la scheda: ${esc(p.n)}">${fotoBox(s,p,250)}<h4>${esc(p.n)}</h4><span class="go" aria-hidden="true">›</span></button>${locHtml(p,d.s)}<p>${esc(p.d)}</p>${tipHtml(p)}<span class="meta"><span class="tag">${TIER1[p.t-1]}</span><span class="tag">${CAT[p.c]}</span><span class="tag">${dur(p.m)}</span>${statoTxt(s,p)===PST.pagato?"":`<span class="tag ${!p.fuori&&(p.k===2||p.b)?"k2":""}">${tickTxt(p)}</span>`}${priceOf(s,p)!=null?`<span class="tag">${eur(priceOf(s,p))}</span>`:""}${tagsHtml(p,s,i)}</span>${prenHtml(s,d.s,p,r,i)}${tappaHtml(s,d.s,p,i)}
      <div class="ctl"><button type="button" data-mv="up" data-d="${i}" data-k="${k}" aria-label="Sposta prima" ${k===0?"disabled":""}>↑</button><button type="button" data-mv="down" data-d="${i}" data-k="${k}" aria-label="Sposta dopo" ${k===inf.pts.length-1?"disabled":""}>↓</button><select data-day="${i}" data-k="${k}" aria-label="Sposta in un altro giorno">${opts}</select><button type="button" data-mv="rm" data-d="${i}" data-k="${k}">Togli</button></div></div></div>`};
@@ -4897,10 +4933,10 @@ function renderPlan(){
    return`<div class="zone"><div class="zh"><span class="zl" style="background:${c}">${z.letter}</span>Zona ${esc(short(z.name,34))} <span class="note">${z.pts.length>1?z.pts.length+" luoghi a piedi · "+fmtKm(z.walk):"1 luogo"}</span></div>${z.items.map(r=>r.type==="poi"?poiRow(r):r.type==="leg"?legLine(r):miscRow(r)).join("")}</div>`}).join("");
   h+=`<article class="day" id="day${i}"><div class="dayhead" style="background:${c}"><div class="dn"><span class="big">${i+1}</span><div><h2>${esc(s.city)}${dt?" · "+esc(fmtDate(dt,true)):""}</h2><small>${inf.pts.length?`${hm(inf.start)} – ${hm(inf.end)} · ${inf.pts.length} luoghi in ${nz} ${nz>1?"zone":"zona"} · ${dur(inf.travel)} di spostamenti${hasDir&&!d.g?" (da Claude)":""} · biglietti ${sumTxtC(inf.eur)}`:"giornata libera"}</small></div></div>
    <div class="row"><div class="loadbar" title="Tempo impegnato rispetto al ritmo scelto"><div class="bar"><i style="width:${Math.min(100,inf.work/S.pace*100)}%"></i></div>${dur(inf.work)}</div></div></div>
-   <div class="daybody"><div class="mapbox"><div class="mapsticky">${!s.cn&&inf.pts.length?`<div class="mapsw" role="group" aria-label="Tipo di mappa"><button type="button" data-mapmode="g" aria-pressed="${MAPMODE==="g"}">Google Maps</button><button type="button" data-mapmode="i" aria-pressed="${MAPMODE!=="g"}">Mappa illustrata</button></div><div class="gwrap"><iframe class="gmap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps: giro del giorno ${i+1}" src="${esc(gEmbed(inf.pts,s.city,inf.hotel))}"></iframe><div class="legend"><span>Percorso a piedi di Google tra le tappe, nell'ordine del programma${inf.pts.length>10?" (prime 10)":""}</span><span>Il percorso può comparire dopo qualche secondo · serve internet</span></div></div>`:""}<div class="illus"><svg id="map${i}" data-i="${i}" role="img" aria-label="Mappa del giorno ${i+1}"></svg><div class="legend"><span>Cerchi: zone visitabili a piedi</span><span>Linea continua: a piedi · tratteggio: mezzi</span></div></div></div></div>
+   <div class="daybody"><div class="mapbox"><div class="mapsticky">${!s.cn&&inf.pts.length?`<div class="mapsw" role="group" aria-label="Tipo di mappa"><button type="button" data-mapmode="g" aria-pressed="${MAPMODE==="g"}">Google Maps</button><button type="button" data-mapmode="i" aria-pressed="${MAPMODE!=="g"}">Mappa illustrata</button></div><div class="gwrap"><iframe class="gmap" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps: giro del giorno ${i+1}" src="${esc(gEmbed(inf.pts,inf.hotel,s.key))}"></iframe><div class="legend"><span>${s.key==="seul"?"In Corea Google mostra i luoghi ma non il percorso a piedi: per camminare usa l'app Naver Map":`Percorso ${s.key==="dubai"?"in auto":"a piedi"} di Google tra le tappe, nell'ordine del programma${inf.pts.length>(inf.hotel?8:10)?" (prime "+(inf.hotel?8:10)+")":""}`}</span><span>Se tra due tappe non c'è una strada, vedi solo i luoghi · serve internet</span></div></div>`:""}<div class="illus"><svg id="map${i}" data-i="${i}" role="img" aria-label="Mappa del giorno ${i+1}"></svg><div class="legend"><span>Cerchi: zone visitabili a piedi</span><span>Linea continua: a piedi · tratteggio: mezzi</span></div></div></div></div>
    <div><div class="tl">${prenGiorno(i)}${d.man&&inf.pts.length>1?`<div class="free"><span>In questo giorno vale l'ordine scelto da te.</span><button type="button" class="btn sm" data-ord="${i}">Rimetti in ordine</button></div>`:""}${inf.pts.length?nav+body:'<p class="empty">Nessuna tappa: giornata libera. Sposta qui un luogo da un altro giorno.</p>'}</div>
    ${inf.pts.length>1?`<div class="dayfoot aionly"><button class="btn sm" type="button" id="dirb${i}" data-dir="${i}">${hasDir?"Ricalcola":"Calcola"} le indicazioni strada per strada</button></div>`:""}</div></div></article>`});
- $("#days").innerHTML=h;$("#days").classList.toggle("map-g",MAPMODE==="g");$("#days").classList.toggle("map-i",MAPMODE!=="g");
+ $("#days").innerHTML=h;mapCls();
  S.plan.forEach((_,i)=>{const m=$("#map"+i);m._w=0;mapRO.observe(m)});guardaFoto();
 }
 
@@ -4954,7 +4990,7 @@ const mapRO=new ResizeObserver(es=>es.forEach(e=>drawMap(e.target)));
 /* ---------- modifiche ---------- */
 $("#days").addEventListener("click",e=>{
  const mm=e.target.closest("[data-mapmode]");if(mm){MAPMODE=mm.dataset.mapmode;try{localStorage.setItem("itinerari.mappa",MAPMODE)}catch(_){}
-  const D=$("#days");D.classList.toggle("map-g",MAPMODE==="g");D.classList.toggle("map-i",MAPMODE!=="g");D.querySelectorAll("[data-mapmode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mapmode===MAPMODE));return}
+  mapCls();if(MAPMODE==="g"&&!mapG())toast("Google Maps ha bisogno di internet");return}
  const db=e.target.closest("[data-dir]");if(db)return runDirs([+db.dataset.dir],db);
  const or=e.target.closest("[data-ord]");if(or){const i=+or.dataset.ord;pushHist();delete S.plan[i].man;ordina(i);afterEdit();toast("Giro rimesso in ordine: meno spostamenti");return}
  const b=e.target.closest("[data-mv]");if(!b)return;const di=+b.dataset.d,k=+b.dataset.k,ids=S.plan[di].ids;pushHist();
@@ -4967,7 +5003,7 @@ $("#days").addEventListener("change",e=>{const sl=e.target.closest("select[data-
  const id=S.plan[from].ids.splice(k,1)[0];const tgt=S.plan[to];const p=poi(tgt.s,id);
  const pts=tgt.ids.map(x=>poi(tgt.s,x));let bi=pts.length,bc=Infinity;for(let j=0;j<=pts.length;j++){const a=pts[j-1],b=pts[j];const cc=(a?leg(a,p).min:0)+(b?leg(p,b).min:0)-(a&&b?leg(a,b).min:0);if(cc<bc){bc=cc;bi=j}}
  tgt.ids.splice(bi,0,id);const sb=S.stops[tgt.s].book;if(sb&&sb[id])sb[id].g=to-S.plan.findIndex(d=>d.s===tgt.s);tgt.mv=S.plan[from].mv=1;ordina(from);ordina(to);afterEdit();toast("Spostato al giorno "+(to+1));});
-$("#planWarn").addEventListener("click",e=>{if(e.target.id==="rebuild")rebuild()});
+$("#planWarn").addEventListener("click",e=>{if(e.target.id==="rebuild")rebuild();if(e.target.id==="alle9"){S.t0=540;changed(true);aggiorna();renderPlan();toast("Ora ogni giorno si parte alle 9:00")}});
 $("#daysnav").addEventListener("click",e=>{const a=e.target.closest("[data-go]");if(!a)return;e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
 function afterEdit(){S.sample=false;persist();const sx=window.scrollY;renderPlan();window.scrollTo(0,sx)}
 function rebuild(){pushHist();buildPlan();afterEdit();toast("Itinerario ottimizzato: zone vicine raggruppate, giro più breve")}
@@ -5017,8 +5053,8 @@ function makePdf(){
   line("Prima di partire",20,true);y+=1;h("Da fare a casa");const F=S.fatti||{};
   daFare().forEach(x=>{const R=doc.setFontSize(9.5)&&doc.splitTextToSize(T(x[2]||""),CW-7);if(y+4+(x[2]?R.length*4.2:0)>282){footer();doc.addPage();y=20}doc.setDrawColor(91,99,128);doc.setLineWidth(.3);doc.rect(M,y-2.9,3.4,3.4);if(F[x[0]]){doc.line(M+.7,y-1.2,M+1.5,y-.3);doc.line(M+1.5,y-.3,M+2.9,y-2.3)}line(x[1],9.5,true,null,6);if(x[2])line(x[2]+(x[3]?" "+x[3].replace(/^https?:\/\//,"").replace(/\/$/,""):""),9,false,[91,99,128],6)});
   L.forEach(P=>{const c=P.c;if(y>225){footer();doc.addPage();y=20}y+=5;line(P.n,15,true,[44,107,216]);line(oreP(P),9.5,false,[91,99,128]);if(c.av)line(c.av,10,true,[190,50,40]);
-   h("App da scaricare");li(c.app.map(a=>a[0]+": "+a[1]));h("Come si paga");li(c.soldi);h("Internet, salute, acqua, prese");li([c.net,c.sal,c.acqua,c.presa]);h("Buono a sapersi");li(c.usi)});
-  y+=2;line("Documenti e visti per chi ha il passaporto italiano, controllati a "+CONSD+" su viaggiaresicuri.it: ricontrolla prima di prenotare.",9,false,[91,99,128]);footer()}
+   h("App da scaricare");li(c.app.map(a=>a[0]+": "+a[1]));h("Come si paga");li(c.soldi);h("Internet, salute, acqua, prese");li([c.net,c.sal,c.acqua,c.presa]);if(P.k!=="ITA"){h("Vaccini");li(vacc(P))}h("Buono a sapersi");li(c.usi)});
+  y+=2;line("Documenti, visti e vaccini per chi ha il passaporto italiano e parte dall'Italia, controllati a "+CONSD+" su viaggiaresicuri.it: ricontrolla prima di prenotare.",9,false,[91,99,128]);footer()}
  function infoPages(){const done=new Set();let y=0;
   const line=(t,sz,b,col)=>{doc.setFont("helvetica",b?"bold":"normal");doc.setFontSize(sz);doc.setTextColor(...(col||[18,25,51]));const L=doc.splitTextToSize(T(t),CW);if(y+L.length*sz*0.42>284){footer();doc.addPage();y=20}doc.text(L,M,y);y+=L.length*sz*0.42+1.6};
   S.stops.forEach((s,si)=>{const ci=s.key&&CINFO[s.key];if(!ci||done.has(s.key))return;done.add(s.key);if(!y||y>220){if(y)footer();doc.addPage();y=20;line("Informazioni utili",20,true)}
@@ -5071,7 +5107,7 @@ function makePdf(){
   footer();
   function avviso(o,x){doc.setFont("helvetica","normal");doc.setFontSize(9.5);const L=doc.splitTextToSize(x,CW-24),h=2.6+L.length*4.4;need(h+3);doc.setFillColor(255,246,220);doc.roundedRect(M,y-4.5,CW,h,1.5,1.5,"F");if(o){doc.setFont("helvetica","bold");doc.setTextColor(107,82,8);doc.text(o,M+3,y)}L.forEach((l,k)=>pdfLoc(doc,l,M+(o?20:3),y+k*4.4,9.5,[60,48,10],false,CW-22));doc.setTextColor(18,25,51);y+=h+2.5}
   function freeRow(r){need(9);doc.setFillColor(238,241,251);doc.roundedRect(M,y-4.5,CW,7,1.5,1.5,"F");doc.setFont("helvetica","bold");doc.setFontSize(9.5);doc.setTextColor(18,25,51);doc.text(hm(r.a),M+3,y);doc.setFont("helvetica","normal");doc.text(T(r.type==="arrive"?"Viaggio da "+r.from+" "+r.tr.how+", circa "+dur(r.b-r.a)+": arrivo verso le "+hm(r.b):"Tempo libero fino alle "+hm(r.b)+" · poi la tappa della sera"),M+20,y);y+=9}
-  function lunchRow(a){need(9);doc.setFillColor(255,246,220);doc.roundedRect(M,y-4.5,CW,7,1.5,1.5,"F");doc.setFont("helvetica","bold");doc.setFontSize(9.5);doc.setTextColor(107,82,8);doc.text(hm(a),M+3,y);doc.setFont("helvetica","normal");doc.text("Pausa pranzo · 1 h",M+20,y);doc.setTextColor(18,25,51);y+=9}
+  function lunchRow(a){need(9);doc.setFillColor(255,246,220);doc.roundedRect(M,y-4.5,CW,7,1.5,1.5,"F");doc.setFont("helvetica","bold");doc.setFontSize(9.5);doc.setTextColor(107,82,8);doc.text(hm(a),M+3,y);doc.setFont("helvetica","normal");doc.text(pausaTx(a)+" · 1 h",M+20,y);doc.setTextColor(18,25,51);y+=9}
   function need(h){if(y+h>284){footer();doc.addPage();doc.setFillColor(...c);doc.rect(0,0,W,12,"F");doc.setTextColor(255);doc.setFont("helvetica","bold");doc.setFontSize(10);doc.text(T("Giorno "+(i+1)+" · "+s.city+" (continua)"),M,8);doc.setTextColor(18,25,51);y=22}}
  }
 }
@@ -5194,7 +5230,7 @@ function makePdfC(){
    if(r.type==="arrive")add(4.6,yy=>{doc.setFont("helvetica","bold");doc.setFontSize(8);doc.setTextColor(18,25,51);doc.text(hm(r.a),RX,yy);doc.setFont("helvetica","normal");doc.text(T(short("Viaggio da "+r.from+" "+r.tr.how+", arrivo verso le "+hm(r.b),95)),RX+11,yy)});
    else if(r.type==="hotel")add(3.8,yy=>{doc.setFont("helvetica","normal");doc.setFontSize(7.2);doc.setTextColor(110,118,145);const st=r.kind==="start";doc.text(st?hm(r.at):hm(r.at+r.l.min),RX,yy);doc.text(T((st?"Partenza dall'hotel":"Rientro in hotel")+" · "+modeTxt(r.l)+" "+r.l.min+" min"),RX+11,yy)});
    else if(r.type==="leg")add(3.3,yy=>{doc.setFont("helvetica","italic");doc.setFontSize(6.8);doc.setTextColor(120,128,150);doc.text(T("| "+modeTxt(r.l)+" "+r.l.min+" min · "+fmtKm(r.l.d)),RX+12.2,yy-0.3)});
-   else if(r.type==="lunch")add(3.8,yy=>{doc.setFont("helvetica","normal");doc.setFontSize(7.2);doc.setTextColor(150,110,10);doc.text(hm(r.a),RX,yy);doc.text("Pausa pranzo",RX+11,yy)});
+   else if(r.type==="lunch")add(3.8,yy=>{doc.setFont("helvetica","normal");doc.setFontSize(7.2);doc.setTextColor(150,110,10);doc.text(hm(r.a),RX,yy);doc.text(pausaTx(r.a),RX+11,yy)});
    else if(r.type==="free")add(3.8,yy=>{doc.setFont("helvetica","normal");doc.setFontSize(7.2);doc.setTextColor(110,118,145);doc.text(hm(r.a),RX,yy);doc.text(T("Tempo libero fino alle "+hm(r.b)),RX+11,yy)});
    else if(r.type==="poi"){const p=r.p,v=priceOf(s,p),cz=closedOn(p,i),out=s.out&&s.out[p.id];
     const meta=[bkTxt(s,p),dur(p.m),statoTxt(s,p)===PST.pagato?"":tickTxt(p),tmTxt(p),cz?"CHIUSO QUESTO GIORNO":clTxt(p)].filter(Boolean).join(" · ");
@@ -5281,7 +5317,7 @@ function makeXlsx(){const infos=S.plan.map(dayInfo),R=[["Giorno","Data","Città"
    if(r.type==="arrive")R.push([g,ds,s.city,hm(r.a),hm(r.b),"Viaggio da "+r.from,"","","","","","","",r.tr.how,""]);
    else if(r.type==="hotel"){const st=r.kind==="start";R.push([g,ds,s.city,hm(st?r.at:r.at),hm(r.at+r.l.min),st?"Partenza dall'hotel":"Rientro in hotel",inf.hotel.n,"","","","","","",modeTxt(r.l)+" · "+r.l.min+" min · "+fmtKm(r.l.d),{url:legUrl(s.cn,r.a,r.b,r.l.mode),t:"Percorso"}])}
    else if(r.type==="leg")R.push([g,ds,s.city,"","","→ verso "+r.b.n,"","","","","","","",modeTxt(r.l)+" · "+r.l.min+" min · "+fmtKm(r.l.d),{url:legUrl(s.cn,r.a,r.b,r.l.mode),t:"Percorso"}]);
-   else if(r.type==="lunch")R.push([g,ds,s.city,hm(r.a),hm(r.a+60),"Pausa pranzo","","","","1 h","","","","",""]);
+   else if(r.type==="lunch")R.push([g,ds,s.city,hm(r.a),hm(r.a+60),pausaTx(r.a),"","","","1 h","","","","",""]);
    else if(r.type==="free")R.push([g,ds,s.city,hm(r.a),hm(r.b),"Tempo libero","","","","","","","","",""]);
    else if(r.type==="poi"){const p=r.p,v=priceOf(s,p);R.push([g,ds,s.city,hm(r.a),hm(r.b),p.n,p.z||"",p.d,[bkTxt(s,p),p.nt,p.mt?"Metro: "+metroTxt(p):p.bu,tmTxt(p)].filter(Boolean).join(" · "),dur(p.m),statoTxt(s,p)||tickTxt(p),v==null?"?":v,closedOn(p,i)?"CHIUSO QUESTO GIORNO! "+clTxt(p):clTxt(p),"",{url:mapSearch(s.cn,p.z||p.n,s.city),t:"Mappa"},codiciDi(p),noteDi(s,p)])}})});
  const tot=infos.reduce((a,x)=>a+x.eur.t,0);R.push({st:B,cells:["Totale","","","","","Biglietti (prezzi indicativi)","","","","","",Math.round(tot),"","",""]});
