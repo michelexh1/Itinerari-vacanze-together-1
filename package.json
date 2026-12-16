@@ -20,6 +20,7 @@
     "jspdf": "^2.5.1"
   },
   "devDependencies": {
+    "pdfjs-dist": "^3.11.174",
     "qrcode-generator": "^1.4.4"
   }
 }

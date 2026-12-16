@@ -20,6 +20,8 @@ COME SI USA
    - "Giro su Google Maps" apre il percorso (Amap per la Cina).
    - "Scarica PDF" salva l'itinerario da stampare o mandare.
    - "Salva" lo mette in "I miei viaggi".
+4. Prenotazioni: carica biglietti, voli, hotel e documenti (PDF o foto). Si aprono
+   anche senza internet e restano solo su questo PC: tieni gli originali nella tua email.
 
 COSA C'E' DENTRO
 - 25 citta pronte in Europa, Asia e America, con posizione, tempi di visita e biglietti.

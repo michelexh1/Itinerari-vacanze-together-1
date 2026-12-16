@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- i biglietti caricati non finiscono nella copia automatica su internet -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="app_webview/Default/IndexedDB" />
+    </cloud-backup>
+</data-extraction-rules>

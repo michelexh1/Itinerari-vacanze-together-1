@@ -1,5 +1,5 @@
 // generato da build.py: non modificare a mano
-const V = 'itin-20261216-154721';
+const V = 'itin-20261216-170026';
 const FILES = [
 "./",
 "icon-180.png",
@@ -11,6 +11,8 @@ const FILES = [
 "index.html",
 "jspdf.umd.min.js",
 "manifest.webmanifest",
+"pdfjs.min.js",
+"pdfjs.worker.min.js",
 "qrcode.js"
 ];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(FILES))); self.skipWaiting(); });

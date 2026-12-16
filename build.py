@@ -84,7 +84,7 @@ GUIDE_NOTES = """
 DA SAPERE
 - E' gratis e non passa dagli store: nessuna licenza, nessun costo.
 - Funziona anche senza internet (tranne le foto, le strade sulla mappa del PDF, Google Maps e i caratteri grafici).
-- I viaggi salvati restano sul telefono.
+- I viaggi salvati e i biglietti caricati restano sul telefono: tieni gli originali nella tua email.
 - "Scarica PDF" crea l'itinerario da stampare o mandare su WhatsApp.
 """
 GUIDES = {
