@@ -3609,7 +3609,7 @@ Object.assign(CITIES,NUOVE);
 for(const k in PIU.agg)CITIES[k].p.push(...PIU.agg[k]);Object.assign(CITIES,PIU.citta);Object.assign(CINFO,PIU.cinfo);
 for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...A[k],...B[k]};
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "1.3", "d": "15 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "1.4", "d": "16 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 const ALIAS={rome:"roma",paris:"parigi",london:"londra",barcelona:"barcellona","new york":"newyork","new york city":"newyork",nyc:"newyork",florence:"firenze",venice:"venezia",prague:"praga",praha:"praga",lisbon:"lisbona",lisboa:"lisbona",milan:"milano",berlin:"berlino",wien:"vienna",naples:"napoli",seoul:"seul",beijing:"pechino",peking:"pechino",shanghai:"shanghai","hong kong":"hongkong",hongkong:"hongkong",bangkok:"bangkok",singapore:"singapore",singapur:"singapore",dubai:"dubai",tokio:"tokyo",tokyo:"tokyo",kyoto:"kyoto",istambul:"istanbul",stambul:"istanbul",costantinopoli:"istanbul",constantinople:"istanbul",bisanzio:"istanbul",lisbonne:"lisbona",barcelone:"barcellona",venise:"venezia",venedig:"venezia",florenz:"firenze",mailand:"milano",neapel:"napoli",rom:"roma",londres:"londra",madrid:"madrid",amsterdam:"amsterdam",prag:"praga",vienne:"vienna",berlino:"berlino",tokio:"tokyo",seoul:"seul",pekino:"pechino",bejing:"pechino",shangai:"shanghai",bangok:"bangkok",ny:"newyork","nuova york":"newyork",manhattan:"newyork",dubay:"dubai",singapor:"singapore",honkong:"hongkong","hong-kong":"hongkong",datung:"datong"};
@@ -3822,13 +3822,30 @@ function buildPlan(){
  fixClosures();
  S.stale=false;
 }
-/* ordine della giornata: giro più breve, ma i luoghi "da mattina" all'inizio e quelli "da sera" alla fine */
-function orderDay(s,g){const H=hotelOf(s);const base=H?tourH(H,g):tour(g);if(!g.some(p=>p.o))return base;
- const M=base.filter(p=>p.o==="m"),E=base.filter(p=>p.o==="s"),N=base.filter(p=>p.o!=="m"&&p.o!=="s");
- const route=o=>{let t=0;const a=H?[H,...o,H]:o;for(let i=1;i<a.length;i++)t+=leg(a[i-1],a[i]).min;return t};
- const pen=o=>o.reduce((x,p,i)=>x+(p.o==="m"&&i>=M.length?1:0)+(p.o==="s"&&i<o.length-E.length?1:0),0);
- const C=[base,base.slice().reverse(),[...(M.length>1?tour(M):M),...N,...(E.length>1?tour(E):E)]];
- return C.reduce((b,o)=>{const c=route(o)+45*pen(o);return c<b.c?{o,c}:b},{o:base,c:Infinity}).o}
+/* ordine della giornata: si parte dalla tappa più veloce da raggiungere dall'hotel, poi il giro più breve tra tutti quelli possibili.
+   Mattina, sera e orari di chiusura sono solo una preferenza: non devono far fare avanti e indietro */
+function legT(a,b){const pf=a.pf||PROF.def,d=km(a,b)*pf.det,w=d/4.6*60,tr=pf.wait+6+d/pf.tr*60;return d>1.2&&tr<w-4?tr:w}
+function orderDay(s,g){const n=g.length;if(n<2)return g.slice();
+ const H=hotelOf(s),D=g.map(a=>g.map(b=>legT(a,b))),back=g.map(p=>H?0.15*legT(p,H):0);
+ const day=g.map((p,i)=>i).filter(i=>g[i].o!=="s"),pool=day.length?day:g.map((p,i)=>i);
+ // a parità di tempo dall'hotel (2 minuti di differenza non contano) vince la partenza che accorcia il giro
+ const go=g.map(p=>H?legT(H,p):0),near=Math.min(...pool.map(i=>go[i])),from=H?pool.filter(i=>go[i]<=near+2+near*0.03):pool;
+ const t0=(S&&S.t0||540)+near;
+ const pen=(p,vis,k)=>{let t=t0+vis+k*10;if(t>=750)t+=60;
+  if(p.o==="s")return t<1020?(p.c==="div"?Math.min(60,(1020-t)/4):Math.min(20,(1020-t)/9)):0;
+  return(p.o==="m"&&t>780?Math.min(2,(t-780)/30):0)+((p.o==="m"||p.c==="mus"||p.c==="pal")&&t+p.m>1080?Math.min(25,(t+p.m-1080)/15):0)};
+ if(n<=12){const N=1<<n,C=new Float64Array(N*n).fill(Infinity),B=new Int8Array(N*n).fill(-1),V=new Float64Array(N),K=new Uint8Array(N);
+  for(let m=1;m<N;m++){const l=31-Math.clz32(m&-m);V[m]=V[m&(m-1)]+g[l].m;K[m]=K[m&(m-1)]+1}
+  from.forEach(i=>C[(1<<i)*n+i]=go[i]+pen(g[i],0,0));
+  for(let m=1;m<N;m++)for(let i=0;i<n;i++){const c=C[m*n+i];if(c===Infinity)continue;for(let j=0;j<n;j++){if(m>>j&1)continue;const q=(m|1<<j)*n+j,v=c+D[i][j]+pen(g[j],V[m],K[m]);if(v<C[q]-1e-9){C[q]=v;B[q]=i}}}
+  let m=N-1,i=0;for(let j=1;j<n;j++)if(C[m*n+j]+back[j]<C[m*n+i]+back[i])i=j;
+  const o=[];while(i>=0){o.unshift(g[i]);const p=B[m*n+i];m^=1<<i;i=p}return o}
+ // giornate con tante tappe: si parte dalla più vicina e si migliora a piccoli passi
+ const cost=o=>{let c=go[o[0]]+back[o[n-1]],v=0;o.forEach((i,k)=>{if(k)c+=D[o[k-1]][i];c+=pen(g[i],v,k);v+=g[i].m});return c};let best=null,bc=Infinity;
+ from.forEach(f=>{let o=[f],r=g.map((p,i)=>i).filter(i=>i!==f);while(r.length){const l=o[o.length-1],j=r.reduce((a,b)=>D[l][b]<D[l][a]?b:a);o.push(j);r=r.filter(i=>i!==j)}
+  let c=cost(o),up=true,z=0;while(up&&z++<60){up=false;for(let i=1;i<n;i++)for(let j=i;j<n;j++){const A=o.slice(0,i),M=o.slice(i,j+1),E=o.slice(j+1),T=[[...A,...M.slice().reverse(),...E]];for(let k=1;k<=E.length;k++)T.push([...A,...E.slice(0,k),...M,...E.slice(k)]);for(const x of T){const y=cost(x);if(y<c-0.01){o=x;c=y;up=true;break}}}}
+  if(c<bc){bc=c;best=o}});
+ return best.map(i=>g[i])}
 /* se conosco le date: evito di mettere un luogo nel suo giorno di chiusura */
 function fixClosures(){const P=S.plan;if(!P||!P.length||!dayDate(0))return;
  const bad=i=>P[i].ids.reduce((a,id)=>a+(closedOn(poi(P[i].s,id),i)?1:0),0);let imp=true,g=0;
@@ -3841,12 +3858,6 @@ function fixClosures(){const P=S.plan;if(!P||!P.length||!dayDate(0))return;
 /* ---------- hotel di partenza ---------- */
 function hotelOf(s){const h=s&&s.hotel;return h&&isFinite(h.lat)&&isFinite(h.lon)?{id:"hotel",n:h.n||"Hotel",lat:+h.lat,lon:+h.lon,pf:s.pf||PROF.def,c:"hotel",t:0,r:-1,m:0}:null}
 function cityCenter(s){const P=(s.pois||[]).filter(p=>s.sel[p.id]);const Q=P.length?P:(s.pois||[]);if(!Q.length)return null;return{lat:Q.reduce((a,p)=>a+p.lat,0)/Q.length,lon:Q.reduce((a,p)=>a+p.lon,0)/Q.length}}
-// giro della giornata che parte dall'hotel e ci ritorna
-function tourH(h,pts){if(pts.length<2)return pts.slice();const rest=pts.slice(),o=[];let l=h;
- while(rest.length){let bi=0,bd=Infinity;rest.forEach((p,i)=>{const d=leg(l,p).min;if(d<bd){bd=d;bi=i}});l=rest.splice(bi,1)[0];o.push(l)}
- const a=[h,...o,h],n=a.length;let imp=true,g=0;
- while(imp&&g++<60){imp=false;for(let i=0;i<n-3;i++)for(let j=i+2;j<n-1;j++){const A=a[i],B=a[i+1],C=a[j],D=a[j+1];if(leg(A,C).min+leg(B,D).min<leg(A,B).min+leg(C,D).min-0.01){let x=i+1,y=j;while(x<y){[a[x],a[y]]=[a[y],a[x]];x++;y--}imp=true}}}
- return a.slice(1,-1)}
 async function findHotel(q,s){
  const m=q.match(/@?(-?\d{1,2}\.\d{3,})\s*,\s*(-?\d{1,3}\.\d{3,})/);
  if(m)return[{n:"Posizione "+(+m[1]).toFixed(5)+", "+(+m[2]).toFixed(5),lat:+m[1],lon:+m[2]}];
