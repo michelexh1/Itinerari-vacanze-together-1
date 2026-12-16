@@ -236,6 +236,7 @@ Liulichang|Liulichang|mer|3|60|0|0|La via antica di calligrafie, libri e timbri.
 Ghost Street (Guijie)|Guijie|mer|3|75|0|0|La via delle lanterne rosse dove si cena fino a notte fonda.|s
 Tempio Dongyue|Beijing Dongyue Temple|chi|4|50|1|2|Tempio taoista con le sale dell'aldilà.|c1
 Moschea di Niujie|Niujie Mosque|chi|4|45|1|2|La moschea più antica della città, con tetti da tempio cinese.|
+Tempio della Pagoda Bianca (Miaoying)|Miaoying Temple|chi|3|50|1|3|Il grande stupa bianco del 1279, tra gli hutong del quartiere Xicheng.|c1
 ++ shanghai
 Museo della Scienza e della Tecnologia|Shanghai Science and Technology Museum|mus|3|150|1|6|Museo interattivo a Pudong, per famiglie. Verifica se è aperto dopo i lavori.|c1
 Museo dell'Urbanistica|Shanghai Urban Planning Exhibition Center|mus|3|75|1|4|Il plastico gigante della città, in piazza del Popolo.|c1

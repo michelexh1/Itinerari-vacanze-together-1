@@ -54,6 +54,7 @@ barcellona: Barri Gòtic e Cattedrale > Catedral de Barcelona, Barri Gòtic | La
 tokyo: teamLab Borderless > 麻布台ヒルズ　チームラボボーダレス
 osaka: Tempio Hozen-ji > 法善寺
 seul: Everland > 에버랜드 | Haneul Park > 하늘공원
-pechino: Ghost Street (Guijie) > 簋街
+pechino: Ghost Street (Guijie) > 簋街 | Sede della CCTV > 中央广播电视总台(光华路办公区) | Torre della TV (CCTV Tower) > 中央电视塔 | Mercato notturno di Wangfujing > 王府井夜市 | Zhongguancun > 中关村电子市场 | Hutong di Shichahai e Houhai > 什刹海 | Tempio della Pagoda Bianca (Miaoying) > 妙应寺白塔
+datong: Tempio Fahua > 大同法华寺
 shanghai: M50 > M50创意园，莫干山路50号
 bangkok: Massaggio al Wat Pho > วัดโพธิ์ | Kanchanaburi e il ponte sul fiume Kwai > สะพานข้ามแม่น้ำแคว กาญจนบุรี
