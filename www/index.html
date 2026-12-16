@@ -462,6 +462,7 @@ body[data-view=luoghi] .sitefoot{padding-bottom:90px}
 .fixc{font:600 13px Inter,sans-serif;border:1px solid var(--sky);color:var(--sky);background:transparent;border-radius:999px;padding:2px 10px;margin:2px 2px 0 0;cursor:pointer}
 .fixc:hover{background:var(--sky);color:#fff}
 .helpc{text-align:left!important}.helpc h3{font-size:24px;margin-bottom:10px}.helpc ol{padding-left:22px;margin:0 0 12px;line-height:1.5}.helpc li{margin:6px 0}.helpc .note{margin:0 0 16px!important}
+nav.steps a[aria-disabled=true],nav.steps a[aria-disabled=true]:hover{background:transparent;color:#8f9bbd;cursor:not-allowed}nav.steps a[aria-disabled=true] b{background:rgba(255,255,255,.06)}
 /* prenotazioni, biglietti, note */
 .prl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .prl li{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
@@ -3905,7 +3906,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "1.8", "d": "16 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "1.9", "d": "16 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 const ALIAS={rome:"roma",paris:"parigi",london:"londra",barcelona:"barcellona","new york":"newyork","new york city":"newyork",nyc:"newyork",florence:"firenze",venice:"venezia",prague:"praga",praha:"praga",lisbon:"lisbona",lisboa:"lisbona",milan:"milano",berlin:"berlino",wien:"vienna",naples:"napoli",seoul:"seul",beijing:"pechino",peking:"pechino",shanghai:"shanghai","hong kong":"hongkong",hongkong:"hongkong",bangkok:"bangkok",singapore:"singapore",singapur:"singapore",dubai:"dubai",tokio:"tokyo",tokyo:"tokyo",kyoto:"kyoto",istambul:"istanbul",stambul:"istanbul",costantinopoli:"istanbul",constantinople:"istanbul",bisanzio:"istanbul",lisbonne:"lisbona",barcelone:"barcellona",venise:"venezia",venedig:"venezia",florenz:"firenze",mailand:"milano",neapel:"napoli",rom:"roma",londres:"londra",madrid:"madrid",amsterdam:"amsterdam",prag:"praga",vienne:"vienna",berlino:"berlino",tokio:"tokyo",seoul:"seul",pekino:"pechino",bejing:"pechino",shangai:"shanghai",bangok:"bangkok",ny:"newyork","nuova york":"newyork",manhattan:"newyork",dubay:"dubai",singapor:"singapore",honkong:"hongkong","hong-kong":"hongkong",datung:"datong"};
@@ -4131,7 +4132,7 @@ function hyd(o){S={pren:(Array.isArray(o.pren)?o.pren:[]).filter(x=>x&&x.id&&PT[
   s.pois=(key?basePois(key):[]).concat(s.extra);if(key||s.extra.length)s.status="ok";attach(s);(x.sel||[]).forEach(id=>s.sel[id]=true);s.out={};(Array.isArray(x.out)?x.out:[]).forEach(id=>s.out[id]=true);s.book={};Object.entries(x.book&&typeof x.book==="object"?x.book:{}).forEach(([id,b])=>{if(b&&isFinite(b.t)&&b.t>=0&&b.t<1440)s.book[id]={t:+b.t,g:b.g!=null&&isFinite(b.g)?+b.g:null}});s.price=x.price&&typeof x.price==="object"?x.price:{};s.tap=x.tap&&typeof x.tap==="object"?x.tap:{};applyOut(s);return s});
  if(!S.stops.length)S.stops=[newStop("",3)];
  if(S.plan)S.plan=S.plan.filter(d=>S.stops[d.s]).map(d=>({s:d.s,ids:d.ids.filter(id=>poi(d.s,id)),dir:d.dir||{},...(d.man?{man:1}:{}),...(d.mv?{mv:1}:{})}))}
-function persist(){try{localStorage.setItem(LS,JSON.stringify(ser()))}catch(e){}}
+function persist(){passi();try{localStorage.setItem(LS,JSON.stringify(ser()))}catch(e){}}
 function poi(si,id){return S.stops[si]?.pois.find(p=>p.id===id)}
 try{const raw=localStorage.getItem(LS),o=raw&&JSON.parse(raw);if(o&&!o.sample)hyd(o);else blank()}catch(e){blank()}
 
@@ -4265,7 +4266,7 @@ function scene(svg,cities){
 function sceneCities(){const c=S.stops.filter(s=>s.city.trim()).map(s=>({n:s.city,d:s.days+(s.days>1?" giorni":" giorno")}));return c.length?c:[{n:"Il tuo viaggio",d:""}]}
 
 /* ---------- vista 1 ---------- */
-function renderTrip(){
+function renderTrip(){passi();
  $("#stops").innerHTML=S.stops.map((s,i)=>`<div class="stop">
   <span class="n" style="background:${COL[i%COL.length]}">${i+1}</span>
   <div class="cwrap"><label for="city${i}">Città</label><input id="city${i}" data-i="${i}" class="cityIn" value="${esc(s.city)}" placeholder="Scrivi una città, es. Parigi" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sg${i}"><div class="sugg" id="sg${i}" role="listbox" hidden></div></div>
@@ -5103,11 +5104,16 @@ document.addEventListener("click",async e=>{const q=s=>e.target.closest&&e.targe
 document.addEventListener("keydown",e=>{if(!(VI||ED))return;if(e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();history.back();return}if(e.key!=="Tab")return;const f=[...$(VI?"#vis":"#edp").querySelectorAll("button,input,select,textarea,[tabindex]")].filter(x=>x.offsetParent),a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}e.stopImmediatePropagation()},true);
 
 /* ---------- navigazione ---------- */
+/* Luoghi e Itinerario si aprono solo dopo aver scelto una città */
+function pronto(v){return v!=="luoghi"&&v!=="itinerario"||S.stops.some(s=>s.status==="ok")}
+function passi(){document.querySelectorAll("nav.steps a").forEach(a=>{if(pronto(a.dataset.v))a.removeAttribute("aria-disabled");else a.setAttribute("aria-disabled","true")})}
+document.querySelector("nav.steps").addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;
+ if(!pronto(a.dataset.v)){e.preventDefault();toast("Prima scegli una città");if($("#v-viaggio").hidden)go("viaggio");setTimeout(()=>$("#goPlan").click(),50)}});
 function go(v){if(location.hash!=="#"+v)location.hash=v;else show()}
 /* aprendo l'itinerario il giro è sempre aggiornato e in ordine; se l'utente ha spostato tappe a mano lo decide lui con il pulsante */
-function aggiorna(){if(!S.plan||!S.plan.length)return;if(S.stale&&!S.plan.some(d=>d.man||d.mv)&&S.stops.some(s=>Object.values(s.sel).some(Boolean))){pushHist();buildPlan();persist();toast("Itinerario aggiornato con le tue modifiche");return}
+function aggiorna(){if(!S.plan||!S.plan.length){if(S.stops.some(s=>s.status==="ok"&&Object.values(s.sel).some(Boolean))){buildPlan();persist()}return}if(S.stale&&!S.plan.some(d=>d.man||d.mv)&&S.stops.some(s=>Object.values(s.sel).some(Boolean))){pushHist();buildPlan();persist();toast("Itinerario aggiornato con le tue modifiche");return}
  if(!S.stale){S.plan.forEach((_,i)=>ordina(i));persist()}}
-let vistaF="";function show(){if(VI)viaVis();if(ED)viaEd();if(SK)viaScheda();const v=["viaggio","luoghi","itinerario","prenotazioni"].includes(location.hash.slice(1))?location.hash.slice(1):(S.plan?.length?"itinerario":"viaggio");
+let vistaF="";function show(){passi();if(!pronto(location.hash.slice(1)))history.replaceState(null,"",location.pathname+location.search+"#viaggio");if(VI)viaVis();if(ED)viaEd();if(SK)viaScheda();const v=["viaggio","luoghi","itinerario","prenotazioni"].includes(location.hash.slice(1))&&pronto(location.hash.slice(1))?location.hash.slice(1):(S.plan?.length?"itinerario":"viaggio");
  if(vistaF!==v){svuotaFoto();vistaF=v}
  document.querySelectorAll("main>section").forEach(s=>s.hidden=s.id!=="v-"+v);
  document.querySelectorAll("nav.steps a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
