@@ -552,7 +552,7 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
   </div>
   <div class="wrap planner">
    <div class="box" id="planBox">
-    <div class="boxhead"><span class="bi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H17a3.5 3.5 0 0 0 0-7H7a3.5 3.5 0 0 1 0-7h8.5"/></svg></span><div><h2>Le tappe del viaggio</h2><p class="note">Nell'ordine in cui le visiterai. Puoi tornare in una città più volte.</p></div></div>
+    <div class="boxhead"><span class="bi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H17a3.5 3.5 0 0 0 0-7H7a3.5 3.5 0 0 1 0-7h8.5"/></svg></span><div><h2>Le tappe del viaggio</h2><p class="note">Nell'ordine in cui le visiterai. Puoi tornare in una città più volte. I giorni consigliati sono per un ritmo normale, senza contare i voli.</p></div></div>
     <div id="stops"></div>
     <div class="row" style="margin-top:14px"><button class="btn addc" id="addStop" type="button">+ Aggiungi città</button></div>
     <div class="optp"><div class="opts">
@@ -3990,86 +3990,86 @@ CUB:{tz:"America/Havana",av:"Da giugno 2026 Visa e Mastercard non funzionano, ne
 AUS:{tz:"Australia/Sydney",doc:["Serve il passaporto valido.","Serve il visto turistico eVisitor: si chiede online, vale per soggiorni fino a 3 mesi."],mod:[["Visto eVisitor","qualche settimana prima","https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"]],soldi:["Dollari australiani. Si paga tutto con la carta, mezzi compresi."],app:[["Opal Travel","mezzi di Sydney"],["Uber","taxi"]],net:NET_X,presa:"Prese con lamelle oblique: serve l'adattatore.",ad:1,acqua:A_SI,sal:"Con il nostro servizio sanitario c'è un accordo per le cure di base, ma serve lo stesso un'assicurazione.",usi:["Dichiara sempre il cibo che porti: le multe sono alte.","Crema solare forte e bagno solo tra le bandiere.","Si guida a sinistra; le stagioni sono al contrario."]}
 };
 const TZC={losangeles:"America/Los_Angeles",lasvegas:"America/Los_Angeles",sanfrancisco:"America/Los_Angeles",chicago:"America/Chicago"};
-const GIORNI=Object.fromEntries(`roma|3|5|1|Tivoli o Ostia Antica
-parigi|4|5|1|Versailles
-londra|4|6|1|Windsor o Stonehenge
-barcellona|3|4|1|Montserrat o Girona
-newyork|5|7||
-firenze|2|3|1|il Chianti e San Gimignano
-venezia|2|3|1|Murano, Burano e Torcello
-amsterdam|3|4|1|Zaanse Schans e Haarlem
-istanbul|3|5|1|le Isole dei Principi
+const GIORNI=Object.fromEntries(`roma|5|6|1|Tivoli o Ostia Antica
+parigi|6|7|1|Versailles
+londra|6|8|1|Windsor o Stonehenge
+barcellona|5|6|1|Montserrat o Girona
+newyork|6|9||
+firenze|3|4|1|il Chianti o San Gimignano
+venezia|3|4|||Comprese Murano e Burano.
+amsterdam|3|4|1|Volendam e Zaanse Schans
+istanbul|5|7|1|le Isole dei Principi
 praga|3|4|1|Český Krumlov o Kutná Hora
-madrid|3|4|1|Toledo o Segovia
-lisbona|3|4|1|Sintra e Cascais
-milano|2|3|1|il lago di Como
-berlino|3|5|1|Potsdam
-vienna|3|4|1|Bratislava o la valle della Wachau
-napoli|2|3|2|Pompei e Capri o la Costiera
+madrid|3|5|1|Toledo o Segovia
+lisbona|4|5|1|Sintra e Cascais
+milano|3|4|1|il lago di Como
+berlino|4|6|1|Potsdam
+vienna|5|6|1|Bratislava o la valle della Wachau
+napoli|3|5|2|Pompei e Capri o la Costiera
 tokyo|5|7|2|Hakone e Nikko o Kamakura
-kyoto|3|4|1|Nara
-seul|4|5|1|la zona di confine DMZ o Suwon
-pechino|4|6|1|la Grande Muraglia
-shanghai|3|4|2|Suzhou e Hangzhou
-hongkong|3|4|1|Macao
-bangkok|3|4|1|Ayutthaya
-singapore|3|4||
-dubai|3|5|1|Abu Dhabi
-datong|2|3||
-torino|2|3|1|Venaria e la Sacra di San Michele
-bologna|1|2|1|Ravenna o Modena
-verona|1|2|1|il lago di Garda
+kyoto|4|5|1|Nara
+seul|5|6|1|la zona di confine DMZ o Suwon
+pechino|7|9|||Compresi un giorno per la Grande Muraglia e uno per il parco Universal.
+shanghai|4|5|2|Suzhou e Hangzhou
+hongkong|4|5|1|Macao|Compreso il Big Buddha.
+bangkok|5|6|1|Ayutthaya
+singapore|5|6|||Compresi Sentosa e lo zoo.
+dubai|5|6|1|Abu Dhabi
+datong|3|4|||Compreso un giorno per il Tempio Sospeso.
+torino|3|4|1|la Sacra di San Michele|Compresa la Reggia di Venaria.
+bologna|2|3|1|Ravenna o Modena
+verona|2|2|1|il lago di Garda
 genova|2|3|1|Portofino e Camogli
-cinqueterre|2|3||
-pisa|1|1|1|Lucca
-siena|1|2|1|la Val d'Orcia
+cinqueterre|3|4||
+pisa|1|2|1|Lucca
+siena|2|2|2|San Gimignano e la Val d'Orcia
 bari|1|2|2|Alberobello, Polignano e Ostuni
-matera|1|2||
-lecce|1|2|2|Otranto, Gallipoli e le spiagge
-palermo|2|3|1|Monreale e Cefalù
-catania|1|2|2|l'Etna e Taormina
-siracusa|1|2|1|Noto e Marzamemi
-trieste|2|2|1|Aquileia e la Grotta Gigante
-siviglia|2|3|1|Cordova
-granada|2|2||
-valencia|2|3|1|l'Albufera
-maiorca|5|7||
+matera|2|2||
+lecce|2|3|2|Otranto, Gallipoli e le spiagge
+palermo|3|4|1|Monreale e Cefalù
+catania|2|2|2|l'Etna e Taormina
+siracusa|2|2|1|Noto e Marzamemi
+trieste|3|3|1|Aquileia
+siviglia|3|3|1|Cordova
+granada|2|3||
+valencia|3|4|1|l'Albufera
+maiorca|5|7|||Compresi i giorni di mare in giro per l'isola.
 porto|2|3|1|la valle del Douro
-atene|2|3|1|Capo Sunio o Delfi
-santorini|2|4||
+atene|3|4|1|Capo Sunio o Delfi
+santorini|4|5||
 budapest|3|4||
-cracovia|2|3|1|Auschwitz e le miniere di sale
-monaco|2|3|1|il castello di Neuschwanstein
-salisburgo|1|2|1|Hallstatt
-zurigo|1|2|1|Lucerna
-bruxelles|1|2|1|Gand o Anversa
-bruges|1|2||
-copenaghen|2|3|1|Kronborg o Malmö
-stoccolma|2|4||
-dublino|2|3|1|le Scogliere di Moher
-edimburgo|2|3|1|Loch Ness e le Highlands
-nizza|2|3|2|Monaco, Antibes e Cannes
-dubrovnik|2|3|1|la Baia di Cattaro o le isole Elafiti
-malta|4|6||
-reykjavik|1|2|2|il Circolo d'Oro e la costa sud
-osaka|2|3|1|Himeji o Nara
+cracovia|2|3|2|Auschwitz e le miniere di sale
+monaco|4|5|1|il castello di Neuschwanstein
+salisburgo|2|3|1|Hallstatt
+zurigo|3|4|1|Lucerna
+bruxelles|2|3|1|Gand o Anversa
+bruges|2|2||
+copenaghen|3|4|1|Kronborg o Malmö
+stoccolma|4|5|||Compresi Drottningholm e l'arcipelago.
+dublino|3|4|1|le Scogliere di Moher
+edimburgo|3|4|1|Loch Ness e le Highlands
+nizza|3|3|2|Monaco, Antibes e Cannes
+dubrovnik|3|3|1|la Baia di Cattaro o le isole Elafiti
+malta|6|7|||Comprese Gozo e Comino.
+reykjavik|3|4|2|il Circolo d'Oro e la costa sud
+osaka|3|4|2|Himeji e Nara
 taipei|3|4|1|Jiufen e Shifen
 hanoi|2|3|2|la Baia di Ha Long e Ninh Binh
-bali|6|9||
-kualalumpur|2|3|1|Malacca
-marrakech|2|4|1|Essaouira o le cascate di Ouzoud
-cairo|3|4|1|Alessandria
-losangeles|3|4|1|Disneyland
-sanfrancisco|3|4||
-lasvegas|2|3|1|il Grand Canyon
-miami|3|4|1|le Everglades o Key West
-chicago|3|4||
-washington|3|4||
-cittadelmessico|3|5|1|Teotihuacán
-rio|3|5|1|Petrópolis
+bali|6|9|||Compresi i templi e le gite in giro per l'isola.
+kualalumpur|3|3|1|Malacca
+marrakech|2|3|1|Essaouira o le cascate di Ouzoud
+cairo|4|5|1|Alessandria|Compresa Saqqara.
+losangeles|5|6|1|Disneyland|Compresi gli Universal Studios.
+sanfrancisco|4|5||
+lasvegas|3|4|1|il Grand Canyon
+miami|4|5|1|le Everglades o Key West
+chicago|4|5||
+washington|4|5||
+cittadelmessico|5|6|||Compresa Teotihuacán.
+rio|5|6|1|Petrópolis
 buenosaires|3|4|1|Colonia del Sacramento
 avana|3|4|2|Viñales e Varadero
-sydney|3|5|1|le Blue Mountains`.split("\n").map(r=>{const x=r.split("|");return[x[0],[+x[1],+x[2],+x[3]||0,x[4]||""]]}));
+sydney|5|6|1|le Blue Mountains`.split("\n").map(r=>{const x=r.split("|");return[x[0],[+x[1],+x[2],+x[3]||0,x[4]||"",x[5]||""]]}));
 for(const k in MORE)if(CITIES[k])CITIES[k].p.push(...MORE[k]);
 Object.assign(CITIES,NUOVE);
 for(const k in PIU.agg)CITIES[k].p.push(...PIU.agg[k]);Object.assign(CITIES,PIU.citta);Object.assign(CINFO,PIU.cinfo);for(const k in AMB)if(CINFO[k])CINFO[k].it=AMB[k];
@@ -4077,7 +4077,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "2.6", "d": "16 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "2.7", "d": "16 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 const ALIAS={rome:"roma",paris:"parigi",london:"londra",barcelona:"barcellona","new york":"newyork","new york city":"newyork",nyc:"newyork",florence:"firenze",venice:"venezia",prague:"praga",praha:"praga",lisbon:"lisbona",lisboa:"lisbona",milan:"milano",berlin:"berlino",wien:"vienna",naples:"napoli",seoul:"seul",beijing:"pechino",peking:"pechino",shanghai:"shanghai","hong kong":"hongkong",hongkong:"hongkong",bangkok:"bangkok",singapore:"singapore",singapur:"singapore",dubai:"dubai",tokio:"tokyo",tokyo:"tokyo",kyoto:"kyoto",istambul:"istanbul",stambul:"istanbul",costantinopoli:"istanbul",constantinople:"istanbul",bisanzio:"istanbul",lisbonne:"lisbona",barcelone:"barcellona",venise:"venezia",venedig:"venezia",florenz:"firenze",mailand:"milano",neapel:"napoli",rom:"roma",londres:"londra",madrid:"madrid",amsterdam:"amsterdam",prag:"praga",vienne:"vienna",berlino:"berlino",tokio:"tokyo",seoul:"seul",pekino:"pechino",bejing:"pechino",shangai:"shanghai",bangok:"bangkok",ny:"newyork","nuova york":"newyork",manhattan:"newyork",dubay:"dubai",singapor:"singapore",honkong:"hongkong","hong-kong":"hongkong",datung:"datong"};
@@ -4598,8 +4598,8 @@ const ggN=n=>n+(n>1?" giorni":" giorno"),ggR=k=>{const g=GIORNI[k];return g?g[0]
 /* appena scelta la città mette i giorni consigliati, ma mai se l'utente li ha già toccati */
 function ggAuto(s){const g=GIORNI[s.key];if(!g||s.tg)return false;s.days=g[0];if(s.auto)preselect(s);return true}
 const ggMsg=s=>ggAuto(s)?`${s.city}: ho messo ${ggN(s.days)}, cambiali come vuoi`:"";
-function ggHtml(s,i){const g=GIORNI[s.key];if(!g)return"";const altre=S.stops.filter(x=>x.key===s.key),d=altre.reduce((a,x)=>a+x.days,0),x=g[2]?`Per ${g[3]} aggiungi ${ggN(g[2])}.`:"";
- const m=d<g[0]?(d===1?"Con 1 giorno":"Con "+d+" giorni")+" vedi solo l'essenziale.":d<=g[1]?"":d<=g[1]+g[2]?"Hai tempo anche per qualche gita.":"Te ne avanzano: puoi andare con calma"+(g[2]?" e fare gite":"")+".";
+function ggHtml(s,i){const g=GIORNI[s.key];if(!g)return"";const altre=S.stops.filter(x=>x.key===s.key),d=altre.reduce((a,x)=>a+x.days,0),x=[g[4],g[2]?`Per ${g[3]} aggiungi ${ggN(g[2])}.`:""].filter(Boolean).join(" ");
+ const m=d<g[0]?(d===1?"Con 1 giorno":"Con "+d+" giorni")+" devi correre o lasciare qualcosa.":d<=g[1]?"":d<=g[1]+g[2]?"Hai tempo anche per qualche gita.":"Te ne avanzano: puoi andare con calma"+(g[2]?" e fare gite":"")+".";
  return`<div class="ggc${d<g[0]?" po":""}"><span><b>Consigliati: ${ggR(s.key)}.</b> ${m} ${d>g[1]?"":x}</span>${d<g[0]&&altre.length===1?`<button type="button" class="btn sm" data-gg="${i}">Metti ${ggN(g[0])}</button>`:""}</div>`}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-gg]");if(!b)return;const s=S.stops[+b.dataset.gg];if(!s||!GIORNI[s.key])return;s.days=GIORNI[s.key][0];s.tg=true;if(s.auto&&s.status==="ok")preselect(s);changed();renderTrip();$("[data-d='1'][data-i='"+b.dataset.gg+"']")?.focus()});
 function renderTrip(){passi();
