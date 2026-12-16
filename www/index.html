@@ -3907,7 +3907,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "2.0", "d": "16 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "2.1", "d": "16 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 const ALIAS={rome:"roma",paris:"parigi",london:"londra",barcelona:"barcellona","new york":"newyork","new york city":"newyork",nyc:"newyork",florence:"firenze",venice:"venezia",prague:"praga",praha:"praga",lisbon:"lisbona",lisboa:"lisbona",milan:"milano",berlin:"berlino",wien:"vienna",naples:"napoli",seoul:"seul",beijing:"pechino",peking:"pechino",shanghai:"shanghai","hong kong":"hongkong",hongkong:"hongkong",bangkok:"bangkok",singapore:"singapore",singapur:"singapore",dubai:"dubai",tokio:"tokyo",tokyo:"tokyo",kyoto:"kyoto",istambul:"istanbul",stambul:"istanbul",costantinopoli:"istanbul",constantinople:"istanbul",bisanzio:"istanbul",lisbonne:"lisbona",barcelone:"barcellona",venise:"venezia",venedig:"venezia",florenz:"firenze",mailand:"milano",neapel:"napoli",rom:"roma",londres:"londra",madrid:"madrid",amsterdam:"amsterdam",prag:"praga",vienne:"vienna",berlino:"berlino",tokio:"tokyo",seoul:"seul",pekino:"pechino",bejing:"pechino",shangai:"shanghai",bangok:"bangkok",ny:"newyork","nuova york":"newyork",manhattan:"newyork",dubay:"dubai",singapor:"singapore",honkong:"hongkong","hong-kong":"hongkong",datung:"datong"};
@@ -3948,7 +3948,7 @@ let ORE={};
 function oreGiro(){ORE={};if(S.plan&&!S.stale)S.plan.forEach(d=>dayInfo(d).rows.forEach(r=>{if(r.type==="poi")ORE[d.s+"|"+r.p.id]=r.a}))}
 function prenLuogo(s,si,p){if(!pagaP(s,p)||p.fuori)return"";const k=orario(s,p),g=k!=null?s.book[p.id].g:null,a=ORE[si+"|"+p.id],i0=S.stops.slice(0,si).reduce((x,y)=>x+(y.status==="ok"?y.days:0),0);
  return`<span class="pren${k!=null?" on":""}"><span>Ora migliore: <b>${oraMigliore(p)}</b>${a!=null&&k==null?` · nel tuo giro verso le <b>${hm(quarto(a))}</b>`:""}</span>${s.sel[p.id]?`<span>Orario prenotato ${bkIn(s,si,p)}</span>${k!=null?`<select class="bkg" data-bkg="${si}" data-id="${esc(p.id)}" aria-label="Giorno della prenotazione"><option value="">Qualsiasi giorno</option>${Array.from({length:s.days},(_,j)=>`<option value="${j}" ${g===j?"selected":""}>Giorno ${i0+j+1}${dayDate(i0+j)?" · "+esc(fmtDate(dayDate(i0+j))):""}</option>`).join("")}</select><button type="button" class="outb" data-bkx="${si}" data-id="${esc(p.id)}">Togli orario</button>`:""}`:""}</span>`}
-function tagsHtml(p,s,i){const t=[];const tm=tmTxt(p);if(tm)t.push(`<span class="tag tm">${tm}</span>`);const c=p.fuori?"":clTxt(p);if(c)t.push(`<span class="tag ${i!=null&&closedOn(p,i)?"cl":""}">${i!=null&&closedOn(p,i)?"Chiuso questo giorno!":esc(c)}</span>`);return t.join("")}
+function tagsHtml(p,s,i){const t=[];if(solo(p))t.push('<span class="tag tm">Prende la giornata intera'+(p.gv?" · circa "+dur(Math.round(p.gv/5)*5)+" dal centro":"")+'</span>');const tm=tmTxt(p);if(tm)t.push(`<span class="tag tm">${tm}</span>`);const c=p.fuori?"":clTxt(p);if(c)t.push(`<span class="tag ${i!=null&&closedOn(p,i)?"cl":""}">${i!=null&&closedOn(p,i)?"Chiuso questo giorno!":esc(c)}</span>`);return t.join("")}
 const locHtml=(p,si)=>p.z&&p.z!==p.n?`<button type="button" class="loc" data-taxi="${si}" data-id="${esc(p.id)}" title="Mostra il nome al tassista">${esc(p.z)}</button>`:"";
 /* prezzi */
 const priceOf=(s,p)=>s&&s.out&&s.out[p.id]?0:s&&s.price&&s.price[p.id]!=null?+s.price[p.id]:p.e!=null?p.e:p.k===0?0:undefined;
@@ -4071,6 +4071,9 @@ function distribute(pts,D,B){
 /* 3. piano città: zone → giorni → giro più breve */
 function planCity(pts,D,B){
  if(!pts.length)return Array.from({length:D},()=>[]);
+ const gi=pts.filter(solo).sort((a,b)=>a.r-b.r);if(gi.length){const al=pts.filter(p=>!solo(p)),n=Math.min(gi.length,Math.max(al.length?D-1:D,D===1?1:0)),R=n<D?planCity(al,D-n,B):[al];
+  const out=gi.slice(0,n).map(p=>[p]);if(n<D)out.push(...R);else if(al.length)out[0].push(...al);gi.slice(n).forEach(p=>out.slice().sort((a,b)=>sumM(a)-sumM(b))[0].push(p));
+  return out.sort((a,b)=>b.reduce((s,p)=>s+(5-p.t)**2,0)-a.reduce((s,p)=>s+(5-p.t)**2,0))}
  const Z=[];zones(pts,1.0).forEach(z=>{const m=sumM(z);if(m>B*0.6&&z.length>1){const k=Math.min(z.length,Math.ceil(m/(B*0.5)));distribute(z,k,B).forEach(g=>g.length&&Z.push(g))}else Z.push(z)});
  const sup=Z.map(z=>{const c=cen(z);return{lat:c.lat,lon:c.lon,pf:z[0].pf,m:sumM(z)+pathMin(tour(z)),t:Math.min(...z.map(p=>p.t)),r:Math.min(...z.map(p=>p.r)),z}});
  const days=distribute(sup,D,B).map(g=>tour(g.flatMap(s=>s.z)));
@@ -4113,7 +4116,11 @@ let MAPMODE=(()=>{try{return localStorage.getItem("itinerari.mappa")||(navigator
 
 /* ---------- stato ---------- */
 let S;const LS="itinerari.v1";
-function attach(s){s.pf=PROF[s.key]||(s.cn?PROF.pechino:PROF.def);s.pois.forEach(p=>p.pf=s.pf)}
+function attach(s){s.pf=PROF[s.key]||(s.cn?PROF.pechino:PROF.def);s.pois.forEach(p=>p.pf=s.pf);
+ /* giornata intera: visita più viaggio di andata e ritorno dal centro occupano tutto il giorno */
+ const c=s.pois.filter(p=>p.t<=2&&p.c!=="esc"),md=k=>{const a=(c.length?c:s.pois).map(p=>p[k]).sort((x,y)=>x-y);return a[a.length>>1]},C=s.pois.length?{lat:md("lat"),lon:md("lon"),pf:s.pf}:null;
+ s.pois.forEach(p=>{const m=p.m0??p.m;const v=km(C,p)>12?leg(C,p).min:0;p.gv=v;p.gi=m>=360||v>0&&m+2*v>=400})}
+const solo=p=>!!(p&&p.gi&&!p.fuori);
 function newStop(city,days){const s={city:city||"",key:null,days:days||2,pois:[],sel:{},extra:[],status:"new",cn:false,hotel:null};setCity(s,city||"");return s}
 function setCity(s,city){s.city=city;const k=keyOf(city);s.key=k;s.extra=[];s.sel={};s.out={};s.book={};s.price={};s.tap={};s.cn=false;s.hotel=null;if(k){s.city=CITIES[k].n;s.cn=!!CITIES[k].cn;s.pois=basePois(k);s.status="ok";attach(s);preselect(s)}else{s.pois=[];s.status=city.trim()?"new":"empty"}}
 /* gusti: i tipi di luogo esclusi dalla home (S.no) non vengono proposti né scelti */
@@ -4125,10 +4132,12 @@ function applyNo(){S.stops.forEach(s=>{if(s.status!=="ok")return;if(s.auto)prese
 const soloMano=p=>p.man||(p.c==="div"&&(p.m>=300||p.e>=60))||(p.c==="esc"&&p.m>=540);
 /* luogo chiuso in tutti i giorni passati in quella città */
 function sempreChiuso(s,p){const si=S&&S.stops?S.stops.indexOf(s):-1;if(si<0||!S.start||!p.cl)return false;let o=0;for(let j=0;j<si;j++)if(S.stops[j].status==="ok")o+=S.stops[j].days;for(let i=0;i<s.days;i++)if(!closedOn(p,o+i))return false;return true}
-function preselect(s){s.auto=true;s.sel={};let t=0;const gia=new Set(S&&S.stops?S.stops.filter(x=>x!==s&&x.key&&x.key===s.key).flatMap(x=>Object.keys(x.sel).filter(i=>x.sel[i])):[]);const H=hotelOf(s),top=s.pois.filter(p=>p.t<=2&&p.c!=="esc"),C=top.length?{lat:top.reduce((a,p)=>a+p.lat,0)/top.length,lon:top.reduce((a,p)=>a+p.lon,0)/top.length,pf:s.pf}:null,com=H&&C?Math.min(120,leg(H,C).min*2):0;const cap=s.days*Math.max(180,S.pace-com)*0.92;for(const p of s.pois.slice().sort((a,b)=>a.r-b.r)){if((p.t>3&&p.c==="esc")||!okP(p)||soloMano(p)||gia.has(p.id)||sempreChiuso(s,p))continue;const add=p.m+(p.c==="esc"?90:s.cn?28:22);if(t+add<=cap){s.sel[p.id]=true;t+=add}}}
+function preselect(s){s.auto=true;s.sel={};let t=0,ns=0;const gia=new Set(S&&S.stops?S.stops.filter(x=>x!==s&&x.key&&x.key===s.key).flatMap(x=>Object.keys(x.sel).filter(i=>x.sel[i])):[]);const H=hotelOf(s),top=s.pois.filter(p=>p.t<=2&&p.c!=="esc"),C=top.length?{lat:top.reduce((a,p)=>a+p.lat,0)/top.length,lon:top.reduce((a,p)=>a+p.lon,0)/top.length,pf:s.pf}:null,com=H&&C?Math.min(120,leg(H,C).min*2):0;const cap=s.days*Math.max(180,S.pace-com)*0.92;for(const p of s.pois.slice().sort((a,b)=>a.r-b.r)){if((p.t>3&&p.c==="esc")||!okP(p)||soloMano(p)||gia.has(p.id)||sempreChiuso(s,p))continue;if(solo(p)){if(ns<Math.floor(s.days/2)&&t<=cap*(s.days-ns-1)/s.days){s.sel[p.id]=true;ns++}continue}const add=p.m+(p.c==="esc"?90:s.cn?28:22);if(t+add<=cap*(s.days-ns)/s.days){s.sel[p.id]=true;t+=add}}
+ /* se in città non c'è altro da proporre, i giorni vuoti diventano altre gite */
+ for(const p of s.pois.slice().sort((a,b)=>a.r-b.r))if(solo(p)&&!s.sel[p.id]&&ns<s.days-1&&t<=cap*(s.days-ns-1)/s.days+30&&okP(p)&&!soloMano(p)&&!gia.has(p.id)&&!sempreChiuso(s,p)){s.sel[p.id]=true;ns++}}
 function blank(){S={no:[],id:uid(),name:"Il mio viaggio",start:"",pace:480,t0:540,stops:[],plan:null,hist:[],stale:false,sample:false};S.stops=[newStop("",3)]}
 function sample(){const d=new Date();d.setDate(d.getDate()+21);S={id:uid(),name:"Roma e Firenze",start:localISO(d),pace:480,t0:540,stops:[],plan:null,hist:[],stale:false,sample:true};S.stops=[newStop("Roma",3),newStop("Firenze",2)];buildPlan()}
-const strip=p=>{const{pf,...r}=p;return r};
+const strip=p=>{const{pf,gi,gv,...r}=p;return r};
 function ser(){return{v:2,pren:S.pren||[],no:S.no||[],id:S.id,name:S.name,start:S.start,pace:S.pace,t0:S.t0,sample:!!S.sample,stale:S.stale,plan:S.plan,stops:S.stops.map(s=>({city:s.city,key:s.key,cn:!!s.cn,days:s.days,hotel:s.hotel||null,auto:!!s.auto,out:Object.keys(s.out||{}).filter(k=>s.out[k]),book:s.book||{},price:s.price||{},tap:s.tap||{},extra:s.extra.map(strip),sel:Object.keys(s.sel).filter(k=>s.sel[k]),status:s.status==="ok"?"ok":"new"}))}}
 function hyd(o){S={pren:(Array.isArray(o.pren)?o.pren:[]).filter(x=>x&&x.id&&PT[x.tipo]).map(x=>({...x,tit:String(x.tit||""),files:Array.isArray(x.files)?x.files:[]})),no:(Array.isArray(o.no)?o.no:[]).filter(k=>GUSTI.some(g=>g[0]===k)),id:o.id||uid(),name:o.name||"Il mio viaggio",start:o.start||"",pace:+o.pace||480,t0:+o.t0||540,sample:!!o.sample,stale:!!o.stale,plan:o.plan||null,hist:[],stops:[]};
  S.stops=(o.stops||[]).map(x=>{const key=x.key&&CITIES[x.key]?x.key:null;const s={city:x.city||"",key,cn:key?!!CITIES[key].cn:!!x.cn,days:Math.max(1,Math.min(14,+x.days||1)),extra:Array.isArray(x.extra)?x.extra:[],sel:{},pois:[],status:"new",auto:!!x.auto,hotel:x.hotel&&isFinite(x.hotel.lat)&&isFinite(x.hotel.lon)?x.hotel:null};
@@ -4144,7 +4153,7 @@ function buildPlan(){
  S.plan=[];
  S.stops.forEach((s,si)=>{if(s.status!=="ok")return;const pts=s.pois.filter(p=>s.sel[p.id]);let days=planCity(pts,s.days,S.pace);const tr0=prevStop(si)&&transferOf(prevStop(si),s);if(prevStop(si)&&days.length>1){const H=hotelOf(s),ld=g=>{if(!g.length)return 0;const o=orderDay(s,g),a=H?[H,...o,H]:o;let t=sumM(g)+(g.some(p=>p.c==="esc")?240:0);for(let i=1;i<a.length;i++)t+=leg(a[i-1],a[i]).min;return t};let li=0,lv=Infinity;days.forEach((g,j)=>{const v=ld(g);if(v<lv){lv=v;li=j}});days.unshift(days.splice(li,1)[0])}
  days=dividi(s,days,tr0?Math.min(tr0.min,420):0);days.forEach(g=>{S.plan.push({s:si,ids:orderDay(s,g).map(p=>p.id),dir:{}})})});
- fixClosures();S.plan.forEach((_,i)=>ordina(i));
+ fixClosures();separa();S.plan.forEach((_,i)=>ordina(i));
  /* scelte fatte dall'app: una giornata che finirebbe troppo tardi perde la tappa meno importante */
  S.plan.forEach((d,i)=>{const s=S.stops[d.s];for(let z=0;z<6&&s.auto&&d.ids.length>1;z++){const f=dayInfo(d);if(f.end<=1350||f.work<=S.pace+60)break;const c=f.pts.filter(p=>orario(s,p)==null).sort((a,b)=>b.r-a.r)[0];if(!c)break;s.sel[c.id]=false;d.ids=d.ids.filter(x=>x!==c.id);ordina(i)}});
  S.stale=false;
@@ -4203,14 +4212,18 @@ function dividi(s,days,arr){const N=days.length;if(!days.some(g=>g.some(p=>orari
   if(!best)break;out[best.j]=best.a;out[best.k]=best.b;V[best.j]=best.va;V[best.k]=best.vb}
  return out}
 /* se conosco le date: evito di mettere un luogo nel suo giorno di chiusura */
+function separa(){const P=S.plan,gg=d=>d.ids.map(id=>poi(d.s,id)),fis=(d,p)=>orario(S.stops[d.s],p)!=null;
+ for(let z=0;z<3;z++)P.forEach((d,i)=>{const L=gg(d),X=L.find(solo);if(!X||L.length<2)return;const altri=P.map((e,j)=>j).filter(j=>j!==i&&P[j].s===d.s&&!gg(P[j]).some(solo));if(!altri.length)return;
+  if(!fis(d,X)&&L.some(p=>p!==X&&fis(d,p))){const j=altri.find(j=>!closedOn(X,j)&&!gg(P[j]).some(p=>fis(P[j],p)));if(j!=null){d.ids=L.filter(p=>p!==X).map(p=>p.id).concat(P[j].ids);P[j].ids=[X.id];return}}
+  L.forEach(p=>{if(p===X||fis(d,p))return;const j=altri.filter(j=>!closedOn(p,j)).sort((a,b)=>sumM(gg(P[a]))-sumM(gg(P[b])))[0];if(j!=null){d.ids=d.ids.filter(x=>x!==p.id);P[j].ids.push(p.id)}})})}
 function fixClosures(){const P=S.plan;if(!P||!P.length||!dayDate(0))return;
  const fisso=d=>d.ids.some(id=>giornoDi(S.stops[d.s],poi(d.s,id),99)!=null);const bad=i=>P[i].ids.reduce((a,id)=>a+(closedOn(poi(P[i].s,id),i)?1:0),0);let imp=true,g=0;
  while(imp&&g++<40){imp=false;for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){if(P[i].s!==P[j].s||fisso(P[i])||fisso(P[j]))continue;const b0=bad(i)+bad(j);if(!b0)continue;
   [P[i].ids,P[j].ids]=[P[j].ids,P[i].ids];if(bad(i)+bad(j)<b0)imp=true;else[P[i].ids,P[j].ids]=[P[j].ids,P[i].ids]}}
- P.forEach((d,i)=>d.ids.slice().forEach(id=>{const p=poi(d.s,id);if(!closedOn(p,i)||giornoDi(S.stops[d.s],p,99)!=null)return;let best=-1,bl=Infinity;
-  P.forEach((e,j)=>{if(j===i||e.s!==d.s||closedOn(p,j))return;const l=dayInfo(e).work;if(l+p.m<=S.pace+30&&l<bl){bl=l;best=j}});
+ P.forEach((d,i)=>d.ids.slice().forEach(id=>{const p=poi(d.s,id);if(!closedOn(p,i)||solo(p)||giornoDi(S.stops[d.s],p,99)!=null)return;const ded=e=>e.ids.some(y=>solo(poi(e.s,y)));let best=-1,bl=Infinity;
+  P.forEach((e,j)=>{if(j===i||e.s!==d.s||closedOn(p,j)||ded(e))return;const l=dayInfo(e).work;if(l+p.m<=S.pace+30&&l<bl){bl=l;best=j}});
   if(best>=0){const s=S.stops[d.s];d.ids=d.ids.filter(x=>x!==id);P[best].ids=orderDay(s,P[best].ids.map(x=>poi(d.s,x)).concat(p)).map(x=>x.id);d.ids=orderDay(s,d.ids.map(x=>poi(d.s,x))).map(x=>x.id);return}
-  const s=S.stops[d.s],lim=S.pace+75,w0=dayInfo(d).work;let sc=null;P.forEach((e,j)=>{if(j===i||e.s!==d.s||closedOn(p,j))return;const we=dayInfo(e).work;
+  const s=S.stops[d.s],lim=S.pace+75,w0=dayInfo(d).work;let sc=null;P.forEach((e,j)=>{if(j===i||e.s!==d.s||closedOn(p,j)||ded(e))return;const we=dayInfo(e).work;
    if(we+p.m<=lim&&(!sc||we+p.m<sc.v))sc={v:we+p.m,j,q:null};e.ids.forEach(y=>{const q=poi(d.s,y);if(orario(s,q)!=null||closedOn(q,i)||q.c==="esc"!==(p.c==="esc"))return;const a=we-q.m+p.m,b=w0-p.m+q.m;if(a<=lim&&b<=lim&&(!sc||Math.max(a,b)<sc.v))sc={v:Math.max(a,b),j,q:y}})});
   if(sc){const e=P[sc.j];d.ids=d.ids.filter(x=>x!==id);if(sc.q){e.ids=e.ids.filter(x=>x!==sc.q);d.ids.push(sc.q)}e.ids.push(id);[d,e].forEach(z=>z.ids=orderDay(s,z.ids.map(x=>poi(z.s,x))).map(x=>x.id))}}))}
 /* giornata: tappe → zone, spostamenti e orari */
@@ -4473,7 +4486,7 @@ function renderPlaces(){oreGiro();
  let h="";
  S.stops.forEach((s,si)=>{
   const f=F[si]||(F[si]={q:"",c:""});
-  const selM=s.pois.filter(p=>s.sel[p.id]).reduce((a,p)=>a+p.m+(p.c==="esc"?90:18),0),cap=s.days*S.pace,pct=Math.min(100,selM/cap*100),n=Object.values(s.sel).filter(Boolean).length;
+  const selM=s.pois.filter(p=>s.sel[p.id]).reduce((a,p)=>a+(solo(p)?S.pace:p.m+(p.c==="esc"?90:18)),0),cap=s.days*S.pace,pct=Math.min(100,selM/cap*100),n=Object.values(s.sel).filter(Boolean).length;
   const vis=s.pois.filter(okP),cats=[...new Set(vis.map(p=>p.c))];
   h+=`<div class="cityband" id="city-${si}"><div class="cityhead"><div style="flex:1 1 320px"><h2>${esc(s.city)}</h2><div class="note">${s.days} ${s.days>1?"giorni":"giorno"} · ritmo ${PACE[S.pace]} · ${vis.length} luoghi · percorsi su ${provName(s.cn)}</div>
   <div class="budget"><div class="bar ${selM>cap?"over":""}"><i style="width:${pct}%"></i></div><p>${n} scelti · circa ${dur(selM)} tra visite e spostamenti su ${dur(cap)} disponibili · biglietti ${sumTxtC(priceSum(s,s.pois.filter(p=>s.sel[p.id])))}${selM>cap?" — <b>troppi per i giorni scelti</b>":""}</p></div></div>
@@ -4538,7 +4551,8 @@ function renderPlan(){
  $("#figs").innerHTML=[[S.plan.length,S.plan.length>1?"giorni":"giorno"],[nP,"luoghi in "+nZ+" zone"],[dur(tVisit),"di visite"],[dur(tTravel),"di spostamenti"],[sumTxt({t:infos.reduce((a,x)=>a+x.eur.t,0),u:infos.reduce((a,x)=>a+x.eur.u,0)}),"di biglietti (circa)"]].map(f=>`<div><strong>${f[0]}</strong>${f[1]}</div>`).join("")+(d0?`<div><strong>${esc(d0.toLocaleDateString("it-IT",{day:"numeric",month:"short"}))} – ${esc(d1.toLocaleDateString("it-IT",{day:"numeric",month:"short"}))}</strong>${esc(d0.getFullYear())}</div>`:"");
  const tardi=infos.flatMap((x,k)=>x.late.map(l=>`Giorno ${k+1}: a ${esc(l.p.n)} arrivi verso le ${hm(l.a)}, ma hai prenotato alle ${hm(l.bk)}.`));
  const over=infos.map((i,k)=>i.work>S.pace+20?k+1:0).filter(Boolean);
- $("#planWarn").innerHTML=(S.stale?`<div class="warn"><span>Hai cambiato città, giorni o luoghi: l'itinerario qui sotto non è aggiornato.</span><button class="btn pri sm" type="button" id="rebuild">Aggiorna itinerario</button></div>`:"")+(tardi.length?`<div class="warn"><span>${tardi.join("<br>")}<br>Sposta la prenotazione a un altro orario o giorno, oppure togli una tappa prima.</span></div>`:"")+(over.length?`<div class="warn"><span>${over.length>1?"I giorni "+over.join(", ")+" superano":"Il giorno "+over[0]+" supera"} il tempo del ritmo ${PACE[S.pace]}. Sposta o togli qualche tappa.</span><a class="btn sm" href="#luoghi">Rivedi i luoghi</a></div>`:"");
+ const piene=S.plan.flatMap((d,k)=>{const L=d.ids.map(x=>poi(d.s,x)),X=L.find(solo);return X&&L.length>1?[`Giorno ${k+1}: ${esc(X.n)} richiede da solo tutta la giornata, ma c'è anche altro.`]:[]});
+ $("#planWarn").innerHTML=(piene.length?`<div class="warn"><span>${piene.join("<br>")}<br>Aggiungi un giorno in questa città oppure sposta o togli le altre tappe.</span><a class="btn sm" href="#viaggio">Aggiungi un giorno</a></div>`:"")+(S.stale?`<div class="warn"><span>Hai cambiato città, giorni o luoghi: l'itinerario qui sotto non è aggiornato.</span><button class="btn pri sm" type="button" id="rebuild">Aggiorna itinerario</button></div>`:"")+(tardi.length?`<div class="warn"><span>${tardi.join("<br>")}<br>Sposta la prenotazione a un altro orario o giorno, oppure togli una tappa prima.</span></div>`:"")+(over.length?`<div class="warn"><span>${over.length>1?"I giorni "+over.join(", ")+" superano":"Il giorno "+over[0]+" supera"} il tempo del ritmo ${PACE[S.pace]}. Sposta o togli qualche tappa.</span><a class="btn sm" href="#luoghi">Rivedi i luoghi</a></div>`:"");
  $("#daysnav").innerHTML=S.plan.map((d,i)=>`<a href="#itinerario" data-go="day${i}"><b style="background:${COL[i%COL.length]}">${i+1}</b>${esc(S.stops[d.s].city)}${dayDate(i)?" · "+esc(fmtDate(dayDate(i))):""}</a>`).join("");
  let h="",prev=-1;
  S.plan.forEach((d,i)=>{const inf=infos[i],c=COL[i%COL.length],dt=dayDate(i),s=S.stops[d.s];
