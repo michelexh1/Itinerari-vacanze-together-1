@@ -1,0 +1,923 @@
+{
+"roma|Centrale Montemartini": {
+"f": "Palazzo dei Conservatori in Rome (2).jpg",
+"w": "en:Capitoline Museums"
+},
+"roma|Vittoriano e Piazza Venezia": {
+"f": "Altare della Patria (Roma).jpg",
+"w": "en:Victor Emmanuel II Monument"
+},
+"roma|Campo de' Fiori": {
+"f": "Il Valle delle Rose ....JPG",
+"w": "en:Campo de' Fiori"
+},
+"roma|Galleria Nazionale d'Arte Moderna": {
+"f": "Galleria nazionale d'arte moderna - Rome, Italy - DSC05142.jpg",
+"w": "en:Galleria Nazionale d'Arte Moderna"
+},
+"roma|Piazza Navona": {
+"f": "PiazzaNavonaPanoramicaVerticale.jpg",
+"w": "en:Fontana dei Quattro Fiumi"
+},
+"parigi|Les Invalides e tomba di Napoleone": {
+"f": "Hôtel des Invalides - 20150801 16h09 (10630).jpg",
+"w": "en:Les Invalides"
+},
+"parigi|Crociera sulla Senna": {
+"f": "Bateaux Mouches Paris 2011.jpg",
+"w": "en:Bateaux Mouches"
+},
+"parigi|Disneyland Paris": {
+"f": "Disneyland Park 05, Paris 22 August 2013.jpg",
+"w": "en:Disneyland Park (Paris)"
+},
+"parigi|La Défense e Grande Arche": {
+"f": "Grande Arche, France - April 2011.jpg",
+"w": "en:Grande Arche"
+},
+"parigi|Montmartre e Sacré-Cœur": {
+"f": "Le sacre coeur.jpg",
+"w": "en:Sacré-Cœur, Paris"
+},
+"parigi|Champs-Élysées": {
+"f": "Avenue des Champs-Élysées, Paris 3 October 2010.jpg",
+"w": "en:Champs-Élysées"
+},
+"parigi|Trocadéro": {
+"f": "Trocadero pic1.jpg",
+"w": "en:Palais de Chaillot"
+},
+"parigi|Mercato delle pulci di Saint-Ouen": {},
+"parigi|Cité des Sciences e La Villette": {
+"f": "Carousel in the Parc de la Villette, Paris 8 September 2012.jpg",
+"w": "en:Parc de la Villette"
+},
+"barcellona|MNAC": {
+"f": "WLM14ES - Palau Nacional i seu del MNAC de Barcelona - MARIA ROSA FERRE.jpg",
+"w": "en:Museu Nacional d'Art de Catalunya"
+},
+"barcellona|Recinto Modernista di Sant Pau": {
+"f": "San Pau Hospital.jpg",
+"w": "en:Hospital de Sant Pau"
+},
+"barcellona|Bunkers del Carmel": {},
+"barcellona|Monastero di Pedralbes": {
+"f": "Monestir de Pedralbes. Aèria.jpg",
+"w": "en:Monastery of Pedralbes"
+},
+"newyork|Statua della Libertà ed Ellis Island": {
+"f": "Statue of Liberty and a sightseeing boat, Liberty Island, New York.jpg",
+"w": "en:Statue of Liberty"
+},
+"newyork|Memoriale e Museo dell'11 Settembre": {
+"f": "9-11 Memorial and Museum (28815276064).jpg",
+"w": "en:National September 11 Memorial & Museum"
+},
+"newyork|MoMA": {
+"f": "MoMa NY USA 1.jpg",
+"w": "en:Museum of Modern Art"
+},
+"newyork|Museo di Storia Naturale": {
+"f": "American Museum of Natural History 02.jpg",
+"w": "en:American Museum of Natural History"
+},
+"newyork|Sede delle Nazioni Unite": {
+"f": "UNO New York.JPG",
+"w": "en:United Nations Secretariat Building"
+},
+"newyork|Harlem": {
+"f": "Harlem - Apollo Theater (48555309512).jpg",
+"w": "en:Apollo Theater"
+},
+"newyork|Whitney Museum": {
+"f": "Whitney Museum from west.jpg",
+"w": "en:Whitney Museum of American Art"
+},
+"newyork|Greenwich Village e Washington Square": {
+"f": "Washington Square by Matthew Bisanz.JPG",
+"w": "en:Washington Square Arch"
+},
+"newyork|Fifth Avenue": {
+"f": "Photograph of Fifth Avenue from the Metropolitan—New York City.jpg",
+"w": "en:Fifth Avenue"
+},
+"newyork|Intrepid Museum": {
+"f": "Intrepid Sea-Air-Space Museum, Manhattan.jpg",
+"w": "en:Intrepid Museum"
+},
+"newyork|Vessel e Hudson Yards": {
+"f": "Hudson Yards Plaza March 2019 18.jpg",
+"w": "en:Vessel (structure)"
+},
+"venezia|Giro in gondola": {
+"f": "Venice in May 2017 (13).jpg",
+"w": "en:Gondola"
+},
+"venezia|Cannaregio e Fondamenta della Misericordia": {
+"f": "Canale di Cannaregio - Viewed from Grand Canal.jpg",
+"w": "en:Cannaregio"
+},
+"venezia|Lido di Venezia": {
+"f": "Lido Aug 2020 1.jpg",
+"w": "en:Venice Lido"
+},
+"venezia|Zattere e Dorsoduro": {},
+"venezia|Basilica dei Frari": {
+"f": "Facade of Santa Maria Gloriosa dei Frari (Venice).jpg",
+"w": "en:Santa Maria Gloriosa dei Frari"
+},
+"amsterdam|Giro in battello sui canali": {
+"f": "Amsterdam Aerial.jpg",
+"w": "en:Canals of Amsterdam"
+},
+"amsterdam|Nove Stradine": {
+"f": "Reestraat 2 corner with Keizersgracht 238.JPG",
+"w": "en:Negen Straatjes"
+},
+"amsterdam|Museo Marittimo": {
+"f": "Nederlands Scheepvaartmuseum 2024.jpg",
+"w": "en:Het Scheepvaartmuseum"
+},
+"amsterdam|L'Aia e la Ragazza col turbante": {
+"f": "Mauritshuis Museum (14346890947).jpg",
+"w": "en:Mauritshuis"
+},
+"amsterdam|Casa di Anna Frank": {
+"f": "Amsterdam (Paises Bajos) (15316045410).jpg",
+"w": "en:Anne Frank House"
+},
+"amsterdam|Piazza Dam e Palazzo Reale": {
+"f": "Palacio Real, Ámsterdam, Países Bajos, 2016-05-30, DD 07-09 HDR.jpg",
+"w": "en:Royal Palace of Amsterdam"
+},
+"istanbul|Crociera sul Bosforo": {
+"f": "Bosphorus Bridge1.JPG",
+"w": "en:Bosphorus Bridge"
+},
+"istanbul|Viale Istiklal e Piazza Taksim": {
+"f": "Istanbul, İstiklâl Caddesi, 2023.jpg",
+"w": "en:İstiklal Avenue"
+},
+"istanbul|Torre della Fanciulla (Kız Kulesi)": {
+"f": "Istanbul asv2020-02 img53 Maiden's Tower.jpg",
+"w": "en:Maiden's Tower"
+},
+"istanbul|Bebek e la passeggiata sul Bosforo": {
+"f": "A Curve In Bebek.jpg",
+"w": "en:Bebek, Beşiktaş"
+},
+"istanbul|Gran Bazar": {
+"f": "Ворота Beyazıt .jpg",
+"w": "en:Grand Bazaar, Istanbul"
+},
+"praga|Isola di Kampa": {
+"f": "Kampa5.jpg",
+"w": "en:Kampa Island"
+},
+"madrid|Museo Arqueológico Nacional": {
+"f": "Museo Arqueológico Nacional (35039235760).jpg",
+"w": "en:National Museum of Archaeology (Madrid)"
+},
+"madrid|Palacio de Cristal": {
+"f": "Palacio de Cristal, Retiro, Madrid.jpg",
+"w": "en:Palacio de Cristal del Retiro"
+},
+"madrid|Mercado de San Antón": {},
+"lisbona|Tram 28": {
+"f": "PRAÇA COMERCIO.jpg",
+"w": "en:Trams in Lisbon"
+},
+"lisbona|MAAT": {
+"f": "Exterior of Museu de Arte, Arquitetura e Tecnologia 67.jpg",
+"w": "en:Museum of Art, Architecture and Technology"
+},
+"lisbona|Sé (Cattedrale)": {
+"f": "West facade of Lisbon Cathedral (retouched).jpg",
+"w": "en:Lisbon Cathedral"
+},
+"lisbona|Parque Eduardo VII": {
+"f": "Parque Eduardo Setimo.JPG",
+"w": "en:Edward VII Park"
+},
+"lisbona|Rua Augusta e il suo arco": {
+"f": "Lisbon Praça do Comércio BW 2018-10-03 13-33-44 s.jpg",
+"w": "en:Rua Augusta Arch"
+},
+"lisbona|Príncipe Real": {},
+"milano|Cenacolo Vinciano": {
+"f": "Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+"w": "en:The Last Supper (Leonardo)"
+},
+"berlino|Memoriale dell'Olocausto": {
+"f": "Berlin Holocaust-Mahnmal in Mitte 1.jpg",
+"w": "en:Memorial to the Murdered Jews of Europe"
+},
+"berlino|Topografia del Terrore": {
+"f": "Topographie des Terrors Neubau.jpg",
+"w": "en:Topography of Terror"
+},
+"berlino|Chiesa della Memoria": {
+"f": "Gedächtniskirche1.JPG",
+"w": "en:Kaiser Wilhelm Memorial Church"
+},
+"berlino|Oberbaumbrücke": {
+"f": "Oberbaumbrücke mit U-Bahn.jpg",
+"w": "en:Oberbaum Bridge"
+},
+"berlino|KaDeWe": {
+"f": "Berlin, Schoeneberg, Tauentzienstrasse 21-24, KaDeWe.jpg",
+"w": "en:Kaufhaus des Westens"
+},
+"berlino|Panoramapunkt": {
+"f": "Potsdamer Platz - Kollhoff-Tower, 20060603.jpg",
+"w": "en:Kollhoff-Tower"
+},
+"berlino|Memoriale di Sachsenhausen": {
+"f": "Sachsenhausen 2 - Flickr - GregTheBusker.jpg",
+"w": "en:Sachsenhausen concentration camp"
+},
+"berlino|Palazzo delle Lacrime": {
+"f": "Berlin Tränenpalast asv2023-10 img1.jpg",
+"w": "en:Tränenpalast"
+},
+"vienna|Cattedrale di Santo Stefano": {
+"f": "Wien - Stephansdom (1).JPG",
+"w": "en:St. Stephen's Cathedral, Vienna"
+},
+"vienna|Opera di Stato": {
+"f": "Staatsoper Wien DSC 5273w.jpg",
+"w": "en:Vienna State Opera"
+},
+"vienna|Prater e Ruota panoramica": {
+"f": "Giant Ferris Wheel Vienna from W on 2010-09-20.jpg",
+"w": "en:Wiener Riesenrad"
+},
+"vienna|Museo di Storia Naturale": {
+"f": "Naturhistorisches Museum Wien 2.jpg",
+"w": "en:Natural History Museum, Vienna"
+},
+"vienna|MAK": {
+"f": "M.A.K. Vienna June 2006 017.jpg",
+"w": "en:Museum of Applied Arts, Vienna"
+},
+"vienna|Cimitero Centrale": {
+"f": "Simmering (Wien) - Luegerkirche (1).JPG",
+"w": "en:Vienna Central Cemetery"
+},
+"vienna|Café Sacher": {
+"f": "Cafe Sacher Wien.jpg",
+"w": "en:Hotel Sacher"
+},
+"vienna|Heurigen di Grinzing": {
+"f": "Schulsteig Kaasgrabenkirche.JPG",
+"w": "en:Grinzing"
+},
+"napoli|Galleria Borbonica": {
+"f": "Galleria borbonica - War refuge (Naples).jpg",
+"w": "en:Bourbon Tunnel"
+},
+"napoli|Pizza in via dei Tribunali": {
+"f": "Eq it-na pizza-margherita sep2005 sml.jpg",
+"w": "en:Neapolitan pizza"
+},
+"napoli|Lungomare Caracciolo": {},
+"tokyo|teamLab Planets": {},
+"tokyo|Ameyoko": {
+"f": "Ameya-yokocho01s5s3200.jpg",
+"w": "en:Ameya-Yokochō"
+},
+"tokyo|Nakameguro": {
+"f": "目黒区立中目黒公園 - panoramio.jpg",
+"w": "en:Nakameguro"
+},
+"tokyo|Rikugien": {
+"f": "Bunkyo Rikugien Panoramic View In Late Autumn 1.JPG",
+"w": "en:Rikugi-en Gardens"
+},
+"tokyo|Senso-ji e Asakusa": {
+"f": "Sensoji 2023.jpg",
+"w": "en:Sensō-ji"
+},
+"tokyo|Monte Fuji e Hakone": {
+"f": "Kodaki fuji frm shojinko refurb.jpg",
+"w": "en:Mount Fuji"
+},
+"kyoto|Palazzo Imperiale": {
+"f": "Kyoto-gosho Kenreimon (open).JPG",
+"w": "en:Kyoto Imperial Palace"
+},
+"kyoto|Eikan-do": {
+"f": "Eikan-do Zenrin-ji, November 2016 -03.jpg",
+"w": "en:Eikan-dō Zenrin-ji"
+},
+"kyoto|Torre di Kyoto": {
+"f": "Kyoto Tower 2023-12 ac (1).jpg",
+"w": "en:Kyoto Tower"
+},
+"kyoto|Cerimonia del tè": {
+"f": "Tea ceremony performing 2.jpg",
+"w": "en:Japanese tea ceremony"
+},
+"kyoto|Distretto del sakè di Fushimi": {
+"f": "Fushimimomoyamajo 03.jpg",
+"w": "en:Fushimi-ku"
+},
+"kyoto|Uji e Byodo-in": {
+"f": "Phoenix Hall, Byodo-in, November 2016 -01.jpg",
+"w": "en:Byōdō-in"
+},
+"seul|Insadong": {
+"f": "Insa-dong.jpg",
+"w": "en:Insa-dong"
+},
+"seul|Parco sul fiume Han (Yeouido)": {
+"f": "Yeouido2025.jpg",
+"w": "en:Yeouido"
+},
+"seul|DMZ": {
+"f": "070401 Panmunjeom3.jpg",
+"w": "en:Korean Demilitarized Zone"
+},
+"seul|Mercato del pesce di Noryangjin": {
+"f": "Korea-Seoul-Noryangjin Fish Market-03.jpg",
+"w": "en:Noryangjin Fisheries Wholesale Market"
+},
+"seul|MMCA": {
+"f": "National Museum of Modern and Contemporary Art, South Korea.jpg",
+"w": "en:National Museum of Modern and Contemporary Art"
+},
+"seul|Lotte World": {
+"f": "Lotte World.jpg",
+"w": "en:Lotte World"
+},
+"seul|Mercato di Mangwon": {},
+"seul|Myeongdong": {
+"f": "Myeongdong2.JPG",
+"w": "en:Myeong-dong"
+},
+"pechino|Hutong di Shichahai e Houhai": {
+"f": "Beijing Shichahai 1.jpg",
+"w": "en:Shichahai"
+},
+"pechino|Qianmen Dajie": {
+"f": "Tiananmen Square3.jpg",
+"w": "en:Zhengyangmen"
+},
+"pechino|Stadio Olimpico (Nido d'uccello)": {
+"f": "Beijing National Stadium from the Central Axis (20220905140702).jpg",
+"w": "en:Beijing National Stadium"
+},
+"pechino|Distretto artistico 798": {
+"f": "Space-gallery 798-art-district.jpg",
+"w": "en:798 Art Zone"
+},
+"pechino|Anatra laccata a Qianmen": {
+"f": "Peking duck by Mr Wabu in Beijing.jpg",
+"w": "en:Peking duck"
+},
+"pechino|Residenza del principe Gong": {
+"f": "Gongwangfu.JPG",
+"w": "en:Prince Gong's Mansion"
+},
+"pechino|Colline Profumate": {
+"f": "北京，香山红叶 - panoramio.jpg",
+"w": "en:Fragrant Hills"
+},
+"pechino|Mercato della Seta": {
+"f": "秀水街 2022.jpg",
+"w": "en:Silk Street"
+},
+"pechino|Opera di Pechino (teatro Liyuan)": {
+"f": "Beijing opera (307062273).jpg",
+"w": "en:Peking opera"
+},
+"pechino|Parco Ditan": {
+"f": "地坛公园 1231.jpg",
+"w": "en:Temple of Earth"
+},
+"pechino|Parco del Bambù Viola": {
+"f": "Bamboopic1.jpg",
+"w": "en:Purple Bamboo Park"
+},
+"pechino|Sede della CCTV": {
+"f": "Guanghua Road Office Area of CMG (20240907141412).jpg",
+"w": "en:CCTV Headquarters"
+},
+"pechino|Museo Nazionale delle Belle Arti": {
+"f": "National Art Museum of China (20211212161924).jpg",
+"w": "en:National Art Museum of China"
+},
+"pechino|Grande Muraglia a Badaling": {
+"f": "GreatWall Badaling.jpg",
+"w": "en:Badaling"
+},
+"pechino|Grande Muraglia a Mutianyu": {
+"f": "Great Wall of China July 2006.JPG",
+"w": "en:Mutianyu"
+},
+"pechino|Grande Muraglia a Jinshanling": {
+"f": "Jinshangling2.jpg",
+"w": "en:Jinshanling"
+},
+"pechino|Tempio delle Nuvole Bianche": {
+"f": "WhiteCloudpic1.jpg",
+"w": "en:White Cloud Temple"
+},
+"pechino|Acrobati di Pechino (teatro Chaoyang)": {},
+"pechino|Mausoleo di Mao": {
+"f": "62930-Beijing-Tiananmen-Square (28609067112).jpg",
+"w": "en:Chairman Mao Memorial Hall"
+},
+"shanghai|Crociera sul fiume Huangpu": {
+"f": "Shanghai the bund from Jin Mao.JPG",
+"w": "en:Huangpu River"
+},
+"shanghai|Duolun Road": {
+"f": "250 Duolun Road Shanghai.jpg",
+"w": "en:Duolun Road"
+},
+"shanghai|M50": {
+"f": "201703 M50 Creative Park.jpg",
+"w": "en:50 Moganshan Road"
+},
+"shanghai|Tempio di Jing'an": {
+"f": "2024-Apr Jing-an Temple 静安寺 Shanghai 04.jpg",
+"w": "en:Jing'an Temple"
+},
+"shanghai|Cattedrale di Xujiahui": {
+"f": "St. Ignatius Cathedral, Shanghai 2.jpg",
+"w": "en:St. Ignatius Cathedral"
+},
+"hongkong|Scala mobile di Mid-Levels e SoHo": {
+"f": "Central-Mid-levels escalator.jpg",
+"w": "en:Central–Mid-Levels escalator"
+},
+"hongkong|Big Buddha (Lantau)": {
+"f": "Tian Tan Buddha by Beria.jpg",
+"w": "en:The Big Buddha (Hong Kong)"
+},
+"hongkong|M+ Museum": {
+"f": "WKCD M+, 2021.11.jpg",
+"w": "en:M+"
+},
+"hongkong|Monastero dei Diecimila Buddha": {
+"f": "10 Thousands Buddhas Monastery 萬佛寺 06.jpg",
+"w": "en:Ten Thousand Buddhas Monastery"
+},
+"hongkong|Colazione dim sum": {
+"f": "Chinesische Küche.jpg",
+"w": "en:Dim sum"
+},
+"hongkong|Star Ferry": {
+"f": "Solar Star 20110730.jpg",
+"w": "en:Star Ferry"
+},
+"bangkok|Asiatique": {
+"f": "Asiatique The Riverfront - A wharf02.jpg",
+"w": "en:Asiatique"
+},
+"bangkok|Crociera sul Chao Phraya": {},
+"bangkok|Muay Thai al Rajadamnern": {
+"f": "RajInfront.jpg",
+"w": "en:Rajadamnern Stadium"
+},
+"bangkok|Mercato sui binari di Maeklong": {
+"f": "BANLAEM STATION THAILAND JAN 2012 (6820323890).jpg",
+"w": "en:Maeklong Railway"
+},
+"bangkok|Massaggio al Wat Pho": {
+"f": "Altar at Wat Pho.jpg",
+"w": "en:Wat Pho"
+},
+"singapore|Spiagge di Palawan e Siloso (Sentosa)": {
+"f": "Sentosa viewed from the Carlsberg Sky Tower, Singapore - 20060716-03.jpg",
+"w": "en:Sentosa"
+},
+"singapore|Museo Nazionale": {
+"f": "National Museum of Singapore 2, Aug 06.JPG",
+"w": "en:National Museum of Singapore"
+},
+"dubai|Dubai Mall e Fontane": {
+"f": "Dubai Fountain 7.JPG",
+"w": "en:Dubai Fountain"
+},
+"dubai|Souk dell'Oro e delle Spezie": {
+"f": "Dubai Gold Souk on 31 May 2007 Pict 1.jpg",
+"w": "en:Dubai Gold Souk"
+},
+"dubai|Spiaggia di JBR": {
+"f": "Jumeirah Beach Residence on 15 June 2007 Pict 1.jpg",
+"w": "en:Jumeirah Beach Residence"
+},
+"dubai|Crociera sul Creek in dhow": {
+"f": "Cityscape of Dubai Creek.jpg",
+"w": "en:Dubai Creek"
+},
+"dubai|Dubai Parks: Legoland e Motiongate": {
+"f": "Dubai Parks and Resort.jpg",
+"w": "en:Dubai Parks and Resorts"
+},
+"dubai|The View at The Palm": {
+"f": "Artificial Archipelagos, Dubai, United Arab Emirates ISS022-E-024940 lrg (cropped).jpg",
+"w": "en:Palm Jumeirah"
+},
+"dubai|Palm Jumeirah e Atlantis": {
+"f": "Vereinigte Arabische Emirate - Dubai - Palm Jumeirah und Dubai Marina - im Vordergrund das Hotel Atlantis - panoramio.jpg",
+"w": "en:Atlantis, The Palm"
+},
+"dubai|Kite Beach": {},
+"datong|Mura di Datong": {
+"f": "The skyline of Datong（Southgate）2019.jpg",
+"w": "en:Datong"
+},
+"datong|Pagoda di legno di Yingxian": {
+"f": "Fogong Pagoda 1.jpg",
+"w": "en:Pagoda of Fogong Temple"
+},
+"genova|Centro storico e i caruggi": {
+"f": "Genova panorama centro storico da villetta Di Negro.jpg",
+"w": "en:Genoa"
+},
+"bologna|Finestrella sul canale di via Piella": {},
+"bologna|Via Zamboni e quartiere universitario": {},
+"bari|Bari Vecchia": {
+"f": "Puglia bari old-town.jpg",
+"w": "en:Bari"
+},
+"bari|Strada delle Orecchiette": {
+"f": "Orecchiette al Pomodoro.jpg",
+"w": "en:Orecchiette"
+},
+"bari|Lungomare Nazario Sauro": {},
+"bari|Zoosafari di Fasano": {},
+"bari|Castello Svevo": {
+"f": "Senza titolo (44 di 401).jpg",
+"w": "en:Castello Normanno-Svevo (Bari)"
+},
+"matera|Sasso Barisano": {
+"f": "Matera boenisch nov 2005.jpg",
+"w": "en:Sassi di Matera"
+},
+"matera|Sasso Caveoso": {
+"f": "Matera boenisch nov 2005.jpg",
+"w": "en:Sassi di Matera"
+},
+"matera|Belvedere di Murgia Timone": {
+"f": "Cittadimatera1.jpg",
+"w": "en:Matera"
+},
+"matera|Parco della Murgia Materana": {},
+"matera|Santa Maria de Idris": {},
+"lecce|Pasticciotto e caffè leccese": {
+"f": "Pasticciotto galatina.jpg",
+"w": "en:Pasticciotto"
+},
+"palermo|Spettacolo dell'Opera dei Pupi": {
+"f": "Angelica et Carlo Magno-Lipari.jpg",
+"w": "en:Opera dei Pupi"
+},
+"catania|La Pescheria": {},
+"catania|Street food: arancini e cipolline": {
+"f": "Arancini 002.jpg",
+"w": "en:Arancini"
+},
+"siracusa|Mercato di Ortigia": {
+"f": "Siracuse OrtigiaSeafront 010 2007.jpg",
+"w": "en:Ortygia"
+},
+"siracusa|Riserva di Vendicari": {
+"f": "Natural Reserve Vendicari Noto Sicilia Italy - Creative Commons by gnuckx (5788596441).jpg",
+"w": "en:Riserva naturale orientata Oasi Faunistica di Vendicari"
+},
+"torino|Bicerin e cioccolato": {
+"f": "Bicerin.jpg",
+"w": "en:Bicerin"
+},
+"siena|Orto de' Pecci": {},
+"siena|Enoteca e dolci senesi": {
+"f": "Panforte, Firenze.jpg",
+"w": "en:Panforte"
+},
+"valencia|Città delle Arti e delle Scienze": {
+"f": "20211115.Valencia.-048.jpg",
+"w": "en:City of Arts and Sciences"
+},
+"valencia|Museo delle Scienze": {
+"f": "Sciences museum of valencia.jpg",
+"w": "en:Museu de les Ciències Príncipe Felipe"
+},
+"valencia|Horchata da Santa Catalina": {
+"f": "Benifaió - Orxata.jpg",
+"w": "en:Horchata"
+},
+"maiorca|Mercat de l'Olivar": {},
+"maiorca|Cala Mondragó": {},
+"porto|Francesinha": {
+"f": "Francesinha especial 41.jpg",
+"w": "en:Francesinha"
+},
+"porto|Crociera dei sei ponti": {
+"f": "Puente Don Luis I, Oporto, Portugal, 2012-05-09, DD 02.JPG",
+"w": "en:Dom Luís I Bridge"
+},
+"santorini|Spiaggia Rossa": {
+"f": "Santoríni aerial.jpg",
+"w": "en:Santorini"
+},
+"santorini|Gita in barca al vulcano": {
+"f": "Nea Kameni.jpg",
+"w": "en:Nea Kameni"
+},
+"budapest|Crociera serale sul Danubio": {
+"f": "Hungarian Parliament Building 2023-9.jpg",
+"w": "en:Hungarian Parliament Building"
+},
+"salisburgo|Spettacolo delle marionette": {
+"f": "Marionettentheater-Monumento 5132.JPG",
+"w": "en:Salzburg Marionette Theatre"
+},
+"salisburgo|Concerto o Festival di Salisburgo": {
+"f": "Salzburger Festspiele 2012 - Jedermann.jpg",
+"w": "en:Salzburg Festival"
+},
+"zurigo|Lago di Zurigo e battello": {
+"f": "Zuerichsee.jpg",
+"w": "en:Lake Zurich"
+},
+"zurigo|Fonduta al Niederdorf": {
+"f": "Fondue dish.jpg",
+"w": "en:Fondue"
+},
+"bruxelles|Museo Horta": {
+"f": "Hortamuseum.tif",
+"w": "en:Horta Museum"
+},
+"bruges|Giro in barca sui canali": {
+"f": "Brugge-CanalRozenhoedkaai.JPG",
+"w": "en:Bruges"
+},
+"copenaghen|La Sirenetta": {},
+"copenaghen|Giardino del Re": {
+"f": "Kbh Rosenborg Slott 2.jpg",
+"w": "en:Rosenborg Castle Gardens"
+},
+"copenaghen|Giro in barca dei canali": {
+"f": "Nyhavn Copenhagen 2.jpg",
+"w": "en:Nyhavn"
+},
+"edimburgo|Spiaggia di Portobello": {},
+"nizza|Collina del Castello": {
+"f": "Dscn0062-nice-port-castle-hill crop 1200x600.jpg",
+"w": "en:Castle of Nice"
+},
+"nizza|Socca da Chez Pipo": {
+"f": "La Farinata di ceci.jpg",
+"w": "en:Farinata"
+},
+"dubrovnik|Penisola di Lapad": {},
+"dubrovnik|Buža Bar": {},
+"malta|Laguna Blu di Comino": {
+"f": "BirdsEyeView of Comino.jpg",
+"w": "en:Comino"
+},
+"malta|Palazzo del Gran Maestro": {
+"f": "Valletta St Johns square Malta 2014 3.jpg",
+"w": "en:Grandmaster's Palace, Valletta"
+},
+"reykjavik|Harpa": {
+"f": "*Das Opern- und Konzerthaus in Reykjavik. 04.jpg",
+"w": "en:Harpa (concert hall)"
+},
+"reykjavik|Viaggiatore del Sole": {
+"f": "Rocks on the coast in Reykjavík.JPG",
+"w": "en:The Sun Voyager"
+},
+"reykjavik|Perlan": {
+"f": "20190623 Perlan 8841 (48469867211).jpg",
+"w": "en:Perlan"
+},
+"reykjavik|Avvistamento balene": {
+"f": "Southern right whale7.jpg",
+"w": "en:Whale watching"
+},
+"reykjavik|Caccia all'aurora boreale": {
+"f": "Northern lights in Tromsoe.jpg",
+"w": "en:Aurora"
+},
+"reykjavik|Blue Lagoon": {
+"f": "Blue Lagoon 2012-08-23 (4).JPG",
+"w": "en:Blue Lagoon (geothermal spa)"
+},
+"reykjavik|FlyOver Iceland": {},
+"taipei|Tempio di Longshan": {
+"f": "台北市艋舺龍山寺.jpg",
+"w": "en:Longshan Temple (Taipei)"
+},
+"taipei|Din Tai Fung e i ravioli": {
+"f": "Xiao Long Bao at Nanxiang Mantou Dian 1.jpg",
+"w": "en:Xiaolongbao"
+},
+"taipei|Parco di Da'an": {
+"f": "Daan Park Ecological Pool West Zone.jpg",
+"w": "en:Daan Forest Park"
+},
+"hanoi|Marionette sull'acqua": {
+"f": "Puppettheatre.JPG",
+"w": "en:Water puppetry"
+},
+"hanoi|Cittadella Imperiale": {
+"f": "Flag tower, Hanoi.jpg",
+"w": "en:Flag Tower of Hanoi"
+},
+"bali|Porte del Paradiso di Lempuyang": {
+"f": "Bali Pura Lempuyang Luhur.jpg",
+"w": "en:Pura Penataran Agung Lempuyang"
+},
+"kualalumpur|KL Forest Eco Park": {},
+"marrakech|Maison de la Photographie": {},
+"marrakech|Deserto di Agafay": {},
+"marrakech|Souk della Medina": {},
+"cairo|Museo della Civiltà Egizia": {
+"f": "NMEC-MainEntrance.jpg",
+"w": "en:National Museum of Egyptian Civilization"
+},
+"cairo|Giro in feluca sul Nilo": {
+"f": "Felucca R02.jpg",
+"w": "en:Felucca"
+},
+"cairo|Alessandria": {
+"f": "Alexandria Egypt (235108463).jpeg",
+"w": "en:Citadel of Qaitbay"
+},
+"lasvegas|Spettacolo del Cirque du Soleil": {},
+"losangeles|Visita agli studi Warner Bros.": {
+"f": "Vattentornet vid Warner Bros.jpg",
+"w": "en:Warner Bros. Studios Burbank"
+},
+"miami|Panino cubano al Versailles": {
+"f": "Cuban mix.jpg",
+"w": "en:Cuban sandwich"
+},
+"chicago|Pizza deep dish": {
+"f": "Giordano's Deep Dish Pizza.jpg",
+"w": "en:Deep-dish pizza"
+},
+"chicago|Millennium Park e Cloud Gate": {
+"f": "2005-10-13 2880x1920 chicago above millennium park.jpg",
+"w": "en:Millennium Park"
+},
+"washington|Museo Afroamericano": {
+"f": "Smithsonian-nmaahc-outside-20160720.jpg",
+"w": "en:National Museum of African American History and Culture"
+},
+"washington|Museo dell'Olocausto": {
+"f": "United States Holocaust Memorial Museum.jpeg",
+"w": "en:United States Holocaust Memorial Museum"
+},
+"washington|Museo delle Spie": {
+"f": "2019 International Spy Museum 02.jpg",
+"w": "en:International Spy Museum"
+},
+"cittadelmessico|Palazzo Nazionale": {
+"f": "Palacio Nacional, México D.F., México, 2013-10-16, DD 119.JPG",
+"w": "en:National Palace (Mexico)"
+},
+"rio|Museo d'Arte di Rio": {
+"f": "Praça Mauá 11 2015 Rio 708.JPG",
+"w": "en:Museu de Arte do Rio"
+},
+"rio|Boulevard Olímpico e murale Etnias": {},
+"rio|Cattedrale Metropolitana": {
+"f": "Catedral Rio de Janeiro.jpg",
+"w": "en:Rio de Janeiro Cathedral"
+},
+"rio|Fiera hippie di Ipanema": {
+"f": "Ipaneman beach Rio de Janeirossa.jpg",
+"w": "en:Ipanema"
+},
+"buenosaires|Spettacolo di tango": {
+"f": "Tango BuenosAires.jpg",
+"w": "en:Argentine tango"
+},
+"buenosaires|Milonga": {},
+"buenosaires|Cena in parrilla": {
+"f": "Argentinean asado.jpg",
+"w": "en:Asado"
+},
+"avana|Museo del Rum": {},
+"avana|Parque Almendares": {},
+"avana|Callejón de Hamel": {},
+"sydney|Museo d'Arte Contemporanea": {
+"f": "SydneyMuseumContemporaryArt gobeirne.jpg",
+"w": "en:Museum of Contemporary Art Australia"
+},
+"trieste|Tram di Opicina": {
+"f": "Trieste tram 407.JPG",
+"w": "en:Trieste–Opicina tramway"
+},
+"londra|Sky Garden": {
+"f": "Walkie-Talkie, Londres, Inglaterra, 2014-08-11, DD 098.JPG",
+"w": "en:20 Fenchurch Street"
+},
+"londra|Camden Market": {
+"f": "London - Camden Town by Horst Michael Lechner.jpg",
+"w": "en:Camden Market"
+},
+"milano|Bergamo Alta": {
+"f": "The Upper City of Bergamo. View from Via al Castello. Italy.jpg",
+"w": "en:Bergamo"
+},
+"siviglia|Spettacolo di flamenco": {},
+"praga|Torre della TV di Žižkov": {
+"f": "Žižkov tv tower.jpg",
+"w": "en:Žižkov Television Tower"
+},
+"barcellona|Mirador de Colom": {
+"f": "Monument a Colom 2.jpg",
+"w": "en:Columbus Monument, Barcelona"
+},
+"lisbona|Panteão Nacional": {},
+"lisbona|Spiaggia di Carcavelos": {},
+"osaka|Den Den Town": {},
+"santorini|Baia di Ammoudi": {},
+"kyoto|Boschetto di bambù di Arashiyama": {
+"f": "2021 Sagano Bamboo forest in Arashiyama, Kyoto, Japan.jpg",
+"w": "en:Bamboo Forest (Kyoto)"
+},
+"hongkong|Tram «Ding Ding»": {
+"f": "13-08-09-hongkong-by-RalfR-023.jpg",
+"w": "en:Hong Kong Tramways"
+},
+"roma|MAXXI": {},
+"newyork|Edge": {},
+"venezia|Libreria Acqua Alta": {},
+"praga|DOX": {},
+"madrid|Barrio de las Letras": {},
+"madrid|La Latina e Cava Baja": {},
+"lisbona|LX Factory": {},
+"lisbona|Time Out Market": {},
+"lisbona|Mouraria": {},
+"berlino|Markthalle Neun": {},
+"seul|N Seoul Tower": {},
+"pechino|Ghost Street (Guijie)": {},
+"shanghai|Parco del Secolo": {},
+"hongkong|Tempio di Man Mo": {},
+"bangkok|Rooftop bar Lebua": {},
+"bangkok|Talat Noi": {},
+"bangkok|Or Tor Kor Market": {},
+"singapore|Maxwell Food Centre": {},
+"singapore|Katong e Joo Chiat": {},
+"dubai|Al Fahidi e attraversata in abra": {},
+"dubai|Safari nel deserto": {},
+"dubai|Etihad Museum": {},
+"dubai|Opera di Dubai": {},
+"datong|Muro dei Nove Draghi": {},
+"palermo|Museo delle Marionette": {},
+"catania|Monastero dei Benedettini": {},
+"catania|Via Etnea": {},
+"torino|Mercato di Porta Palazzo": {},
+"valencia|Barrio del Carmen": {},
+"valencia|Torri di Serranos": {},
+"maiorca|Bagni arabi": {},
+"porto|Giardini del Palazzo di Cristallo": {},
+"atene|Centro culturale Stavros Niarchos": {},
+"atene|Mercato Centrale di Varvakios": {},
+"salisburgo|Casa della Natura": {},
+"salisburgo|Residenza di Mozart": {},
+"zurigo|Altstadt": {},
+"bruges|Minnewater": {},
+"stoccolma|Fotografiska": {},
+"stoccolma|Museo dei Vichinghi": {},
+"stoccolma|Östermalms Saluhall": {},
+"edimburgo|Victoria Street e Grassmarket": {},
+"nizza|Città Vecchia": {},
+"nizza|MAMAC": {},
+"nizza|Cattedrale russa": {},
+"nizza|Porto Lympia": {},
+"dubrovnik|Monastero domenicano": {},
+"dubrovnik|Scalinata dei Gesuiti": {},
+"taipei|Elephant Mountain": {},
+"hanoi|Egg coffee al Café Giang": {},
+"bali|Tempio di Saraswati": {},
+"bali|Danza Kecak e Barong": {},
+"bali|Waterbom": {},
+"kualalumpur|Little India di Brickfields": {},
+"marrakech|Giardino Segreto": {},
+"miami|Museo Frost della Scienza": {},
+"miami|Wynwood Walls": {},
+"sydney|Passeggiata Bondi-Coogee": {},
+"cinqueterre|Il Gigante di Monterosso": {},
+"istanbul|Isole dei Principi (Büyükada)": {},
+"siviglia|Italica": {},
+"nizza|Monastero e giardini di Cimiez": {},
+"losangeles|Mulholland Drive": {},
+"miami|Brickell": {},
+"monaco|Residenz": {
+"f": "München - Residenz - Königsbau - Südfassade - Max-Joseph-Platz mit Denkmal für König Max I. Joseph.jpg",
+"w": ""
+},
+"lasvegas|Museo del Neon": {
+"f": "Neon Museum Las Vegas walkway.jpg",
+"w": ""
+}
+}

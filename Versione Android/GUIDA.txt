@@ -31,6 +31,6 @@ nella cartella del progetto.
 
 DA SAPERE
 - E' gratis e non passa dagli store: nessuna licenza, nessun costo.
-- Funziona anche senza internet (tranne Google Maps e i caratteri grafici).
+- Funziona anche senza internet (tranne le foto, Google Maps e i caratteri grafici).
 - I viaggi salvati restano sul telefono.
 - "Scarica PDF" crea l'itinerario da stampare o mandare su WhatsApp.

@@ -24,7 +24,7 @@ _i = _i[_i.index('const INFO='):_i.index('if (typeof module')].strip()
 def _js(f, start):
     t = open(os.path.join(ROOT, 'scripts', f), encoding='utf-8').read()
     return t[t.index(start):t.index('if (typeof module')].strip()
-_i = _i + '\n' + _js('prezzi.js', 'const PREZZI=') + '\n' + _js('citta-info.js', 'const CINFO=') + '\n' + _js('citta-nuove.js', 'const PIU=')
+_i = _i + '\n' + _js('prezzi.js', 'const PREZZI=') + '\n' + _js('citta-info.js', 'const CINFO=') + '\n' + _js('citta-nuove.js', 'const PIU=') + '\n' + _js('foto.js', 'const FOTO=')
 _block = ('/*LUOGHI-EXTRA*/\n' + _x + '\n' + _i +
           '\nfor(const k in MORE)if(CITIES[k])CITIES[k].p.push(...MORE[k]);\nObject.assign(CITIES,NUOVE);\nfor(const k in PIU.agg)CITIES[k].p.push(...PIU.agg[k]);Object.assign(CITIES,PIU.citta);Object.assign(CINFO,PIU.cinfo);\nfor(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...A[k],...B[k]};\n/*FINE-LUOGHI-EXTRA*/')
 _h, n = re.subn(r'/\*LUOGHI-EXTRA\*/[\s\S]*?/\*FINE-LUOGHI-EXTRA\*/', lambda m: _block, _h)
@@ -83,7 +83,7 @@ bisogna chiuderla e riaprirla un paio di volte.
 GUIDE_NOTES = """
 DA SAPERE
 - E' gratis e non passa dagli store: nessuna licenza, nessun costo.
-- Funziona anche senza internet (tranne Google Maps e i caratteri grafici).
+- Funziona anche senza internet (tranne le foto, Google Maps e i caratteri grafici).
 - I viaggi salvati restano sul telefono.
 - "Scarica PDF" crea l'itinerario da stampare o mandare su WhatsApp.
 """
