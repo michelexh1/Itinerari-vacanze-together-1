@@ -421,6 +421,7 @@ input,select{border-width:1px;border-radius:12px;background:light-dark(#fbfcfe,#
 #stops .stop .n{position:relative;z-index:1;box-shadow:0 0 0 4px var(--card),0 6px 14px -6px rgba(0,0,0,.45)}
 #stops .stop:not(:last-of-type)::before{content:"";position:absolute;left:17px;top:96px;bottom:-44px;border-left:2px dashed var(--line)}
 .ggc{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:9px 12px;border-radius:12px;background:light-dark(#e9f7f1,#12302a);font-size:14px;line-height:1.4;color:var(--ink)}.ggc.po{background:light-dark(#fff3da,#392c10)}.ggc span{flex:1 1 220px}
+.fareb{scroll-margin-top:90px}.farh{display:flex;align-items:center;justify-content:space-between;gap:12px}.farh h2{margin:0;outline:none}
 .stopd{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--ink)}
 .stopd svg{color:var(--link)}
 .addc{border-style:dashed!important;width:100%;color:var(--mut)}
@@ -615,6 +616,7 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
       <button class="btn glass" id="optBtn" type="button">Riottimizza</button>
       <button class="btn glass" id="undoBtn" type="button">Annulla</button>
       <button class="btn glass" id="saveBtn" type="button" hidden>Salva</button>
+      <button class="btn glass" id="fareBtn" type="button" aria-controls="fareB" aria-expanded="false" hidden></button>
      </div>
     </div>
    </div>
@@ -622,6 +624,7 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
   </div></div>
   <div class="wrap">
    <p class="note" id="sampleNote" style="margin:14px 0 0" hidden>Esempio di partenza: Roma 3 giorni e Firenze 2 giorni. Vai su «Viaggio» per creare il tuo.</p>
+   <div class="fareb" id="fareB" hidden></div>
    <div id="planWarn"></div>
    <nav class="daysnav" id="daysnav" aria-label="Giorni"></nav>
    <div id="days"></div>
@@ -4078,7 +4081,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "2.8", "d": "16 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "2.9", "d": "16 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 const ALIAS={rome:"roma",paris:"parigi",london:"londra",barcelona:"barcellona","new york":"newyork","new york city":"newyork",nyc:"newyork",florence:"firenze",venice:"venezia",prague:"praga",praha:"praga",lisbon:"lisbona",lisboa:"lisbona",milan:"milano",berlin:"berlino",wien:"vienna",naples:"napoli",seoul:"seul",beijing:"pechino",peking:"pechino",shanghai:"shanghai","hong kong":"hongkong",hongkong:"hongkong",bangkok:"bangkok",singapore:"singapore",singapur:"singapore",dubai:"dubai",tokio:"tokyo",tokyo:"tokyo",kyoto:"kyoto",istambul:"istanbul",stambul:"istanbul",costantinopoli:"istanbul",constantinople:"istanbul",bisanzio:"istanbul",lisbonne:"lisbona",barcelone:"barcellona",venise:"venezia",venedig:"venezia",florenz:"firenze",mailand:"milano",neapel:"napoli",rom:"roma",londres:"londra",madrid:"madrid",amsterdam:"amsterdam",prag:"praga",vienne:"vienna",berlino:"berlino",tokio:"tokyo",seoul:"seul",pekino:"pechino",bejing:"pechino",shangai:"shanghai",bangok:"bangkok",ny:"newyork","nuova york":"newyork",manhattan:"newyork",dubay:"dubai",singapor:"singapore",honkong:"hongkong","hong-kong":"hongkong",datung:"datong"};
@@ -4230,11 +4233,17 @@ function daFare(){const L=paesiV(),est=L.filter(P=>P.k!=="ITA"),o=[];
   o.push(["foto","Foto di passaporto, biglietti e assicurazione","Una copia sul telefono e una mandata a qualcuno a casa.",""])}
  const ad=est.filter(P=>P.c.ad);if(ad.length)o.push(["ad","Adattatore per le prese","Serve in: "+ad.map(P=>P.n).join(", ")+". Porta anche una batteria portatile: in aereo va nel bagaglio a mano.",""]);
  return o}
-function renderCons(){const L=paesiV(),F=S.fatti||{},D=daFare(),n=D.filter(x=>F[x[0]]).length,fuori=S.stops.filter(s=>s.status==="ok"&&!L.some(P=>P.s.some(y=>y.key===s.key)));
+/* la lista sta in Itinerario, dietro un tasto: si apre solo quando serve */
+let FARE=false;
+function renderFare(){const F=S.fatti||{},D=daFare(),n=D.filter(x=>F[x[0]]).length,b=$("#fareBtn"),B=$("#fareB");
+ b.hidden=!D.length;b.textContent="Da fare a casa · "+(D.length&&n===D.length?"tutto fatto":n+" di "+D.length);const ap=FARE&&!!D.length;b.setAttribute("aria-expanded",String(ap));B.hidden=!ap;
+ B.innerHTML=ap?`<div class="box" style="margin-top:20px"><div class="farh"><h2 id="fareT" tabindex="-1">Da fare a casa</h2><button class="btn sm" id="fareX" type="button">Chiudi</button></div><p class="note" id="consT" aria-live="polite">${n} di ${D.length} fatti</p><div class="cbar"><i style="width:${n/D.length*100}%"></i></div><ul class="chk">${D.map(x=>`<li class="${F[x[0]]?"ok":""}"><input type="checkbox" id="ck${x[0]}" data-ck="${x[0]}"${F[x[0]]?" checked":""}><label for="ck${x[0]}">${esc(x[1])}${x[2]?`<span class="note">${esc(x[2])}</span>`:""}</label>${x[3]?`<a class="btn sm" href="${x[3]}" target="_blank" rel="noopener">${x[4]} ${IC.ext}</a>`:""}</li>`).join("")}</ul></div>`:""}
+document.addEventListener("click",e=>{const a=e.target.closest("#fareBtn"),x=e.target.closest("#fareX");if(!a&&!x)return;FARE=!!a&&!FARE;renderFare();
+ if(FARE){$("#fareB").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});$("#fareT").focus({preventScroll:true})}else $("#fareBtn").focus()});
+function renderCons(){const L=paesiV(),fuori=S.stops.filter(s=>s.status==="ok"&&!L.some(P=>P.s.some(y=>y.key===s.key)));
  const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul>`,bl=(t,h)=>h?`<div><h4>${t}</h4>${h}</div>`:"";
  const visti=new Map([...document.querySelectorAll("#consB .cpa")].map(d=>[d.dataset.k,d.open]));
- $("#consB").innerHTML=`<div style="padding-top:30px"><h1 style="font-size:clamp(32px,4.6vw,48px)">Prima di partire</h1><p class="lead">Cosa preparare e cosa sapere${L.length?": "+esc(L.map(P=>P.n).join(", ")):""}. Spunta quello che hai già fatto: resta salvato.</p></div>`
- +(D.length?`<div class="box" style="margin-top:20px"><h2>Da fare a casa</h2><p class="note" id="consT" aria-live="polite">${n} di ${D.length} fatti</p><div class="cbar"><i style="width:${n/D.length*100}%"></i></div><ul class="chk">${D.map(x=>`<li class="${F[x[0]]?"ok":""}"><input type="checkbox" id="ck${x[0]}" data-ck="${x[0]}"${F[x[0]]?" checked":""}><label for="ck${x[0]}">${esc(x[1])}${x[2]?`<span class="note">${esc(x[2])}</span>`:""}</label>${x[3]?`<a class="btn sm" href="${x[3]}" target="_blank" rel="noopener">${x[4]} ${IC.ext}</a>`:""}</li>`).join("")}</ul></div>`:"")
+ $("#consB").innerHTML=`<div style="padding-top:30px"><h1 style="font-size:clamp(32px,4.6vw,48px)">Prima di partire</h1><p class="lead">Cosa sapere${L.length?" su "+esc(L.map(P=>P.n).join(", ")):""}: app, pagamenti, documenti e abitudini del posto.</p></div>`
  +L.map((P,i)=>{const c=P.c,tip=P.s.filter(s=>CINFO[s.key]?.tip).map(s=>`<b>${esc(s.city)}:</b> ${esc(CINFO[s.key].tip)}`),op=visti.has(P.k)?visti.get(P.k):L.length<3||!i;
   return`<details class="box cpa" data-k="${P.k}"${op?" open":""}><summary>${esc(P.n)}<small>${esc(P.s.map(s=>s.city).join(", "))}${P.k==="ITA"?"":" · "+esc(oreP(P))}</small></summary>${c.av?`<p class="cav">${esc(c.av)}</p>`:""}<div class="cgr">`
   +bl("App da scaricare",ul(c.app.map(a=>`<b>${esc(a[0])}</b>: ${esc(a[1])}`)))+bl("Come si paga",ul(c.soldi.map(esc)))+(P.k==="ITA"?"":bl("Documenti",ul(c.doc.map(esc))))
@@ -4242,8 +4251,8 @@ function renderCons(){const L=paesiV(),F=S.fatti||{},D=daFare(),n=D.filter(x=>F[
   +bl("Buono a sapersi",ul(c.usi.map(esc)))+bl("Nelle tue città",tip.length?ul(tip):"")+`</div>`
   +(P.k==="ITA"?"":`<p class="note" style="margin-top:16px">${S.paese?`<b>Attenzione:</b> documenti e visti qui sopra valgono per il passaporto italiano. Per chi ha il passaporto di ${esc(S.paese)} possono essere diversi: chiedete all'ambasciata di ${esc(P.n)} in Italia. `:"Documenti e visti valgono per chi ha il passaporto italiano. "}Controllati a ${CONSD} sulle schede della Farnesina: le regole cambiano, riguarda la scheda prima di prenotare.</p><a class="btn sm" href="https://www.viaggiaresicuri.it/schede_paese/pdf/${P.k}.pdf" target="_blank" rel="noopener">Scheda ufficiale · ${esc(P.n)} ${IC.ext}</a>`)+`</details>`}).join("")
  +(fuori.length?`<div class="box" style="margin-top:16px"><h2>${esc(fuori.map(s=>s.city).join(", "))}</h2><p>Per ${fuori.length>1?"queste città":"questa città"} non ho ancora i consigli. Trovi documenti, salute e sicurezza sul sito della Farnesina.</p><a class="btn sm" href="https://www.viaggiaresicuri.it" target="_blank" rel="noopener">Viaggiare Sicuri ${IC.ext}</a></div>`:"");
- $("#consN").textContent=D.length&&n===D.length?"Tutto pronto: buon viaggio!":"Puoi tornare qui quando vuoi.";$("#consBtn").textContent=S.plan?.length&&!S.stale?"Vai all'itinerario →":"Scegli i luoghi da vedere →"}
-document.addEventListener("change",e=>{const k=e.target.dataset?.ck;if(!k)return;S.fatti={...(S.fatti||{})};if(e.target.checked)S.fatti[k]=1;else delete S.fatti[k];persist();renderCons();document.getElementById("ck"+k)?.focus({preventScroll:true})});
+ $("#consN").textContent="La lista delle cose da fare a casa è in «Itinerario».";$("#consBtn").textContent=S.plan?.length&&!S.stale?"Vai all'itinerario →":"Scegli i luoghi da vedere →"}
+document.addEventListener("change",e=>{const k=e.target.dataset?.ck;if(!k)return;S.fatti={...(S.fatti||{})};if(e.target.checked)S.fatti[k]=1;else delete S.fatti[k];persist();renderFare();document.getElementById("ck"+k)?.focus({preventScroll:true})});
 document.addEventListener("click",e=>{if(e.target.closest("#consBtn"))go(S.plan?.length&&!S.stale?"itinerario":"luoghi")});
 function cityInfoHtml(si){const s=S.stops[si],ci=s.key&&CINFO[s.key];if(!ci)return"";
  const item=(x,k)=>`<li><b>${esc(x[0])}</b>${x[1]?`<button type="button" class="loc" data-tz="${esc(x[1])}" data-tn="${esc(x[0]+" · "+s.city)}" title="Mostra al tassista">${esc(x[1])}</button>`:""}<span class="note">${esc(x[2]||"")}</span>${telA(x[3],"Chiama")}${telA(x[4],"Emergenze")}<a class="btn sm" href="${x[5]||x[3]&&!s.cn?"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(x[5]?x[5]+", "+s.city:x[0]+", "+x[2]):mapSearch(s.cn,x[1]||x[0],s.city)}" target="_blank" rel="noopener">Mappa ${IC.ext}</a></li>`;
@@ -5465,7 +5474,7 @@ let vistaF="";function show(){passi();if(!pronto(location.hash.slice(1)))history
  if(vistaF!==v){svuotaFoto();vistaF=v}
  document.querySelectorAll("main>section").forEach(s=>s.hidden=s.id!=="v-"+v);
  document.querySelectorAll("nav.steps a").forEach(a=>{if(a.dataset.v===v){a.setAttribute("aria-current","page");const N=a.parentElement;N.scrollLeft=a.offsetLeft-N.offsetLeft-(N.clientWidth-a.offsetWidth)/2}else a.removeAttribute("aria-current")});
- if(v==="viaggio")renderTrip();if(v==="consigli")renderCons();if(v==="luoghi")renderPlaces();if(v==="itinerario"){aggiorna();renderPlan()}if(v==="prenotazioni")renderPren();window.scrollTo(0,0)}
+ if(v==="viaggio")renderTrip();if(v==="consigli")renderCons();if(v==="luoghi")renderPlaces();if(v!=="itinerario")FARE=false;if(v==="itinerario"){aggiorna();renderPlan();renderFare()}if(v==="prenotazioni")renderPren();window.scrollTo(0,0)}
 addEventListener("hashchange",show);
 if(!APP&&location.protocol==="https:"&&"serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 if(APP)document.addEventListener("click",e=>{const a=e.target.closest("a[href^='http']");if(!a)return;e.preventDefault();location.href=a.href},true);
