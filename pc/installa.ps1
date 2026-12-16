@@ -19,17 +19,23 @@ New-Item -ItemType Directory -Force -Path $Dest | Out-Null
 $appDir = Join-Path $Dest 'app'
 if (Test-Path $appDir) { Remove-Item -Recurse -Force $appDir }
 Copy-Item -Recurse -Force $src $appDir
+# Windows riconosce l'app dalla fine dell'indirizzo: con un nome tutto suo non si confonde con altre app
+# (i viaggi salvati restano: sono legati alla cartella "dati", non al nome della pagina)
+Rename-Item (Join-Path $appDir 'index.html') 'itinerari.html'
 New-Item -ItemType Directory -Force -Path (Join-Path $Dest 'dati') | Out-Null
 Copy-Item -Force (Join-Path $PSScriptRoot 'disinstalla.ps1') (Join-Path $Dest 'disinstalla.ps1')
 
-$url = 'file:///' + ((Join-Path $appDir 'index.html') -replace '\\','/' -replace ' ','%20')
-$launchArgs = "--app=`"$url`" --user-data-dir=`"$(Join-Path $Dest 'dati')`" --no-first-run --no-default-browser-check --disable-sync --disable-features=Translate,TranslateUI --window-size=1200,860"
+$url = 'file:///' + ((Join-Path $appDir 'itinerari.html') -replace '\\','/' -replace ' ','%20')
+$launchArgs = "--app=`"$url`" --user-data-dir=`"$(Join-Path $Dest 'dati')`" --no-first-run --disable-sync --disable-features=Translate --window-size=1200,860"
 Set-Content -Path (Join-Path $Dest 'avvio.txt') -Value "$browser`r`n$launchArgs" -Encoding UTF8
 
 if (-not $NoShortcuts) {
   $sh = New-Object -ComObject WScript.Shell
   foreach ($dir in @([Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('Programs'))) {
-    $lnk = $sh.CreateShortcut((Join-Path $dir 'Itinerari di viaggio.lnk'))
+    # da zero: Edge scrive nei collegamenti vecchi un segno che confonde l'icona nella barra
+    $f = Join-Path $dir 'Itinerari di viaggio.lnk'
+    if (Test-Path $f) { Remove-Item -Force $f }
+    $lnk = $sh.CreateShortcut($f)
     $lnk.TargetPath = $browser
     $lnk.Arguments = $launchArgs
     $lnk.IconLocation = (Join-Path $appDir 'icon.ico') + ',0'
