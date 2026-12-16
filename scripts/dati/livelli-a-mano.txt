@@ -1,0 +1,118 @@
+# Gruppo dei luoghi deciso a mano: 1 imperdibili, 2 molto visitate, 3 di nicchia, 4 fuori dai circuiti
+roma 2: Musei Capitolini | Villa Borghese e terrazza del Pincio | Santa Maria Maggiore | San Giovanni in Laterano | Bocca della Verità | Circo Massimo | Tivoli: Villa d'Este e Villa Adriana
+roma 3: Ostia Antica | Gianicolo
+parigi 2: Quartiere Latino e Pantheon | Catacombe | Île de la Cité e Pont Neuf | Pont Alexandre III | Galeries Lafayette | Centre Pompidou | Moulin Rouge | Musée de l'Orangerie | Cimitero del Père-Lachaise
+parigi 3: Mercato delle pulci di Saint-Ouen | Musée du quai Branly | Saint-Sulpice | La Défense e Grande Arche | Canal Saint-Martin
+londra 2: Soho e Piccadilly Circus | Victoria and Albert Museum | Camden Market | Notting Hill e Portobello Road | Science Museum | Kensington Palace e Gardens | The Shard | Madame Tussauds | Stonehenge | Sky Garden | Greenwich | Warner Bros. Studio Tour Harry Potter | Castello di Windsor
+londra 3: Abbey Road | Kew Gardens | Tate Britain | Stadio di Wembley | Leadenhall Market
+barcellona 2: Montjuïc e Castello | MNAC | Fontana Magica di Montjuïc | Parc de la Ciutadella | Recinto Modernista di Sant Pau | Spotify Camp Nou | Arc de Triomf | Port Vell e Rambla de Mar | Tibidabo | Bunkers del Carmel | Montserrat | PortAventura
+barcellona 3: Mirador de Colom | Poble Espanyol | Monastero di Pedralbes
+newyork 2: Chelsea Market | Vessel e Hudson Yards | DUMBO | Greenwich Village e Washington Square | SoHo | Museo di Storia Naturale | Chrysler Building | Flatiron Building | St. Patrick's Cathedral | Little Italy e Chinatown | Guggenheim Museum
+newyork 3: Whitney Museum | Coney Island | Brooklyn Museum | Yankee Stadium | Intrepid Museum | Little Island | Williamsburg | Woodbury Common Outlet
+firenze 2: Santa Maria Novella | Cappelle Medicee | Museo del Bargello | San Miniato al Monte | Oltrarno e Santo Spirito
+firenze 3: Fiesole | Orsanmichele
+venezia 2: Murano | Burano | Libreria Acqua Alta | Basilica dei Frari | Teatro La Fenice
+venezia 3: Ca' d'Oro | Torcello
+amsterdam 2: Nove Stradine | Quartiere a luci rosse e Oude Kerk | Heineken Experience | A'DAM Lookout | Museo Stedelijk | Casa di Rembrandt | Keukenhof | Volendam e Marken
+amsterdam 3: Moco Museum | Magere Brug | Amsterdam Noord e EYE | Museo Marittimo
+istanbul 2: Ortaköy | Balat e Fener | Üsküdar | Isole dei Principi (Büyükada) | Musei Archeologici | San Salvatore in Chora | Kadıköy
+istanbul 3: Palazzo di Beylerbeyi | Mura di Teodosio
+praga 2: Torre delle Polveri e Casa Municipale | Collina di Petřín | Monastero di Strahov | Museo Nazionale | Vyšehrad | Isola di Kampa | Museo Kafka | Český Krumlov
+praga 3: Letná | Loreta | U Fleků | Castello di Karlštejn | Kutná Hora
+madrid 2: Tempio di Debod | Plaza de Cibeles | El Rastro | Palacio de Cristal | La Latina e Cava Baja | Puerta de Alcalá | Chocolatería San Ginés | Segovia
+madrid 3: Malasaña | Chueca | Museo Sorolla | Plaza de España | El Escorial | Museo Arqueológico Nacional | Real Jardín Botánico
+lisbona 2: LX Factory | MAAT | Time Out Market | Miradouro da Senhora do Monte | Sé (Cattedrale) | Convento do Carmo | Cristo Rei | Cascais
+lisbona 3: Museo Nazionale dell'Azulejo | Panteão Nacional | Feira da Ladra | Príncipe Real | Parque Eduardo VII | Mouraria
+milano 2: Basilica di Sant'Ambrogio | Quadrilatero della moda | Museo del Novecento | Porta Nuova e Bosco Verticale | Cimitero Monumentale | Palazzo Reale | Colonne di San Lorenzo | Bergamo Alta
+milano 3: Fondazione Prada | Museo Poldi Pezzoli | Isola | CityLife
+berlino 2: Topografia del Terrore | Potsdamer Platz | Tiergarten e Colonna della Vittoria | Museo Ebraico | Castello di Charlottenburg | Chiesa della Memoria | Oberbaumbrücke | KaDeWe
+berlino 3: Kreuzberg | Prenzlauer Berg | Mauerpark | Tempelhofer Feld | Gemäldegalerie | Memoriale di Sachsenhausen | Treptower Park e memoriale sovietico | Nikolaiviertel
+vienna 2: Biblioteca Nazionale (Prunksaal) | MuseumsQuartier e Museo Leopold | Chiesa di San Carlo | Rathaus e Ring | Café Central | Hundertwasserhaus | Museo di Storia Naturale | Scuola di equitazione spagnola | Café Sacher
+vienna 3: Stadtpark | Peterskirche | Cimitero Centrale | Valle della Wachau | Donauturm
+napoli 2: Complesso di Santa Chiara | Castel Sant'Elmo e Certosa di San Martino | Museo di Capodimonte | Capri
+napoli 3: Rione Sanità | Vomero e Villa Floridiana | Galleria Borbonica
+tokyo 2: Tokyo Tower | Roppongi Hills e Mori Art Museum | Odaiba | Omotesando | Golden Gai | Ameyoko | Tokyo Metropolitan Government Building | Kamakura | Museo Ghibli | teamLab Planets
+tokyo 3: Nikko | Mercato di Toyosu | Kabuki-za | Yanaka | Nakameguro | Shimokitazawa | Zojo-ji
+kyoto 2: Sanjusangen-do | Yasaka Jinja | Tofuku-ji | Ryoan-ji | Nanzen-ji | Heian Jingu | Monkey Park Iwatayama | Ponte Togetsukyo | To-ji | Uji e Byodo-in
+kyoto 3: Eikan-do | Torre di Kyoto | Kurama e Kibune | Daitoku-ji
+seul 2: Hongdae | Gangnam e COEX | Lotte World Tower (Seoul Sky) | Museo Nazionale di Corea | Deoksugung | Jongmyo | Mercato di Namdaemun | DMZ | Lotte World
+seul 3: Changgyeonggung | Itaewon | Seoul Forest | Mercato del pesce di Noryangjin | Bukhansan | Everland | Ihwa Mural Village
+pechino 2: Parco Beihai | Torri del Tamburo e della Campana | Museo Nazionale della Cina | Qianmen Dajie | Stadio Olimpico (Nido d'uccello) | Distretto artistico 798 | Wangfujing | Mausoleo di Mao | Cubo d'Acqua | Grande Muraglia a Badaling | Universal Beijing Resort
+pechino 3: Tombe Ming | Antico Palazzo d'Estate (Yuanmingyuan) | Colline Profumate | Sanlitun | Mercato della Seta | Panjiayuan | Opera di Pechino (teatro Liyuan) | Museo della Capitale | Zoo di Pechino e Acquario | Acrobati di Pechino (teatro Chaoyang) | Sede della CCTV | Moschea di Niujie | Mercato notturno di Wangfujing | Parco Ditan
+shanghai 2: Tempio di Jing'an | Piazza del Popolo | Treno Maglev | Zhujiajiao | Shanghai World Financial Center
+shanghai 3: Tempio di Longhua | Parco Fuxing | Qibao | Hangzhou e il Lago dell'Ovest | Casa del Primo Congresso del Partito | Cattedrale di Xujiahui | Acquario oceanico
+hongkong 2: Tempio di Wong Tai Sin | Chi Lin e Nan Lian Garden | M+ Museum | Hong Kong Park | Hong Kong Disneyland | Ocean Park | Macao | Repulse Bay | Monster Building | Colazione dim sum | Tram «Ding Ding»
+hongkong 3: Stanley | Mercato dei fiori e dei pesci rossi | Monastero dei Diecimila Buddha | Tai O | Isola di Lamma | Sham Shui Po | Sky100
+bangkok 2: Wat Traimit (Buddha d'oro) | Lumphini Park | Mahanakhon SkyWalk | ICONSIAM | Asiatique | Siam | Mercato galleggiante di Damnoen Saduak | Wat Benchamabophit | Mercato sui binari di Maeklong
+bangkok 3: Santuario di Erawan | Mercato dei fiori Pak Khlong Talat | Wat Suthat e l'Altalena Gigante | Muay Thai al Rajadamnern | Palazzo Vimanmek e Dusit | Sea Life Bangkok | Safari World
+singapore 2: National Gallery Singapore | Lau Pa Sat | Orchard Road | Night Safari | Raffles Hotel | Esplanade e Helix Bridge | Spiagge di Palawan e Siloso (Sentosa) | Zoo di Singapore | Jewel Changi | Singapore Flyer
+singapore 3: Fort Canning | Tiong Bahru | Katong e Joo Chiat | Asian Civilisations Museum | East Coast Park | Haw Par Villa
+dubai 2: Souk Madinat Jumeirah | Moschea di Jumeirah | La Mer | Kite Beach | Global Village | Dubai Miracle Garden | The View at The Palm | Ski Dubai | Ferrari World (Abu Dhabi) | Louvre Abu Dhabi
+dubai 3: Bluewaters | Crociera sul Creek in dhow | Alserkal Avenue | Etihad Museum | Dubai Parks: Legoland e Motiongate
+# correzioni sulle città con i gruppi calcolati (popolarità su Wikipedia + scelta dei luoghi)
+dublino 1: Guinness Storehouse | Scogliere di Moher
+dublino 2: Ha'penny Bridge e il Liffey | Grafton Street
+budapest 1: Terme Széchenyi
+budapest 2: Grande Sinagoga
+lasvegas 1: Fontane del Bellagio | Fremont Street
+lasvegas 2: Diga di Hoover | High Roller
+sanfrancisco 1: Fisherman's Wharf e Pier 39
+sanfrancisco 2: SFMOMA
+bali 1: Tempio di Uluwatu | Tanah Lot
+bali 2: Mercato di Ubud | Palazzo di Ubud
+bali 3: Porte del Paradiso di Lempuyang
+hanoi 1: Quartiere Vecchio
+hanoi 2: Prigione di Hoa Lo
+porto 1: Ribeira | Torre dos Clérigos
+porto 2: Crociera dei sei ponti | Palazzo della Borsa
+atene 1: Monastiraki e il mercatino
+atene 2: Piazza Syntagma e cambio della guardia | Areopago
+santorini 1: Sentiero Fira-Oia
+santorini 3: Museo della Preistoria
+buenosaires 1: Caminito e La Boca
+malta 2: Gozo | Laguna Blu di Comino | Mercato di Marsaxlokk
+malta 3: Forte Sant'Angelo
+reykjavik 1: Circolo d'Oro: Þingvellir, Geysir, Gullfoss
+reykjavik 2: Laugavegur
+salisburgo 1: Getreidegasse
+salisburgo 2: Abbazia di San Pietro e catacombe
+salisburgo 3: Miniere di sale di Hallein
+dubrovnik 2: Scalinata dei Gesuiti | Spiaggia di Banje
+washington 1: National Mall
+cittadelmessico 1: Teotihuacán
+cittadelmessico 2: Palazzo Nazionale
+avana 1: Plaza Vieja
+nizza 1: Cours Saleya
+nizza 2: Museo Chagall | Villefranche-sur-Mer
+losangeles 1: Molo di Santa Monica
+losangeles 2: LACMA e Urban Light
+bruges 1: Rozenhoedkaai
+bruges 2: Groeningemuseum
+bruxelles 1: Galeries Royales Saint-Hubert
+bruxelles 2: Gand | Musei Reali di Belle Arti
+palermo 1: Duomo di Monreale
+catania 1: Taormina e il Teatro Greco
+catania 2: Badia di Sant'Agata
+bari 2: Castello Svevo
+siviglia 1: Barrio de Santa Cruz
+siviglia 2: Triana e il suo mercato
+cracovia 1: Miniera di sale di Wieliczka
+monaco 1: Castello di Neuschwanstein
+monaco 2: Dachau | Alte Pinakothek
+zurigo 1: Bahnhofstrasse
+zurigo 2: Lucerna
+marrakech 1: Souk della Medina
+marrakech 2: Essaouira
+marrakech 3: Concerie
+taipei 1: Mercato notturno di Shilin
+taipei 2: Beitou e le terme
+osaka 1: Nara e i cervi
+osaka 2: Umeda Sky Building
+kualalumpur 1: Bukit Bintang
+kualalumpur 2: Malacca | Piazza Merdeka | Museo d'Arte Islamica
+chicago 1: Crociera di architettura
+chicago 2: Magnificent Mile
+rio 1: Escadaria Selarón
+rio 2: Arpoador | Orto Botanico
+sydney 2: Zoo di Taronga
+pisa 2: Lungarni

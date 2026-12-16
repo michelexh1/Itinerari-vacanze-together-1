@@ -23,7 +23,7 @@ COME SI USA
 
 COSA C'E' DENTRO
 - 25 citta pronte in Europa, Asia e America, con posizione, tempi di visita e biglietti.
-- Funziona anche senza internet (le foto, le mappe di Google Maps e i caratteri grafici no).
+- Funziona anche senza internet (le foto, le strade sulla mappa del PDF, Google Maps e i caratteri grafici no).
 
 AGGIORNARE
 - Rifai "INSTALLA.bat" con la nuova versione: i viaggi salvati restano.
