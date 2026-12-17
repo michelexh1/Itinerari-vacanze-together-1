@@ -1,5 +1,5 @@
 // generato da build.py: non modificare a mano
-const V = 'itin-20261216-225113';
+const V = 'itin-20261217-193750';
 const FILES = [
 "./",
 "icon-180.png",
