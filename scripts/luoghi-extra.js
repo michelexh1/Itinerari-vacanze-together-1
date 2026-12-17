@@ -397,7 +397,7 @@ pechino:[
 shanghai:[
 ["Crociera sul fiume Huangpu",31.2400,121.4900,"pan",2,60,1,"La sera tra il Bund e Lujiazui illuminati."],
 ["Suzhou",31.3236,120.6290,"esc",2,540,1,"I giardini classici e i canali, a 30 minuti di treno veloce."],
-["Piazza del Popolo",31.2310,121.4730,"pia",3,30,0,"Il centro di Shanghai, tra il museo e il Grand Theatre."],
+["Piazza del Popolo (Renmin)",31.2310,121.4730,"pia",3,30,0,"Il centro di Shanghai, tra il museo e il Grand Theatre."],
 ["Wukang Road",31.2085,121.4380,"qua",3,60,0,"La via alberata della concessione francese con il palazzo-nave Wukang."],
 ["Shanghai World Financial Center",31.2346,121.5065,"pan",4,60,1,"Il grattacielo «apribottiglie», passerella di vetro al 100° piano."],
 ["Power Station of Art",31.2045,121.4930,"mus",4,90,1,"Arte contemporanea in un'ex centrale elettrica."],

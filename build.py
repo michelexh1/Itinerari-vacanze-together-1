@@ -48,6 +48,10 @@ if os.path.exists(_g):
     open(_g, 'w', encoding='utf-8').write(_gt)
 print('Versione', _ver, '·', _data)
 
+# 0c) pagina inglese: www/en.html dai dizionari in scripts/inglese/ (si ferma se manca una traduzione)
+import subprocess
+if subprocess.run(['node', '--expose-internals', os.path.join(ROOT, 'scripts', 'lingua.js')]).returncode: raise SystemExit('Versione inglese non creata')
+
 # 1) sw.js: elenco dei file da tenere offline + versione nuova (così i telefoni scaricano l'aggiornamento)
 version = time.strftime('%Y%m%d-%H%M%S')
 files = sorted(f for f in os.listdir(APP) if f not in PC_ONLY and f != 'sw.js' and not SKIP(f))
@@ -127,9 +131,10 @@ for folder, (short, guide) in GUIDES.items():
     shutil.rmtree(os.path.join(dst, 'app'), ignore_errors=True)
     shutil.copytree(APP, os.path.join(dst, 'app'), ignore=lambda d, names: [n for n in names if n in PC_ONLY or SKIP(n)])
     # sul telefono il manifest va scritto nella pagina (sul PC, aprendo il file, darebbe errore)
-    ip = os.path.join(dst, 'app', 'index.html'); h = open(ip, encoding='utf-8').read()
-    if 'rel="manifest"' not in h: h = h.replace('<link rel="apple-touch-icon"', '<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon"', 1)
-    open(ip, 'w', encoding='utf-8').write(h)
+    for pag in ('index.html', 'en.html'):
+        ip = os.path.join(dst, 'app', pag); h = open(ip, encoding='utf-8').read()
+        if 'rel="manifest"' not in h: h = h.replace('<link rel="apple-touch-icon"', '<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon"', 1)
+        open(ip, 'w', encoding='utf-8').write(h)
     open(os.path.join(dst, 'GUIDA.txt'), 'w', encoding='utf-8-sig', newline='\r\n').write(guide)
     entries = [(os.path.join(dst, 'GUIDA.txt'), f'{NAME}/GUIDA.txt')]
     entries += [(os.path.join(dst, 'app', f), f'{NAME}/app/' + f) for f in sorted(os.listdir(os.path.join(dst, 'app')))]

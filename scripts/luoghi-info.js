@@ -367,7 +367,7 @@ shanghai:{
 "Zhujiajiao":{z:"朱家角古镇"},
 "Crociera sul fiume Huangpu":{z:"黄浦江游船",o:"s"},
 "Suzhou":{z:"苏州"},
-"Piazza del Popolo":{z:"人民广场"},
+"Piazza del Popolo (Renmin)":{z:"人民广场"},
 "Wukang Road":{z:"武康路"},
 "Shanghai World Financial Center":{z:"上海环球金融中心"},
 "Power Station of Art":{z:"上海当代艺术博物馆",cl:[1],x:0},
