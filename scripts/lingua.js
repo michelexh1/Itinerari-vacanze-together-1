@@ -14,6 +14,7 @@ const LET=/[A-Za-zÀ-ÿ]{2}/;
 // testi che sono codice e non parole: si saltano
 const codice=t=>!LET.test(t.replace(/\{\d+\}/g,''))||/^(https?:|data:|#|\.|@|\/|--|[MmLl]-?\d)/.test(t)&&!/\s[a-zà-ù]{3,} /.test(t)||/^[a-z][a-zA-Z0-9]*([-_.:][a-zA-Z0-9_]+)+$/.test(t);
 function tr(t){const m=t.match(/^(\s*)([\s\S]*?)(\s*)$/),k=m[2];if(!k||codice(k))return t;
+ if(/^\d+ [a-z]{3} \d{4}$/.test(k))return t; // data della versione: il mese si traduce più sotto
  if(CODICI.has(k)&&t===k)return t;if(DIZ.has(k))return m[1]+DIZ.get(k)+m[3];
  if(dove>641&&dove<4110&&/^[a-z]{2,5}$/.test(k))return t;if(!manca.has(k))manca.set(k,dove);return t}
 // una frase può contenere HTML: si traducono i testi e gli attributi leggibili

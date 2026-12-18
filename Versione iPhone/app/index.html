@@ -139,6 +139,9 @@ input:focus,select:focus{border-color:var(--sky);outline:none;box-shadow:0 0 0 3
 .bar.over i{background:var(--coral)}
 .budget p{margin:6px 0 0;font-size:14px;opacity:.9}
 .cbody{padding:8px clamp(16px,2.6vw,28px) 22px}
+.attb{width:100%;margin-top:10px;border-style:dashed}
+.tag:empty{display:none}
+.attw{font-size:14px;color:var(--mut);margin:6px 0 0}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .tools input,.tools select{width:auto;flex:1 1 180px}
 .tier{margin-top:24px}
@@ -4125,7 +4128,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "4.0", "d": "17 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "4.1", "d": "18 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 document.querySelectorAll("[data-lin]").forEach(b=>{const x=b.dataset.lin;b.setAttribute("aria-pressed",String(x===document.documentElement.lang));b.onclick=()=>{if(x===document.documentElement.lang)return;try{persist()}catch(e){}cambiaLingua(x)}});
@@ -4144,7 +4147,7 @@ const TICK=["Gratuito","A pagamento","Prenota in anticipo"];
 const DOW=["domenica","lunedì","martedì","mercoledì","giovedì","venerdì","sabato"];
 const artD=d=>(d===0?"la ":"il ")+DOW[d];
 const andL=a=>a.length>1?a.slice(0,-1).join(", ")+" e "+a[a.length-1]:a[0]||"";
-function tickTxt(p){if(p.fuori)return"Visita da fuori, senza biglietto";if(!p.b)return TICK[p.k];const b=p.b;return b===1?"Prenota il giorno prima":"Prenota "+(b>=56?Math.round(b/30)+" mesi":b>=14?Math.round(b/7)+" settimane":b+" giorni")+" prima"}
+function tickTxt(p){if(p.fuori)return"Visita da fuori, senza biglietto";if(p.mio&&!p.k)return"";if(!p.b)return TICK[p.k];const b=p.b;return b===1?"Prenota il giorno prima":"Prenota "+(b>=56?Math.round(b/30)+" mesi":b>=14?Math.round(b/7)+" settimane":b+" giorni")+" prima"}
 function clTxt(p){if(!p.cl||!p.cl.length)return"";if(p.cl.length>=4){const o=[1,2,3,4,5,6,0].filter(d=>!p.cl.includes(d));return"Aperto solo "+andL(o.map(d=>DOW[d]))}return"Chiuso "+andL(p.cl.map(artD))}
 const tmTxt=p=>p.o==="m"?"Meglio di mattina presto":p.o==="s"?"Meglio la sera o al tramonto":"";
 const closedOn=(p,i)=>{if(!p||!p.cl||p.fuori)return false;const d=dayDate(i);return!!(d&&p.cl.includes(d.getDay()))};
@@ -4156,24 +4159,24 @@ function applyOut(s){(s.pois||[]).forEach(p=>{if(p.m0==null)p.m0=p.m;p.fuori=!!(
 function oraMigliore(p){if(p.o==="s")return"la sera o al tramonto";if(p.c==="esc")return"partenza presto, 8:00–9:00";if(p.o==="m")return p.m0>=150?"la mattina, entro le 10:30":"la mattina presto, 8:30–10:00";
  if(p.c==="pan")return"primo mattino o verso il tramonto";if(p.c==="mer")return"prima di pranzo, 10:30–12:00";if(p.c==="chi")return"la mattina presto, 9:00–10:00";if(p.c==="div")return"all'apertura, di solito con meno coda";
  return p.m0>=120?"la mattina, 9:00–10:30":"9:00–10:30, oppure dopo le 15:30"}
-const bkTxt=(s,p)=>orario(s,p)!=null?"Prenotato alle "+hm(orario(s,p)):"";
+const bkTxt=(s,p)=>orario(s,p)!=null?(p.mio?"Alle ":"Prenotato alle ")+hm(orario(s,p)):"";
 const quarto=m=>Math.ceil(m/15)*15;
 const outBtn=(s,si,p,di)=>pagaP(s,p)?`<button type="button" class="outb" data-out="${si}" data-id="${esc(p.id)}" ${di!=null?`data-di="${di}"`:""} aria-pressed="${!!p.fuori}" title="Lo vedi solo da fuori: ${dur(xOf(p))} invece di ${dur(p.m0)}, senza biglietto">Visita da fuori</button>`:"";
 const bkIn=(s,si,p,di)=>`<input type="time" class="bkt" data-bk="${si}" data-id="${esc(p.id)}" ${di!=null?`data-di="${di}"`:""} value="${orario(s,p)!=null?hm(orario(s,p)):""}" aria-label="Orario prenotato per ${esc(p.n)}">`;
 // riquadro prenotazione nell'itinerario: ora consigliata, orario fissato, visita da fuori
-function prenHtml(s,si,p,r,di){if(!pagaP(s,p))return"";const b=outBtn(s,si,p,di),k=orario(s,p);
+function prenHtml(s,si,p,r,di){if(!pagaP(s,p)&&!p.mio)return"";const b=p.mio?"":outBtn(s,si,p,di),k=orario(s,p);
  if(p.fuori)return`<div class="pren"><span>Niente biglietto e niente orario da rispettare.</span>${b}</div>`;
- if(k!=null)return`<div class="pren on"><span><b>Prenotato alle</b> ${bkIn(s,si,p,di)}</span><button type="button" class="outb" data-bkx="${si}" data-id="${esc(p.id)}" data-di="${di}">Togli orario</button>${b}${r.late?`<span class="late">Attenzione: arrivi verso le ${hm(r.a)}, ${dur(r.late)} in ritardo.</span>`:""}</div>`;
- const q=quarto(r.a);return`<div class="pren"><span>Ora consigliata nel tuo giro: <b>${hm(q)}</b></span><button type="button" class="outb" data-bkf="${si}" data-id="${esc(p.id)}" data-di="${di}" data-t="${q}">Fissa alle ${hm(q)}</button><span>Hai già prenotato? ${bkIn(s,si,p,di)}</span>${b}<span class="note">Di solito il momento migliore è: ${oraMigliore(p)}.</span></div>`}
+ if(k!=null)return`<div class="pren on"><span><b>${p.mio?"Orario scelto da te":"Prenotato alle"}</b> ${bkIn(s,si,p,di)}</span><button type="button" class="outb" data-bkx="${si}" data-id="${esc(p.id)}" data-di="${di}">Togli orario</button>${b}${r.late?`<span class="late">Attenzione: arrivi verso le ${hm(r.a)}, ${dur(r.late)} in ritardo.</span>`:""}</div>`;
+ const q=quarto(r.a);return`<div class="pren"><span>Ora consigliata nel tuo giro: <b>${hm(q)}</b></span><button type="button" class="outb" data-bkf="${si}" data-id="${esc(p.id)}" data-di="${di}" data-t="${q}">Fissa alle ${hm(q)}</button><span>${p.mio?"Vuoi un altro orario?":"Hai già prenotato?"} ${bkIn(s,si,p,di)}</span>${b}${p.mio?"":`<span class="note">Di solito il momento migliore è: ${oraMigliore(p)}.</span>`}</div>`}
 // riquadro nella pagina Luoghi
 let ORE={};
 function oreGiro(){ORE={};if(S.plan&&!S.stale)S.plan.forEach(d=>dayInfo(d).rows.forEach(r=>{if(r.type==="poi")ORE[d.s+"|"+r.p.id]=r.a}))}
-function prenLuogo(s,si,p){if(!pagaP(s,p)||p.fuori)return"";const k=orario(s,p),g=k!=null?s.book[p.id].g:null,a=ORE[si+"|"+p.id],i0=S.stops.slice(0,si).reduce((x,y)=>x+(y.status==="ok"?y.days:0),0);
- return`<span class="pren${k!=null?" on":""}"><span>Ora migliore: <b>${oraMigliore(p)}</b>${a!=null&&k==null?` · nel tuo giro verso le <b>${hm(quarto(a))}</b>`:""}</span>${s.sel[p.id]?`<span>Orario prenotato ${bkIn(s,si,p)}</span>${k!=null?`<select class="bkg" data-bkg="${si}" data-id="${esc(p.id)}" aria-label="Giorno della prenotazione"><option value="">Qualsiasi giorno</option>${Array.from({length:s.days},(_,j)=>`<option value="${j}" ${g===j?"selected":""}>Giorno ${i0+j+1}${dayDate(i0+j)?" · "+esc(fmtDate(dayDate(i0+j))):""}</option>`).join("")}</select><button type="button" class="outb" data-bkx="${si}" data-id="${esc(p.id)}">Togli orario</button>`:""}`:""}</span>`}
+function prenLuogo(s,si,p){if(!pagaP(s,p)&&!p.mio||p.fuori)return"";const k=orario(s,p),g=k!=null?s.book[p.id].g:null,a=ORE[si+"|"+p.id],i0=S.stops.slice(0,si).reduce((x,y)=>x+(y.status==="ok"?y.days:0),0);
+ return`<span class="pren${k!=null?" on":""}">${p.mio?(a!=null&&k==null?`<span>Nel tuo giro: verso le <b>${hm(quarto(a))}</b></span>`:""):`<span>Ora migliore: <b>${oraMigliore(p)}</b>${a!=null&&k==null?` · nel tuo giro verso le <b>${hm(quarto(a))}</b>`:""}</span>`}${s.sel[p.id]?`<span>${p.mio?"Orario scelto da te":"Orario prenotato"} ${bkIn(s,si,p)}</span>${k!=null?`<select class="bkg" data-bkg="${si}" data-id="${esc(p.id)}" aria-label="Giorno della prenotazione"><option value="">Qualsiasi giorno</option>${Array.from({length:s.days},(_,j)=>`<option value="${j}" ${g===j?"selected":""}>Giorno ${i0+j+1}${dayDate(i0+j)?" · "+esc(fmtDate(dayDate(i0+j))):""}</option>`).join("")}</select><button type="button" class="outb" data-bkx="${si}" data-id="${esc(p.id)}">Togli orario</button>`:""}`:""}</span>`}
 function tagsHtml(p,s,i){const t=[];if(solo(p))t.push('<span class="tag tm">Prende la giornata intera'+(p.gv?" · circa "+dur(Math.round(p.gv/5)*5)+" dal centro":"")+'</span>');const tm=tmTxt(p);if(tm)t.push(`<span class="tag tm">${tm}</span>`);const c=p.fuori?"":clTxt(p);if(c)t.push(`<span class="tag ${i!=null&&closedOn(p,i)?"cl":""}">${i!=null&&closedOn(p,i)?"Chiuso questo giorno!":esc(c)}</span>`);return t.join("")}
 const locHtml=(p,si)=>p.z&&p.z!==p.n?`<button type="button" class="loc" data-taxi="${si}" data-id="${esc(p.id)}" title="Mostra il nome al tassista">${esc(p.z)}</button>`:"";
 /* prezzi */
-const priceOf=(s,p)=>s&&s.out&&s.out[p.id]?0:s&&s.price&&s.price[p.id]!=null?+s.price[p.id]:p.e!=null?p.e:p.k===0?0:undefined;
+const priceOf=(s,p)=>s&&s.out&&s.out[p.id]?0:s&&s.price&&s.price[p.id]!=null?+s.price[p.id]:p.e!=null?p.e:p.k===0&&!p.mio?0:undefined;
 const eur=v=>v===0?"Gratis":"€ "+(v<10&&v%1?v.toFixed(1).replace(".",","):Math.round(v));
 function priceSum(s,list){let t=0,u=0;list.forEach(p=>{const v=priceOf(s,p);if(v==null)u++;else t+=v});return{t,u}}
 const sumTxt=x=>(x.t||x.u?"€ "+Math.round(x.t):"gratis")+(x.u?" + "+x.u+" senza prezzo":"");
@@ -4478,7 +4481,7 @@ function mapFit(inf){const pts=inf.pts,H=inf.hotel;if(!H)return{fit:pts,hin:true
 function mapAsp(fit){const la=fit.map(p=>p.lat),lo=fit.map(p=>p.lon),cx=Math.cos((Math.min(...la)+Math.max(...la))/2*Math.PI/180),wk=Math.max(1.2,(Math.max(...lo)-Math.min(...lo))*cx*111),hk=Math.max(1.2,(Math.max(...la)-Math.min(...la))*111);return hk/wk}
 function edgePt(p,W,H,m){const cx=W/2,cy=H/2,dx=p[0]-cx,dy=p[1]-cy;if(Math.abs(dx)<=W/2-m&&Math.abs(dy)<=H/2-m)return p;const k=Math.min((W/2-m)/Math.abs(dx||1e-6),(H/2-m)/Math.abs(dy||1e-6));return[cx+dx*k,cy+dy*k]}
 /* ogni tappa va a Google con nome E posizione esatta: con il solo nome a volte non la capiva e la mappa restava vuota */
-const gName=p=>encodeURIComponent(String(p.n).replace(/[!*'()&"]/g," ").replace(/\s+/g," ").trim()||"Tappa");
+const gName=p=>encodeURIComponent(String(p.nol?p.lat.toFixed(5)+" "+p.lon.toFixed(5):p.lu||p.n).replace(/[!*'()&"]/g," ").replace(/\s+/g," ").trim()||"Tappa");
 // a Dubai molti tratti a piedi non esistono: si usa l'auto
 function gEmbed(pts,h,k0){const P=h?[{...h,n:"Hotel"},...pts.slice(0,8),{...h,n:"Hotel"}]:pts.slice(0,10);
  if(P.length===1)return"https://maps.google.com/maps?output=embed&hl=it&z=15&q="+ll(P[0]);const k=1+P.length*6;
@@ -4500,7 +4503,7 @@ function newStop(city,days){const s={city:city||"",key:null,days:days||2,pois:[]
 function setCity(s,city){s.city=city;const k=keyOf(city);s.key=k;s.extra=[];s.sel={};s.out={};s.book={};s.price={};s.tap={};s.cn=false;s.hotel=null;if(k){s.city=CITIES[k].n;s.cn=!!CITIES[k].cn;s.pois=basePois(k);s.status="ok";attach(s);preselect(s)}else{s.pois=[];s.status=city.trim()?"new":"empty"}}
 /* gusti: i tipi di luogo esclusi dalla home (S.no) non vengono proposti né scelti */
 const GUSTI=[["mus","Musei",["mus"]],["chi","Chiese e templi",["chi"]],["mon","Monumenti",["mon"]],["pal","Palazzi e castelli",["pal"]],["pan","Punti panoramici",["pan"]],["par","Parchi e giardini",["par"]],["qua","Quartieri e piazze",["qua","pia"]],["mer","Mercati e cibo",["mer"]],["div","Esperienze e svago",["div"]],["spi","Spiagge",["spi"]],["esc","Gite fuori città",["esc"]]];
-const noCats=()=>GUSTI.filter(g=>(S.no||[]).includes(g[0])).flatMap(g=>g[2]),okP=p=>!noCats().includes(p.c);
+const noCats=()=>GUSTI.filter(g=>(S.no||[]).includes(g[0])).flatMap(g=>g[2]),okP=p=>!!p.mio||!noCats().includes(p.c);
 const gustiTxt=()=>GUSTI.filter(g=>(S.no||[]).includes(g[0])).map(g=>g[1]).join(", ");
 function applyNo(){S.stops.forEach(s=>{if(s.status!=="ok")return;if(s.auto)preselect(s);else s.pois.forEach(p=>{if(!okP(p))delete s.sel[p.id]})})}
 /* parchi a tema di un giorno intero, gite lunghissime e spettacoli cari si aggiungono solo a mano */
@@ -4534,7 +4537,7 @@ function primoGiorno(s,pts,u){const cap=u?u.cap:capArr(),H=hotelOf(s),T0=u?u.t:a
  while(L.length&&out.length<6){let b=null;L.forEach(p=>{const l=last?leg(last,p).min:0;if(w+l+p.m>cap||t+l+p.m>fine(p)||out.length&&l>25)return;const v=p.r+l*(out.length?1:.4);if(!b||v<b.v)b={p,l,v}});if(!b)break;if(!entro(out.concat(b.p))){L=L.filter(p=>p!==b.p);continue}
   out.push(b.p);w+=b.l+b.p.m;t+=b.l+b.p.m;if(!cena&&t>=750){t+=60;cena=true}last=b.p;L=L.filter(p=>p!==b.p)}
  return out}
-function preselect(s){s.auto=true;s.sel={};let t=0,ns=0;const gia=new Set(S&&S.stops?S.stops.filter(x=>x!==s&&x.key&&x.key===s.key).flatMap(x=>Object.keys(x.sel).filter(i=>x.sel[i])):[]);const H=hotelOf(s),top=s.pois.filter(p=>p.t<=2&&p.c!=="esc"),C=top.length?{lat:top.reduce((a,p)=>a+p.lat,0)/top.length,lon:top.reduce((a,p)=>a+p.lon,0)/top.length,pf:s.pf}:null,com=H&&C?Math.min(120,leg(H,C).min*2):0;const {F,E,N}=corti(s,s.pois.filter(p=>okP(p)&&!soloMano(p)&&p.t<=3&&!gia.has(p.id)));F.concat(E).forEach(p=>s.sel[p.id]=true);if(!N)return;const cap=N*Math.max(180,S.pace-com)*0.92;for(const p of s.pois.slice().sort((a,b)=>a.r-b.r)){if(s.sel[p.id]||(p.t>3&&p.c==="esc")||!okP(p)||soloMano(p)||gia.has(p.id)||sempreChiuso(s,p))continue;if(solo(p)){if(ns<Math.floor(N/2)&&t<=cap*(N-ns-1)/N){s.sel[p.id]=true;ns++}continue}const add=p.m+(p.c==="esc"?90:s.cn?28:22);if(t+add<=cap*(N-ns)/N){s.sel[p.id]=true;t+=add}}
+function preselect(s){const mie=s.pois.filter(p=>p.mio&&s.sel[p.id]);s.auto=true;s.sel={};let t=0,ns=0;const gia=new Set(S&&S.stops?S.stops.filter(x=>x!==s&&x.key&&x.key===s.key).flatMap(x=>Object.keys(x.sel).filter(i=>x.sel[i])):[]);const H=hotelOf(s),top=s.pois.filter(p=>p.t<=2&&p.c!=="esc"),C=top.length?{lat:top.reduce((a,p)=>a+p.lat,0)/top.length,lon:top.reduce((a,p)=>a+p.lon,0)/top.length,pf:s.pf}:null,com=H&&C?Math.min(120,leg(H,C).min*2):0;const {F,E,N}=corti(s,s.pois.filter(p=>okP(p)&&!soloMano(p)&&p.t<=3&&!gia.has(p.id)));F.concat(E).forEach(p=>s.sel[p.id]=true);mie.forEach(p=>{if(s.sel[p.id])return;s.sel[p.id]=true;if(solo(p))ns++;else t+=p.m+(s.cn?28:22)});if(!N)return;const cap=N*Math.max(180,S.pace-com)*0.92;for(const p of s.pois.slice().sort((a,b)=>a.r-b.r)){if(s.sel[p.id]||(p.t>3&&p.c==="esc")||!okP(p)||soloMano(p)||gia.has(p.id)||sempreChiuso(s,p))continue;if(solo(p)){if(ns<Math.floor(N/2)&&t<=cap*(N-ns-1)/N){s.sel[p.id]=true;ns++}continue}const add=p.m+(p.c==="esc"?90:s.cn?28:22);if(t+add<=cap*(N-ns)/N){s.sel[p.id]=true;t+=add}}
  /* se in città non c'è altro da proporre, i giorni vuoti diventano altre gite */
  for(const p of s.pois.slice().sort((a,b)=>a.r-b.r))if(solo(p)&&!s.sel[p.id]&&ns<N-1&&t<=cap*(N-ns-1)/N+30&&okP(p)&&!soloMano(p)&&!gia.has(p.id)&&!sempreChiuso(s,p)){s.sel[p.id]=true;ns++}}
 function blank(){S={no:[],id:uid(),name:"Il mio viaggio",start:"",pace:480,t0:540,stops:[],plan:null,hist:[],stale:false,sample:false};S.stops=[newStop("",3)]}
@@ -4564,7 +4567,7 @@ function buildPlan(){
  days=dividi(s,days,tr0?Math.min(tr0.min,420):s===prima&&arrOra()!=null?arrOra()-S.t0:0,A,U);days.forEach(g=>{S.plan.push({s:si,ids:orderDay(s,g).map(p=>p.id),dir:{}})})});
  fixClosures();separa();S.plan.forEach((_,i)=>ordina(i));
  /* scelte fatte dall'app: una giornata che finirebbe troppo tardi perde la tappa meno importante */
- S.plan.forEach((d,i)=>{const s=S.stops[d.s];for(let z=0;z<6&&s.auto&&d.ids.length>1;z++){const f=dayInfo(d),via=S.dep!=null&&ultimoD(d);if(via?f.end<=Math.min(S.dep,1350):f.end<=1350||S.pace<780&&f.work<=S.pace+60)break;const c=f.pts.filter(p=>orario(s,p)==null).sort((a,b)=>b.r-a.r)[0];if(!c)break;s.sel[c.id]=false;d.ids=d.ids.filter(x=>x!==c.id);ordina(i)}});
+ S.plan.forEach((d,i)=>{const s=S.stops[d.s];for(let z=0;z<6&&s.auto&&d.ids.length>1;z++){const f=dayInfo(d),via=S.dep!=null&&ultimoD(d);if(via?f.end<=Math.min(S.dep,1350):f.end<=1350||S.pace<780&&f.work<=S.pace+60)break;const c=f.pts.filter(p=>orario(s,p)==null&&!p.mio).sort((a,b)=>b.r-a.r)[0];if(!c)break;s.sel[c.id]=false;d.ids=d.ids.filter(x=>x!==c.id);ordina(i)}});
  S.stale=false;
 }
 /* ---------- ordine della giornata ----------
@@ -4576,6 +4579,7 @@ function legT(a,b){const pf=a.pf||PROF.def,d=km(a,b)*pf.det,w=d/4.6*60,tr=pf.wai
 // cosa succede arrivando a una tappa: attesa dell'orario prenotato (con il pranzo, se c'è tempo), ritardo, tappe della sera
 function arrivo(bk,p,t,lunch,first){
  if(bk!=null){if(t>bk)return{a:t,late:t-bk,wait:0,lunch};let w=bk-t,lu;if(!lunch&&t>=690&&w>=60){lu=t;lunch=true;w-=60}return{a:bk,late:0,wait:w,lunch,lu}}
+ if(p.mio&&p.o==="s"&&t<1080)return{...arrivo(1080,p,t,lunch,first),sera:true};
  if(p.o==="s"&&!p.fuori&&!first&&t<1050&&1080-t<=150)return{a:1080,late:0,wait:0,lunch,sera:true};
  return{a:t,late:0,wait:0,lunch}}
 function giro(s,g,T0,arr){g=g.slice().sort((a,b)=>a.r-b.r||(a.id<b.id?-1:1));const n=g.length; // ordine di partenza fisso: stesso giorno, stesso giro
@@ -4585,6 +4589,7 @@ function giro(s,g,T0,arr){g=g.slice().sort((a,b)=>a.r-b.r||(a.id<b.id?-1:1));con
  // a parità di tempo dall'hotel (2 minuti di differenza non contano) vince la partenza che accorcia il giro
  const go=g.map(p=>H?legT(H,p):0),go1=g.map(p=>H?leg(H,p).min:0),near=Math.min(...pool.map(i=>go[i])),from=[...new Set([...(H?pool.filter(i=>go[i]<=near+2+near*0.03):pool),...g.map((p,i)=>i).filter(i=>K[i]!=null)])];
  const pen=(i,a)=>{const p=g[i];if(K[i]!=null||p.fuori)return 0;
+  if(p.mio&&p.o==="m")return a>690?Math.min(90,(a-690)/3):0;
   if(p.o==="s")return a<1020?(p.c==="div"?Math.min(60,(1020-a)/4):Math.min(20,(1020-a)/9)):0;
   return(p.o==="m"&&a>780?Math.min(2,(a-780)/30):0)+((p.o==="m"||p.c==="mus"||p.c==="pal")&&a+p.m>1080?arr&&T0>=780?90:Math.min(25,(a+p.m-1080)/15):0)};
  const passo=(i,t,lunch,first,last)=>{const x=arrivo(K[i],g[i],t,lunch,first);let e=x.a+g[i].m,l=x.lunch;if(!l&&e>=750&&!last){e+=60;l=true}return{c:.6*x.wait+(x.late?200+5*x.late:0)+pen(i,x.a),e,l,late:x.late}};
@@ -4903,10 +4908,10 @@ function scheda(){const{si,id,di}=SK,s=S.stops[si],p=poi(si,id),box=$("#sch .sbo
  const f=fotoDi(s,p),on=!!s.sel[id];let r=null;if(di!=null&&S.plan&&S.plan[di])r=dayInfo(S.plan[di]).rows.find(x=>x.type==="poi"&&x.p.id===id)||null;
  const wk=f&&f[4]?f[4].split(/:(.*)/s):null;
  $("#sch").innerHTML=`<div class="sbox"><button type="button" class="sx" data-sx aria-label="Chiudi la scheda">×</button>${fotoBox(s,p,960)}${f?`<p class="cred">Foto: ${esc(f[2]||"autore non indicato")} · ${esc(f[3])} · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f[0])}" target="_blank" rel="noopener">Wikimedia Commons</a></p>`:""}
-  <div class="sin"><span class="note">${esc(s.city)} · N. ${p.r+1} per popolarità${r?" · Giorno "+(di+1)+", "+hm(r.a)+"–"+hm(r.b):""}</span><h2 id="schT">${esc(p.n)}</h2>${locHtml(p,si)}<p>${esc(p.d)}</p>${tipHtml(p)}
+  <div class="sin"><span class="note">${esc(s.city)} · ${p.mio?"Aggiunta da te":"N. "+(p.r+1)+" per popolarità"}${r?" · Giorno "+(di+1)+", "+hm(r.a)+"–"+hm(r.b):""}</span><h2 id="schT">${esc(p.n)}</h2>${locHtml(p,si)}<p>${esc(p.d)}</p>${tipHtml(p)}
   <span class="meta"><span class="tag">${CAT[p.c]}</span><span class="tag">${dur(p.m)}</span>${statoTxt(s,p)===PST.pagato?`<span class="tag">${PST.pagato}</span>`:`<span class="tag ${!p.fuori&&(p.k===2||p.b)?"k2":""}">${tickTxt(p)}</span>`}${p.fuori?"":eurHtml(s,si,p)}${tagsHtml(p,s,di)}</span>
-  ${r?prenHtml(s,si,p,r,di):prenLuogo(s,si,p)+(pagaP(s,p)?`<div class="pren"><span>${p.fuori?"Niente biglietto e niente orario da rispettare.":"Non vuoi entrare?"}</span>${outBtn(s,si,p)}</div>`:"")}
-  ${on?schedaNote(s,si,p):""}<div class="sazioni">${r?"":`<button type="button" class="btn ${on?"":"pri"}" data-ssel>${on?"Togli dal viaggio":"Aggiungi al viaggio"}</button>`}<a class="btn" href="${mapSearch(s.cn,p.z||p.n,s.city)}" target="_blank" rel="noopener">${provName(s.cn)} ${IC.ext}</a>${wk?`<a class="btn" href="https://${wk[0]}.wikipedia.org/wiki/${encodeURIComponent(wk[1].replace(/ /g,"_"))}" target="_blank" rel="noopener">Wikipedia ${IC.ext}</a>`:""}</div></div></div>`;
+  ${r?prenHtml(s,si,p,r,di):prenLuogo(s,si,p)+(pagaP(s,p)&&!p.mio?`<div class="pren"><span>${p.fuori?"Niente biglietto e niente orario da rispettare.":"Non vuoi entrare?"}</span>${outBtn(s,si,p)}</div>`:"")}
+  ${on?schedaNote(s,si,p):""}<div class="sazioni">${p.mio?`<button type="button" class="btn" data-atm="${si}" data-id="${esc(p.id)}">Modifica o elimina</button>`:""}${r?"":`<button type="button" class="btn ${on?"":"pri"}" data-ssel>${on?"Togli dal viaggio":"Aggiungi al viaggio"}</button>`}<a class="btn" href="${mapSearch(s.cn,p.lu||p.z||p.n,s.city)}" target="_blank" rel="noopener">${provName(s.cn)} ${IC.ext}</a>${wk?`<a class="btn" href="https://${wk[0]}.wikipedia.org/wiki/${encodeURIComponent(wk[1].replace(/ /g,"_"))}" target="_blank" rel="noopener">Wikipedia ${IC.ext}</a>`:""}</div></div></div>`;
  $("#sch").hidden=false;document.body.classList.add("fermo");$("#sch .sbox").scrollTop=y;mettiFoto($("#sch .ph"))}
 function renderPlaces(){oreGiro();
  let h="";
@@ -4918,16 +4923,18 @@ function renderPlaces(){oreGiro();
   <div class="budget"><div class="bar ${selM>cap?"over":""}"><i style="width:${pct}%"></i></div><p>${n} scelti · circa ${dur(selM)} tra visite e spostamenti su ${dur(cap)} disponibili · biglietti ${sumTxtC(priceSum(s,s.pois.filter(p=>s.sel[p.id])))}${selM>cap?" — <b>troppi per i giorni scelti</b>":""}</p></div></div>
   <div class="row"><button class="btn sm glass" type="button" data-act="rec" data-s="${si}">Consigliati</button><button class="btn sm glass" type="button" data-act="all" data-s="${si}">Tutti</button><button class="btn sm glass" type="button" data-act="none" data-s="${si}">Nessuno</button><button class="btn sm sun aionly" type="button" data-act="more" data-s="${si}">Altri luoghi con Claude</button></div></div>
   <div class="cbody"><div class="tools"><input type="search" placeholder="Cerca un luogo" aria-label="Cerca un luogo a ${esc(s.city)}" id="q${si}" data-s="${si}" value="${esc(f.q)}"><select id="c${si}" data-s="${si}" aria-label="Categoria"><option value="">Tutte le categorie</option>${cats.map(c=>`<option value="${c}" ${f.c===c?"selected":""}>${CAT[c]}</option>`).join("")}</select></div>
+  <button type="button" class="btn attb" data-atn="${si}">+ Aggiungi un'attività</button>
   <div id="list${si}">${placeList(si)}</div></div></div>`;
  });
  const gx=gustiTxt();$("#cities").innerHTML=(gx?`<p class="esclusi"><span>Hai escluso: <b>${esc(gx)}</b></span><button type="button" class="btn sm" id="gCambia">Cambia</button></p>`:"")+h;sumSel();guardaFoto();
 }
 function rigaLuogo(s,si,p){const v=priceOf(s,p),k=bkTxt(s,p);
  return`<div class="place ${s.sel[p.id]?"on":""}"><label class="pk"><input type="checkbox" id="p-${esc(p.id)}" data-s="${si}" data-id="${esc(p.id)}" ${s.sel[p.id]?"checked":""} aria-label="Metti nel viaggio: ${esc(p.n)}"></label>
-  <button type="button" class="popen" data-sk="${si}" data-id="${esc(p.id)}" aria-label="Apri la scheda: ${esc(p.n)}">${fotoBox(s,p,250)}<span><b>${esc(p.n)}</b><span class="mn">${CAT[p.c]} · ${dur(p.m).replace(/ /g,"\u00a0")}${v!=null?" · "+String(eur(v)).replace(/ /g,"\u00a0"):""}${p.ai?' · <span class="ai">da Claude</span>':""}</span>${k?`<span class="st ok">${k}</span>`:""}${p.fuori?'<span class="st">Visita da fuori</span>':""}${!p.fuori&&!k&&p.b?`<span class="st">${tickTxt(p)}</span>`:""}</span><span class="go" aria-hidden="true">›</span></button></div>`}
+  <button type="button" class="popen" data-sk="${si}" data-id="${esc(p.id)}" aria-label="Apri la scheda: ${esc(p.n)}">${fotoBox(s,p,250)}<span><b>${esc(p.n)}</b><span class="mn">${CAT[p.c]} · ${dur(p.m).replace(/ /g,"\u00a0")}${v!=null?" · "+String(eur(v)).replace(/ /g,"\u00a0"):""}${p.ai?' · <span class="ai">da Claude</span>':""}</span>${k?`<span class="st ok">${k}</span>`:p.mio&&s.sel[p.id]&&ORE[si+"|"+p.id]!=null?`<span class="st">Consigliata verso le ${hm(quarto(ORE[si+"|"+p.id]))}, giorno ${giornoTappa(p.id)+1}</span>`:""}${p.mio&&p.nol?'<span class="st">Posto da indicare</span>':""}${p.fuori?'<span class="st">Visita da fuori</span>':""}${!p.fuori&&!k&&p.b?`<span class="st">${tickTxt(p)}</span>`:""}</span><span class="go" aria-hidden="true">›</span></button></div>`}
 function placeList(si){
  const s=S.stops[si],f=F[si]||{q:"",c:""},q=norm(f.q);let h="";
- [1,2,3,4].forEach(t=>{const ps=s.pois.filter(p=>p.t===t&&okP(p)&&(!q||norm(p.n).includes(q))&&(!f.c||p.c===f.c)).sort((a,b)=>a.r-b.r);if(!ps.length)return;
+ const mie=s.pois.filter(p=>p.mio&&(!q||norm(p.n).includes(q))&&(!f.c||p.c===f.c));if(mie.length)h+=`<div class="tier"><h3>Le tue attività <span class="note" style="font:500 14px Inter,sans-serif">${mie.filter(p=>s.sel[p.id]).length} di ${mie.length}</span></h3><div class="plist">${mie.map(p=>rigaLuogo(s,si,p)).join("")}</div></div>`;
+ [1,2,3,4].forEach(t=>{const ps=s.pois.filter(p=>p.t===t&&!p.mio&&okP(p)&&(!q||norm(p.n).includes(q))&&(!f.c||p.c===f.c)).sort((a,b)=>a.r-b.r);if(!ps.length)return;
   h+=`<div class="tier"><h3><span class="lv lv${t}">${t}</span>${TIER[t-1]} <span class="note" style="font:500 14px Inter,sans-serif">${ps.filter(p=>s.sel[p.id]).length} di ${ps.length}</span></h3><div class="plist">${ps.map(p=>rigaLuogo(s,si,p)).join("")}</div></div>`});
  return h||'<p class="empty">Nessun luogo con questi filtri.</p>';
 }
@@ -4988,7 +4995,7 @@ function renderPlan(){
   const legLine=(r)=>`<div class="walk"><span></span><span class="ln"></span><span>${modeTxt(r.l)} · ${r.l.min} min · ${fmtKm(r.l.d)} · <a href="${legUrl(s.cn,r.a,r.b,r.l.mode)}" target="_blank" rel="noopener">percorso ${IC.ext}</a>${r.l.ai&&r.l.ai.percorso?`<span class="dir">${esc(r.l.ai.percorso)}</span>`:""}</span></div>`;
   const miscRow=r=>r.type==="arrive"&&!r.tr?`<div class="free"><b>${hm(r.a)}</b> <span>${arrTx(r)}${r.via?"":": da qui parte il primo giorno"}</span></div>`:r.type==="arrive"?`<div class="free"><b>${hm(r.a)}</b> Viaggio da ${esc(r.from)} ${esc(r.tr.how)}, circa ${dur(r.b-r.a)}: arrivo verso le ${hm(r.b)}</div>`:r.type==="free"?r.bk?`<div class="free"><b>${hm(r.a)}</b> <span>Tempo libero fino alle ${hm(r.b)}, orario prenotato per ${esc(r.bk)} · presentati 10-15 minuti prima</span></div>`:`<div class="free"><b>${hm(r.a)}</b> Tempo libero fino alle ${hm(r.b)} · riposo, shopping o rientro in hotel, poi la tappa della sera</div>`:`<div class="lunch"><b>${hm(r.a)}</b> ${pausaTx(r.a)} · 1 h</div>`;
   const busBtn=(a,b,l)=>l.mode==="walk"&&l.d>=0.8?`<a class="btn sm" href="${legUrl(s.cn,a,b,"bus")}" target="_blank" rel="noopener">Coi mezzi ${IC.ext}</a>`:"";
-  const poiRow=(r)=>{const p=r.p,k=r.i;return`<div class="it"><span class="tm">${hm(r.a)}<small>${hm(r.b)}</small></span><span class="num" style="background:${c}">${k+1}</span><div><button type="button" class="popen" data-sk="${d.s}" data-id="${esc(p.id)}" data-di="${i}" aria-label="Apri la scheda: ${esc(p.n)}">${fotoBox(s,p,250)}<h4>${esc(p.n)}</h4><span class="go" aria-hidden="true">›</span></button>${locHtml(p,d.s)}<p>${esc(p.d)}</p>${tipHtml(p)}<span class="meta"><span class="tag">${TIER1[p.t-1]}</span><span class="tag">${CAT[p.c]}</span><span class="tag">${dur(p.m)}</span>${statoTxt(s,p)===PST.pagato?"":`<span class="tag ${!p.fuori&&(p.k===2||p.b)?"k2":""}">${tickTxt(p)}</span>`}${priceOf(s,p)!=null?`<span class="tag">${eur(priceOf(s,p))}</span>`:""}${tagsHtml(p,s,i)}</span>${prenHtml(s,d.s,p,r,i)}${tappaHtml(s,d.s,p,i)}
+  const poiRow=(r)=>{const p=r.p,k=r.i;return`<div class="it"><span class="tm">${hm(r.a)}<small>${hm(r.b)}</small></span><span class="num" style="background:${c}">${k+1}</span><div><button type="button" class="popen" data-sk="${d.s}" data-id="${esc(p.id)}" data-di="${i}" aria-label="Apri la scheda: ${esc(p.n)}">${fotoBox(s,p,250)}<h4>${esc(p.n)}</h4><span class="go" aria-hidden="true">›</span></button>${locHtml(p,d.s)}<p>${esc(p.d)}</p>${tipHtml(p)}<span class="meta"><span class="tag">${p.mio?"La tua attività":TIER1[p.t-1]}</span><span class="tag">${CAT[p.c]}</span><span class="tag">${dur(p.m)}</span>${statoTxt(s,p)===PST.pagato?"":`<span class="tag ${!p.fuori&&(p.k===2||p.b)?"k2":""}">${tickTxt(p)}</span>`}${priceOf(s,p)!=null?`<span class="tag">${eur(priceOf(s,p))}</span>`:""}${tagsHtml(p,s,i)}</span>${prenHtml(s,d.s,p,r,i)}${tappaHtml(s,d.s,p,i)}
      <div class="ctl"><button type="button" data-mv="up" data-d="${i}" data-k="${k}" aria-label="Sposta prima" ${k===0?"disabled":""}>↑</button><button type="button" data-mv="down" data-d="${i}" data-k="${k}" aria-label="Sposta dopo" ${k===inf.pts.length-1?"disabled":""}>↓</button><select data-day="${i}" data-k="${k}" aria-label="Sposta in un altro giorno">${opts}</select><button type="button" data-mv="rm" data-d="${i}" data-k="${k}">Togli</button></div></div></div>`};
   const G=gDay(inf),NP=inf.pts.length;
   const nav=G?`<div class="gnav"><span class="gi">${IC.pin}</span><b>${s.cn?"Il giro del giorno sulle mappe":"Il giro del giorno in Google Maps"}</b><span class="note">${inf.hotel?"Dall'hotel":"Dalla prima tappa"}, ${NP} ${NP>1?"tappe":"tappa"} in ordine${inf.hotel?" e ritorno in hotel":""}. Si apre con la navigazione passo per passo.</span><div class="row">${s.cn?`<a class="btn pri sm" href="${dayUrl(true,inf.pts,inf.hotel)}" target="_blank" rel="noopener">Tappe su Amap ${IC.ext}</a><a class="btn map sm" href="${G.all}" target="_blank" rel="noopener">Google Maps (in Cina serve VPN) ${IC.ext}</a>`:`<a class="btn pri sm" href="${G.all}" target="_blank" rel="noopener">Apri in Google Maps ${IC.ext}</a>`}</div>${G.parts.length?`<div class="parts">${G.cut?"Più di 10 punti, apri a parti:":"Se il telefono mostra solo alcune tappe, apri a parti:"} ${G.parts.map((p,k)=>`<a href="${p.u}" target="_blank" rel="noopener">${k+1} · ${p.t}</a>`).join("")}</div>`:""}</div>`:"";
@@ -5166,7 +5173,7 @@ function makePdf(){
     doc.setFont("helvetica","bold");doc.setFontSize(10);doc.text(hm(r.a),M,y);doc.setFont("helvetica","normal");doc.setFontSize(8.5);doc.setTextColor(120,128,150);doc.text(hm(r.b),M,y+4.5);
     doc.setFillColor(...c);doc.circle(M+19,y-1.2,3,"F");doc.setTextColor(255);doc.setFont("helvetica","bold");doc.setFontSize(8);doc.text(String(r.i+1),M+19,y-0.1,{align:"center"});
     doc.setTextColor(18,25,51);doc.setFontSize(11);doc.text(T(p.n),M+26,y);if(lz)pdfLoc(doc,p.z,M+26,y+5,10,c,true,CW-28);y+=lz;
-    doc.setFont("helvetica","normal");doc.setFontSize(8.5);doc.setTextColor(91,99,128);pdfLoc(doc,T([bkTxt(s,p),TIER1[p.t-1],CAT[p.c],dur(p.m),statoTxt(s,p)===PST.pagato?"":tickTxt(p),priceOf(s,p)!=null?eur(priceOf(s,p)):"",tmTxt(p),p.fuori?"":clTxt(p)].filter(Boolean).join(" · ")),M+26,y+4.5,8.5,[91,99,128],false,CW-26);
+    doc.setFont("helvetica","normal");doc.setFontSize(8.5);doc.setTextColor(91,99,128);pdfLoc(doc,T([bkTxt(s,p),p.mio?"La tua attività":TIER1[p.t-1],CAT[p.c],dur(p.m),statoTxt(s,p)===PST.pagato?"":tickTxt(p),priceOf(s,p)!=null?eur(priceOf(s,p)):"",tmTxt(p),p.fuori?"":clTxt(p)].filter(Boolean).join(" · ")),M+26,y+4.5,8.5,[91,99,128],false,CW-26);
     doc.setTextColor(18,25,51);doc.setFontSize(9);doc.text(desc,M+26,y+9);nl.forEach((x,k)=>pdfLoc(doc,x,M+26,y+9+desc.length*4+k*4.2,9,[107,82,8],true,CW-26));doc.setTextColor(18,25,51);y+=h-lz+2;
    });y+=3;
   });
@@ -5385,7 +5392,7 @@ function makeXlsx(){const infos=S.plan.map(dayInfo),R=[["Giorno","Data","Città"
    else if(r.type==="leg")R.push([g,ds,s.city,"","","→ verso "+r.b.n,"","","","","","","",modeTxt(r.l)+" · "+r.l.min+" min · "+fmtKm(r.l.d),{url:legUrl(s.cn,r.a,r.b,r.l.mode),t:"Percorso"}]);
    else if(r.type==="lunch")R.push([g,ds,s.city,hm(r.a),hm(r.a+60),pausaTx(r.a),"","","","1 h","","","","",""]);
    else if(r.type==="free")R.push([g,ds,s.city,hm(r.a),hm(r.b),"Tempo libero","","","","","","","","",""]);
-   else if(r.type==="poi"){const p=r.p,v=priceOf(s,p);R.push([g,ds,s.city,hm(r.a),hm(r.b),p.n,p.z||"",p.d,[bkTxt(s,p),p.nt,p.mt?"Metro: "+metroTxt(p):p.bu,tmTxt(p)].filter(Boolean).join(" · "),dur(p.m),statoTxt(s,p)||tickTxt(p),v==null?"?":v,closedOn(p,i)?"CHIUSO QUESTO GIORNO! "+clTxt(p):clTxt(p),"",{url:mapSearch(s.cn,p.z||p.n,s.city),t:"Mappa"},codiciDi(p),noteDi(s,p)])}})});
+   else if(r.type==="poi"){const p=r.p,v=priceOf(s,p);R.push([g,ds,s.city,hm(r.a),hm(r.b),p.n,p.z||"",p.d,[bkTxt(s,p),p.nt,p.mt?"Metro: "+metroTxt(p):p.bu,tmTxt(p)].filter(Boolean).join(" · "),dur(p.m),statoTxt(s,p)||tickTxt(p),v==null?"?":v,closedOn(p,i)?"CHIUSO QUESTO GIORNO! "+clTxt(p):clTxt(p),"",{url:mapSearch(s.cn,p.lu||p.z||p.n,s.city),t:"Mappa"},codiciDi(p),noteDi(s,p)])}})});
  const tot=infos.reduce((a,x)=>a+x.eur.t,0);R.push({st:B,cells:["Totale","","","","","Biglietti (prezzi indicativi)","","","","","",Math.round(tot),"","",""]});
  const H=[["Città","Dal","Al","Giorni","Hotel","Mappa"]];S.stops.forEach((s,si)=>{if(!s.city.trim())return;const r=stopRange(si),h=hotelOf(s);H.push([s.city,r?fmtDate(r.a,true):"",r?fmtDate(r.b,true):"",s.days,h?h.n:"(non indicato)",h?{url:s.cn?"https://uri.amap.com/marker?position="+amapPt(h).split(",").slice(0,2).join(",")+"&coordinate=gaode&callnative=0":"https://www.google.com/maps/search/?api=1&query="+ll(h),t:"Mappa"}:""])});
  const I=[["Città","Tipo","Nome","Nome locale","Note","Mappa"]],seen=new Set();S.stops.forEach(s=>{const ci=s.key&&CINFO[s.key];if(!ci||seen.has(s.key))return;seen.add(s.key);I.push([s.city,"Emergenze",ci.em,"","",""]);
@@ -5547,7 +5554,65 @@ document.addEventListener("change",async e=>{salvaTesto(e);const c=e.target;if(!
   let x=prenDi(id)[0];if(x)x.files=(x.files||[]).concat(nf);else{const i=giornoTappa(id),dt=i>=0&&dayDate(i),k=orario(s,p);x={id:uid(),tipo:"bigl",tit:p.n,pid:id,files:nf};if(dt)x.d=localISO(dt);if(k!=null)x.h=String(Math.floor(k/60)).padStart(2,"0")+":"+String(k%60).padStart(2,"0");pren().push(x)}
   tapSet(s,id,{st:"pagato"});S.sample=false;persist();ridisegna();if(nf.length===fl.length)toast(nf.length>1?"Biglietti caricati":"Biglietto caricato: lo trovi qui e in «Prenotazioni»")}
 });
-document.addEventListener("submit",e=>{if(e.target.id==="edF"){e.preventDefault();edSalva()}});
+document.addEventListener("submit",e=>{if(e.target.id==="edF"){e.preventDefault();edSalva()}if(e.target.id==="atF"){e.preventDefault();atSalva()}});
+/* ---------- attività aggiunte dall'utente ----------
+   Finiscono tra i luoghi della città (s.extra, con mio:1). L'orario lo sceglie l'utente (s.book) oppure l'app:
+   dal nome capisce se è una cosa da sera o da mattina, altrimenti la mette dove allunga meno il giro. */
+const SERA=/\b(cena|cenare|ristorante|aperitivo|spettacolo|spettacoli|concerto|teatro|opera|musical|tramonto|notturn[aoi]|serale|serali|sera|serata|notte|discoteca|pub|bar|cocktail|fuochi|night|dinner|restaurant|sunset|show|concert|evening|theatre|theater|drinks|fireworks)\b/,MATT=/\b(colazione|alba|trekking|escursione|mongolfiera|mattina|mercato|breakfast|sunrise|hike|hiking|balloon|morning|market)\b/;
+const VUOTE=/^(giro|visita|tour|alla|allo|alle|agli|della|dello|delle|degli|nella|nelle|sulla|sulle|with|from|visit|trip|the|una|con|per|sul|del|dei|and|di|al|il|la|le|lo|un|in|on|of|to|at|a)$/;
+const momento=n=>{n=norm(n);return SERA.test(n)?"s":MATT.test(n)?"m":""};
+function giaInElenco(s,n){const w=norm(n).split(" ").filter(x=>x.length>2&&!VUOTE.test(x));if(!w.length||w.join("").length<4)return[];return s.pois.filter(p=>!p.mio&&okP(p)&&w.every(x=>norm(p.n).split(" ").some(y=>y.startsWith(x)))).slice(0,3)}
+function apriAtt(si,p){const s=S.stops[si],b=p&&s.book&&s.book[p.id];history.pushState({pren:1},"",location.href);
+ ED={att:1,si,id:p?p.id:null,x:{},agg:[],via:[],da:document.activeElement,v:p?{n:p.n,q:p.lq||"",loc:p.nol?null:{n:p.lu||p.n,lat:p.lat,lon:p.lon},m:p.m0||p.m,o:b?"x":p.o2||"",h:b?hm(b.t):"",g:b?b.g:null,eur:s.price&&s.price[p.id]!=null?s.price[p.id]:""}:{n:"",q:"",loc:null,m:120,o:"",h:"",g:null,eur:""}};atDis();$("#at_n").focus()}
+const atH=h=>/^\d\d:\d\d/.test(h)?+h.slice(0,2)*60+ +h.slice(3,5):null;
+function atLeggi(){const V=ED.v,g=k=>$("#at_"+k);if(g("n"))V.n=g("n").value;if(g("q")){if(g("q").value.trim()!==V.q){V.loc=null;V.q=g("q").value.trim()}}if(g("m")){const m=+g("m").value;if(m!==V.m){V.m=m;V.mio=1}}if(g("o"))V.o=g("o").value;if(g("h"))V.h=g("h").value;if(g("g"))V.g=g("g").value===""?null:+g("g").value;if(g("eur"))V.eur=g("eur").value.trim()}
+const atMom=()=>{const V=ED.v;if(V.o==="x")return"Il resto del giro si organizza intorno a questo orario.";if(V.o==="s")return"L'app la mette la sera, dalle 18:00.";if(V.o==="m")return"L'app la mette tra le prime tappe della mattina.";if(ED.gia)return"L'app la mette nel momento più comodo del giro. Di solito il momento migliore è: "+oraMigliore(ED.gia)+".";const k=momento(V.n);return k==="s"?"Sembra una cosa da sera: l'app la mette dalle 18:00.":k==="m"?"Sembra una cosa da mattina: l'app la mette tra le prime tappe.":"L'app la mette nel giorno e nell'ora in cui ti fa fare meno strada."};
+function atGia(){const L=ED.gia||ED.id?[]:giaInElenco(S.stops[ED.si],ED.v.n);return L.length?`C'è già in elenco, con foto e consigli:${L.map(p=>`<button type="button" class="pick" data-atp="${esc(p.id)}">${esc(p.n)} · ${dur(p.m)}${S.stops[ED.si].sel[p.id]?" · già nel viaggio":""}</button>`).join("")}`:""}
+function atDis(){const V=ED.v,s=S.stops[ED.si],G=ED.gia,y=$("#edp .sbox")?.scrollTop||0,i0=S.stops.slice(0,ED.si).reduce((a,x)=>a+(x.status==="ok"?x.days:0),0);
+ const D=[30,60,90,120,150,180,240,300,360,480];if(!D.includes(V.m))D.push(V.m);D.sort((a,b)=>a-b);
+ $("#edp").innerHTML=`<div class="sbox"><button type="button" class="sx" data-edx aria-label="Chiudi senza salvare">×</button><div class="sin" style="padding-top:20px"><h2 id="edT" style="padding-right:56px">${ED.id?"Modifica attività":"Aggiungi un'attività"}</h2><span class="note">${esc(s.city)}</span>
+ <form class="edf" id="atF">${G?`<div class="w"><p style="margin:0"><b>${esc(G.n)}</b><span class="note" style="display:block">${esc(G.d)}</span></p><button type="button" class="outb" data-atp="">Scrivi un'altra attività</button></div>`:`<div class="w"><label for="at_n">Cosa vuoi fare?</label><input id="at_n" maxlength="80" autocomplete="off" value="${esc(V.n)}" placeholder="Es. Crociera al tramonto"><div class="hres" id="atG" aria-live="polite">${atGia()}</div></div>
+ <div class="w"><label for="at_q">Dove? <span class="note">(facoltativo)</span></label><div class="hrow"><input id="at_q" autocomplete="off" value="${esc(V.q)}" placeholder="Posto o indirizzo da cui si parte"><button type="button" class="btn sm" data-atf>Trova</button></div><div class="hres ${V.loc?"ok":""}" id="atR" aria-live="polite">${V.loc?"✓ "+esc(short(V.loc.n,90)):"Senza un posto l'app la considera in centro città."}</div></div>
+ <div><label for="at_m">Quanto dura</label><select id="at_m">${D.map(m=>`<option value="${m}" ${m===V.m?"selected":""}>${dur(m)}</option>`).join("")}</select></div><div><label for="at_eur">Prezzo in euro</label><input id="at_eur" inputmode="decimal" maxlength="9" value="${esc(String(V.eur).replace(".",","))}" placeholder="Facoltativo"></div>`}
+ <div class="w"><label for="at_o">Quando?</label><select id="at_o">${[["","Decide l'app"],...(G?[]:[["m","Di mattina"],["s","Di sera"]]),["x","A un orario preciso"]].map(([k,n])=>`<option value="${k}" ${V.o===k?"selected":""}>${n}</option>`).join("")}</select><p class="attw" id="atW" aria-live="polite">${esc(atMom())}</p></div>
+ ${V.o==="x"?`<div><label for="at_h">A che ora</label><input type="time" id="at_h" value="${esc(V.h)}"></div><div><label for="at_g">Che giorno</label><select id="at_g"><option value="">Qualsiasi giorno</option>${Array.from({length:s.days},(_,j)=>`<option value="${j}" ${V.g===j?"selected":""}>Giorno ${i0+j+1}${dayDate(i0+j)?" · "+esc(fmtDate(dayDate(i0+j))):""}</option>`).join("")}</select></div>`:""}
+ <div class="w sazioni"><button class="btn pri" type="submit">${ED.id?"Salva":"Aggiungi al viaggio"}</button>${ED.id?'<button class="btn" type="button" data-atd>Elimina</button>':""}</div></form></div></div>`;$("#edp").hidden=false;document.body.classList.add("fermo");$("#edp .sbox").scrollTop=y}
+/* true = posto trovato o scelto; false = l'utente deve ancora scegliere */
+async function atTrova(){atLeggi();const E=ED,V=E.v,out=$("#atR"),q=V.q;if(!q){out.className="hres";out.textContent="Scrivi il nome del posto o l'indirizzo.";return false}
+ out.className="hres";out.innerHTML='<span class="spin"></span> Cerco «'+esc(q)+'»…';const res=await findHotel(q,S.stops[E.si]);if(ED!==E||!$("#atR"))return false;const o=$("#atR");
+ if($("#at_q").value.trim()!==q){o.textContent="";return false}
+ if(!res.length){E.ko=q;o.textContent=navigator.onLine===false?"Serve internet per cercare il posto. Puoi salvare lo stesso e indicarlo dopo.":"Non trovato vicino a "+S.stops[E.si].city+". Prova con l'indirizzo, oppure salva lo stesso.";return false}
+ if(res.length===1){V.loc=res[0];o.className="hres ok";o.textContent="✓ "+short(res[0].n,90);return true}
+ E.res=res;o.innerHTML="Quale di questi?"+res.map((r,k)=>`<button type="button" class="pick" data-atk="${k}">${esc(r.n)}</button>`).join("");o.scrollIntoView({block:"nearest"});return false}
+async function atSalva(){atLeggi();const E=ED,V=E.v,si=E.si,s=S.stops[si],G=E.gia,n=V.n.trim();
+ if(!G&&!n){toast("Scrivi cosa vuoi fare");$("#at_n").focus();return}
+ const t=V.o==="x"?atH(V.h):null;if(V.o==="x"&&t==null){toast("Scegli a che ora");$("#at_h").focus();return}
+ if(!G&&V.q&&!V.loc&&E.ko!==V.q){const b=$("#atF [type=submit]");b.disabled=true;const ok=await atTrova();if(ED!==E)return;b.disabled=false;if(!ok)return}
+ let p=G;if(!p){const c=V.loc||hotelOf(s)||cityCenter(s);if(!c){toast("Indica un posto");$("#at_q").focus();return}
+  p=E.id&&poi(si,E.id);if(!p){p={id:"mio-"+uid(),mio:1,t:1,r:-1,c:"div",d:""};s.extra.push(p);s.pois.push(p)}
+  const k=norm(n);const eur=V.eur===""?null:Math.max(0,+V.eur.replace(/[€\s]/g,"").replace(",",".")||0);
+  Object.assign(p,{n,lat:+c.lat,lon:+c.lon,m:V.m,m0:V.m,lq:V.q,c:/\b(cena|pranzo|colazione|aperitivo|ristorante|mercato|dinner|lunch|breakfast|restaurant|market)\b/.test(k)?"mer":"div",k:eur>0?1:0});
+  if(V.loc){p.lu=V.loc.n;delete p.nol}else{delete p.lu;p.nol=1}
+  const o=V.o==="x"?"":V.o||momento(n);if(o)p.o=o;else delete p.o;if(V.o&&V.o!=="x")p.o2=V.o;else delete p.o2;
+  s.price=s.price||{};if(eur!=null)s.price[p.id]=eur;else delete s.price[p.id];attach(s)}
+ s.sel[p.id]=true;s.book=s.book||{};if(G&&s.out&&s.out[p.id]){delete s.out[p.id];applyOut(s)}if(t!=null)s.book[p.id]={t,g:V.g!=null&&V.g<s.days?V.g:null};else delete s.book[p.id];
+ if(G)s.auto=false;else if(s.auto)preselect(s);atFine(p,E.id?"Attività salvata":"Aggiunta al viaggio")}
+/* se il giro non è stato sistemato a mano si rifà subito, così l'app può dire quando conviene */
+function atFine(p,m){const mano=S.plan&&S.plan.some(d=>d.man||d.mv);changed();
+ if(!mano&&S.stops.some(s=>Object.values(s.sel).some(Boolean))){if(S.plan&&S.plan.length)pushHist();buildPlan();persist()}
+ if(p&&!S.stale){const i=giornoTappa(p.id),r=i>=0&&dayInfo(S.plan[i]).rows.find(x=>x.type==="poi"&&x.p.id===p.id);if(r)m+=": giorno "+(i+1)+" "+(orario(S.stops[S.plan[i].s],p)!=null?"alle ":"verso le ")+hm(orario(S.stops[S.plan[i].s],p)??quarto(r.a))}dopoVia(m)}
+function atElimina(b){if(b.dataset.ok!=="1"){b.dataset.ok="1";b.textContent="Elimina davvero?";return}const s=S.stops[ED.si],id=ED.id;["extra","pois"].forEach(k=>s[k]=s[k].filter(p=>p.id!==id));["sel","book","price","tap","out"].forEach(k=>{if(s[k])delete s[k][id]});if(S.plan){S.plan.forEach(d=>d.ids=d.ids.filter(x=>x!==id));S.plan.forEach((d,i)=>ordina(i))}S.hist=[];attach(s);if(s.auto)preselect(s);atFine(null,"Attività eliminata")}
+document.addEventListener("input",e=>{if(!ED||!ED.att)return;if(e.target.id==="at_n"){atLeggi();const V=ED.v;/* durata di partenza secondo il nome, finché non la sceglie l'utente */if(!V.mio&&!ED.id){const k=norm(V.n);V.m=/\b(colazione|aperitivo|breakfast|drinks)\b/.test(k)?60:/\b(cena|pranzo|ristorante|dinner|lunch|restaurant)\b/.test(k)&&!/\b(spettacolo|show)\b/.test(k)?90:120;$("#at_m").value=V.m}$("#atG").innerHTML=atGia();$("#atW").textContent=atMom()}});
+document.addEventListener("change",e=>{if(!ED||!ED.att||e.target.id!=="at_o")return;atLeggi();atDis();$(ED.v.o==="x"?"#at_h":"#at_o").focus()});
+document.addEventListener("keydown",e=>{if(e.target.id==="at_q"&&e.key==="Enter"){e.preventDefault();atTrova()}});
+document.addEventListener("click",e=>{const q=s=>e.target.closest&&e.target.closest(s);let b;
+ if(b=q("[data-atn]"))return apriAtt(+b.dataset.atn);
+ if(b=q("[data-atm]")){const p=poi(+b.dataset.atm,b.dataset.id);if(p)apriAtt(+b.dataset.atm,p);return}
+ if(!ED||!ED.att)return;
+ if(q("[data-atf]"))return void atTrova();
+ if(b=q("[data-atp]")){atLeggi();ED.gia=b.dataset.atp?poi(ED.si,b.dataset.atp):null;if(ED.gia){const k=S.stops[ED.si].book?.[ED.gia.id];ED.v.o=k||ED.v.o==="x"?"x":"";if(k){ED.v.h=hm(k.t);ED.v.g=k.g}}atDis();$(ED.gia?"#at_o":"#at_n").focus();return}
+ if(b=q("[data-atk]")){atLeggi();ED.v.loc=ED.res[+b.dataset.atk];const o=$("#atR");o.className="hres ok";o.textContent="✓ "+short(ED.v.loc.n,90);return}
+ if(b=q("[data-atd]"))return atElimina(b)});
 document.addEventListener("click",async e=>{const q=s=>e.target.closest&&e.target.closest(s);let b;
  if(b=q("[data-pv]")){const x=pren().find(y=>y.id===b.dataset.pv);if(x)vedi(x,b.dataset.f);return}
  if(b=q("[data-pe]")){const x=pren().find(y=>y.id===b.dataset.pe);if(x)apriPren(x);return}

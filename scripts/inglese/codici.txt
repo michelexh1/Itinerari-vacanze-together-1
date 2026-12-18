@@ -555,3 +555,19 @@ and
 monaco di baviera
 il cairo
 cairo
+atF
+hres ok
+mio-
+extra
+pois
+sel
+book
+price
+tap
+out
+[data-atn]
+[data-atm]
+[data-atf]
+[data-atp]
+[data-atk]
+[data-atd]
