@@ -571,3 +571,12 @@ out
 [data-atp]
 [data-atk]
 [data-atd]
+[data-ogt]
+[data-ogx]
+boolean
+riA
+riD
+[data-ri]
+[data-ri="{0}"][data-v="{1}"]
+hidden
+vuoto
