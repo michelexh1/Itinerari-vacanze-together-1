@@ -1,0 +1,10 @@
+﻿ITINERARI DI VIAGGIO - versione 4.3
+
+Build            i file pronti da usare:
+  PC/            Setup-Itinerari-di-viaggio.exe  (installa, aggiorna; si disinstalla da Impostazioni > App)
+  Android/       Itinerari di viaggio.apk  (da aprire sul telefono) - il file .aab (Per il Play Store) e' per il Play Store
+  iPhone/        cartella app + GUIDA.txt  (app web da pubblicare una volta, poi si aggiunge alla Home)
+  Itinerari-iPhone-web.zip   la stessa cartella iPhone, gia' compressa
+
+Codice sorgente  tutto il materiale tecnico per modificare e ricreare le versioni (non serve per usare l'app).
+                 Si rigenerano con: python build.py (PC e iPhone) e crea-app.ps1 (Android).

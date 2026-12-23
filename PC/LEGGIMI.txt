@@ -1,0 +1,39 @@
+ITINERARI DI VIAGGIO - crea l'itinerario giorno per giorno
+==========================================================
+
+INSTALLAZIONE SUL PC (1 minuto)
+1. Fai doppio clic su "Setup-Itinerari-di-viaggio.exe" e premi Si.
+   Se Windows mostra "Windows ha protetto il PC": clicca "Ulteriori informazioni" > "Esegui comunque"
+   (succede con ogni programma non firmato, non e' un problema).
+2. Apri "Itinerari di viaggio" dall'icona sul Desktop o dal menu Start.
+
+Usa Microsoft Edge (gia presente in Windows) per mostrare l'app nella sua finestra;
+i viaggi salvati restano sul PC, separati dal browser normale.
+
+COME SI USA
+1. Viaggio: aggiungi le citta nell'ordine in cui le visiterai, quanti giorni resti,
+   la data di arrivo, il ritmo (rilassato, normale, intenso) e l'ora di partenza.
+2. Luoghi: l'app propone i luoghi da vedere in quattro livelli, dal piu visitato
+   al meno visitato. Aggiungi o togli: la barra dice se il tempo basta.
+3. Itinerario: i luoghi divisi per giorni e per zone vicine, con il giro piu rapido
+   a piedi o con i mezzi, la pausa pranzo e le mappe di ogni giornata.
+   - "Giro su Google Maps" apre il percorso (Amap per la Cina).
+   - "Scarica PDF" salva l'itinerario da stampare o mandare.
+   - "Salva" lo mette in "I miei viaggi".
+4. Prenotazioni: carica biglietti, voli, hotel e documenti (PDF o foto). Si aprono
+   anche senza internet e restano solo su questo PC: tieni gli originali nella tua email.
+
+COSA C'E' DENTRO
+- 80 citta pronte in tutto il mondo, con i giorni consigliati, con posizione, tempi di visita e biglietti.
+- Funziona anche senza internet (le foto, le strade sulla mappa del PDF, Google Maps e i caratteri grafici no).
+
+AGGIORNARE
+- Esegui il nuovo "Setup-Itinerari-di-viaggio.exe": i viaggi salvati restano.
+
+DISINSTALLARE
+- Impostazioni di Windows > App > App installate > "Itinerari di viaggio" > Disinstalla.
+- Oppure dal menu Start: "Disinstalla Itinerari di viaggio".
+Ti chiede se tenere i viaggi salvati.
+
+VERSIONI PER TELEFONO
+- Android e iPhone: vedi le cartelle "Android" e "iPhone" e il file GUIDA.txt che c'e' dentro.
