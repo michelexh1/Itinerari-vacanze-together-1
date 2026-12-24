@@ -10,6 +10,8 @@
 <meta name="apple-mobile-web-app-title" content="Itinerari">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>
+/* aspetto: modo chiaro/scuro e tema colore scelti nelle Impostazioni */
+(function(){try{var m=localStorage.getItem('itinerari.modo'),t=localStorage.getItem('itinerari.tema'),e=document.documentElement;if(m==='light'||m==='dark')e.dataset.theme=m;if(t&&t!=='oceano')e.dataset.tema=t}catch(x){}})();
 /* lingua: quella scelta col tasto IT / EN, altrimenti quella del telefono. index.html è in italiano, en.html in inglese */
 (function(){var io=document.documentElement.lang,v=null,d=location.protocol==="file:"||location.pathname.indexOf(".html")>0;
  try{v=localStorage.getItem("itinerari.lingua");
@@ -30,7 +32,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0a1020);--ink:light-dark(#121933,#eef1f9);--mut:light-dark(#5b6380,#a4adc6);
 --line:light-dark(#e3e7f2,#222c4a);--soft:light-dark(#f3f6fc,#111a30);--card:light-dark(#ffffff,#0f172b);
---sea:light-dark(#0e3a8a,#0b2c6b);--sky:light-dark(#2c6bd8,#1a4aa8);--link:light-dark(#2c6bd8,#8db4ff);--sun:#ffc23d;--coral:#ff5a4a;
+--acc:#0a2763;--sea:light-dark(#0e3a8a,#0b2c6b);--sky:light-dark(#2c6bd8,#1a4aa8);--link:light-dark(#2c6bd8,#8db4ff);--sun:#ffc23d;--coral:#ff5a4a;
 --map:light-dark(#f2f6fd,#0d1730);--shadow:light-dark(0 1px 2px rgba(18,25,51,.06),0 1px 2px rgba(0,0,0,.4))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -52,8 +54,23 @@ body.app{-webkit-tap-highlight-color:transparent}
 .brand{display:flex;align-items:center;gap:10px;font:700 21px Fraunces,Georgia,serif;margin-right:auto}
 .lingua{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.1)}
 .lingua button{border:0;background:transparent;color:#fff;font-weight:700;font-size:13.5px;min-width:44px;min-height:38px;border-radius:999px}
-.lingua button[aria-pressed=true]{background:#fff;color:#0a2763}
+.lingua button[aria-pressed=true]{background:#fff;color:var(--acc)}
 @media(min-width:941px){.lingua{order:3}}
+@media(min-width:941px){.gear{order:4}}
+@media(max-width:560px){.top .gear{width:36px;height:36px;margin-left:-4px}header .top .lingua button{min-width:38px}}
+.gear{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;padding:0}
+dialog.imp{border:0;border-radius:0;background:var(--card);color:var(--ink);padding:0;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:none;margin:0;overflow:auto}
+.impH,.impB{max-width:640px;margin:0 auto;width:100%;box-sizing:border-box}
+.impR .lingua{background:var(--soft)}.impR .lingua button{color:var(--ink)}.impR .lingua button[aria-pressed=true]{background:var(--acc);color:#fff}
+dialog.imp::backdrop{background:rgba(10,16,32,.55)}
+.impH{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px}.impH h2{margin:0;font-size:19px}
+.impX{width:40px;height:40px;border:0;border-radius:999px;background:var(--soft);font-size:22px;line-height:1}
+.impB{display:grid;gap:4px;padding:8px 18px 18px}.impB>.btn{width:100%;margin-bottom:8px}
+.impR{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
+.impR div:first-child{display:grid;gap:2px;font-size:13.5px;color:var(--mut)}.impR b{color:var(--ink);font-size:15px}
+.impA{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.impA .btn{min-height:40px;padding:8px 14px}
+.impR .danger{color:#c62828;border-color:#c62828}
+#impMsg{margin:6px 0 0;font-size:13.5px;color:var(--mut);min-height:1.2em}
 @media(max-width:560px){.top .lingua button{min-width:42px;min-height:38px;font-size:13px}.top{column-gap:8px}.top .brand{position:relative;gap:8px;padding-bottom:13px;font-size:clamp(15px,4.7vw,18px)}.top .brand .verb{position:absolute;left:38px;bottom:-3px;margin:0;padding:0;background:none}}
 nav.steps{display:flex;gap:6px;overflow-x:auto;padding:2px}
 nav.steps a{flex:none;color:#fff;text-decoration:none;padding:8px 14px 8px 8px;border-radius:999px;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center;min-height:44px;background:rgba(255,255,255,.08)}
@@ -147,7 +164,7 @@ input:focus,select:focus{border-color:var(--sky);outline:none;box-shadow:0 0 0 3
 .scelta{flex:1 1 100%;font-weight:600;font-size:15px}
 .scelta>div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .scelta button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14.5px Inter,sans-serif}
-.scelta button[aria-pressed=true]{background:#0a2763;border-color:#6fa3f0;color:#fff}
+.scelta button[aria-pressed=true]{background:var(--acc);border-color:#6fa3f0;color:#fff}
 #scelte:not(:empty){display:grid;gap:12px;margin-top:12px}
 .tag:empty{display:none}
 .attw{font-size:14px;color:var(--mut);margin:6px 0 0}
@@ -178,7 +195,7 @@ input:focus,select:focus{border-color:var(--sky);outline:none;box-shadow:0 0 0 3
 .outb[aria-pressed=true]{border-style:solid;border-color:var(--coral);background:var(--coral);color:#fff}
 :root{--alto:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px))}
 /* striscia blu fissa dietro ora e batteria */
-body::before{content:"";position:fixed;inset:0 0 auto;height:var(--alto);background:#0a2763;z-index:40;pointer-events:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:var(--alto);background:var(--acc);z-index:40;pointer-events:none}
 .place{grid-template-columns:44px minmax(0,1fr)!important;gap:0!important;padding:8px 12px 8px 4px!important;align-items:stretch!important;cursor:default!important}
 .pk{display:grid;place-items:center;margin:0;cursor:pointer}
 .popen{display:grid;grid-template-columns:72px minmax(0,1fr) 18px;gap:12px;align-items:center;width:100%;padding:0;border:0;background:none;color:var(--ink);text-align:left;font:400 14px/1.4 Inter,sans-serif;cursor:pointer}
@@ -308,10 +325,10 @@ body.noai .aionly{display:none!important}
 .legend{font-size:12.5px;color:var(--mut);padding:10px 14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 16px}
 /* ===== nuova veste grafica ===== */
 :root{--bg:light-dark(#f3f5fa,#0a1020);--card:light-dark(#ffffff,#111a2e);--soft:light-dark(#f1f4fa,#18223c);--line:light-dark(#e2e7f0,#26324f);--mut:light-dark(#5d6683,#a4adc6);
- --map:light-dark(#eef3fb,#0e1830);--shc:light-dark(rgba(20,30,60,.10),rgba(0,0,0,.5));--grad:linear-gradient(135deg,#0a2763 0%,#123c96 52%,#2257c4 100%);
+ --map:light-dark(#eef3fb,#0e1830);--shc:light-dark(rgba(20,30,60,.10),rgba(0,0,0,.5));--grad:linear-gradient(135deg,var(--acc) 0%,var(--sea) 52%,var(--sky) 100%);
  --r:22px}
 body{background:var(--bg);-webkit-font-smoothing:antialiased}
-header{background:#0a2763;box-shadow:0 1px 0 rgba(255,255,255,.08) inset}
+header{background:var(--hdr,var(--acc));box-shadow:0 1px 0 rgba(255,255,255,.08) inset}
 .brand{font-size:20px;letter-spacing:-.01em}
 .brand svg{filter:drop-shadow(0 2px 6px rgba(255,90,74,.45))}
 nav.steps{background:rgba(255,255,255,.08);border-radius:999px;padding:4px;gap:2px}
@@ -522,7 +539,7 @@ textarea{display:block;width:100%;min-height:78px;resize:vertical;font:inherit;c
 .edf{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.edf>div{min-width:0}.edf>div.w{grid-column:1/-1}.edf label{display:block;margin:0 0 4px}.edf input{width:100%;min-width:0}
 label.up{position:relative;overflow:hidden;display:inline-flex!important;margin:0!important}.up input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font-size:0}.up:focus-within{outline:3px solid var(--sun);outline-offset:2px}
 .vis{position:fixed;inset:0;z-index:80;background:#fff;color:#121933;display:flex;flex-direction:column;color-scheme:light}.vis[hidden]{display:none}
-.vih{display:flex;align-items:center;gap:8px;padding:calc(8px + var(--alto,0px)) 12px 8px;background:#0e3a8a;color:#fff}.vih div{flex:1 1 auto;min-width:0}.vih b{display:block;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vih .cod{background:rgba(255,255,255,.18)}
+.vih{display:flex;align-items:center;gap:8px;padding:calc(8px + var(--alto,0px)) 12px 8px;background:var(--sea);color:#fff}.vih div{flex:1 1 auto;min-width:0}.vih b{display:block;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vih .cod{background:rgba(255,255,255,.18)}
 .vih button{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .vib{flex:1 1 auto;overflow:auto;background:#e8ebf3}.vib>div{margin:0 auto;display:grid;gap:8px;padding:8px 0}.vib img,.vib canvas{display:block;width:100%;background:#fff}
 @media(min-width:900px){.vib>div{max-width:900px}.vib>div.zoom{max-width:none}}
@@ -547,13 +564,31 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
 .cgr h4{margin:14px 0 4px;font:700 15px Inter,system-ui,sans-serif}
 .cgr ul{margin:0;padding-left:18px}.cgr li{margin:4px 0}.cgr p{margin:0}
 .cpa{margin-top:16px}.cpa>summary{cursor:pointer;font:700 22px Fraunces,Georgia,serif;padding:4px 0}.cpa>summary small{display:block;font:400 14px Inter,system-ui,sans-serif;color:var(--mut);margin-top:2px}
+/* temi colore */
+:root[data-tema=natale]{--acc:#6e0d1c;--sea:#a3132a;--sky:#1f8a4c;--hdr:linear-gradient(120deg,#6e0d1c,#b3162f 50%,#145c34);--link:light-dark(#b3152c,#ff9aa8);--bg:light-dark(#fff6f1,#0d1812);--card:light-dark(#fffdfb,#13231a);--soft:light-dark(#fdeae4,#1a2e23);--line:light-dark(#f0d0c8,#2d4d3b);--mut:light-dark(#7d5a57,#a9c7b4);}
+:root[data-tema=tramonto]{--acc:#7c2440;--sea:#c2431e;--sky:#f0662d;--hdr:linear-gradient(120deg,#6b1d4a,#d4491f 55%,#f59e3b);--link:light-dark(#c2410c,#ffb089);--bg:light-dark(#fff5ec,#1a0f10);--card:light-dark(#fffdfa,#261716);--soft:light-dark(#ffead6,#301d1a);--line:light-dark(#f5d8bd,#4d2f28);--mut:light-dark(#80604e,#d6b6a6);}
+:root[data-tema=foresta]{--acc:#0d4030;--sea:#17603f;--sky:#2f9461;--hdr:linear-gradient(120deg,#0a3529,#1f7a4f 55%,#7cbf52);--link:light-dark(#1b7446,#8fe0b0);--bg:light-dark(#eff7ef,#09140f);--card:light-dark(#fcfffc,#0f1f17);--soft:light-dark(#e0f0e2,#152a1f);--line:light-dark(#c8e0cc,#254232);--mut:light-dark(#52705a,#a0c2ac);}
+:root[data-tema=lavanda]{--acc:#34176e;--sea:#5130a8;--sky:#8a5cf0;--hdr:linear-gradient(120deg,#2c1363,#6a3fd0 55%,#d06ad6);--link:light-dark(#6c3fd6,#c8b2ff);--bg:light-dark(#f5f1fe,#120d22);--card:light-dark(#fefdff,#1b1431);--soft:light-dark(#ebe3fd,#251b42);--line:light-dark(#dbcef6,#3c2d66);--mut:light-dark(#6a5c92,#bcaee2);}
+:root[data-tema=ciliegio]{--acc:#8a1c47;--sea:#c2336b;--sky:#ee5b92;--hdr:linear-gradient(120deg,#7a1541,#d63e7c 55%,#f79ab5);--link:light-dark(#bd2c66,#ff9fc2);--bg:light-dark(#fff3f7,#1c0d14);--card:light-dark(#fffdfe,#28141d);--soft:light-dark(#ffe2ec,#341a26);--line:light-dark(#f6c9d9,#563142);--mut:light-dark(#8a5468,#e0b4c5);}
+:root[data-tema=notte]{--acc:#0b1240;--sea:#1b2a6b;--sky:#c99a1e;--hdr:linear-gradient(120deg,#050818,#1b2a6b 60%,#4a3a8f);--link:light-dark(#8a6200,#ffd166);--bg:light-dark(#faf6ea,#060a1a);--card:light-dark(#fffdf6,#0d1330);--soft:light-dark(#f3ead0,#141c42);--line:light-dark(#e5d8ae,#28325f);--mut:light-dark(#6e6440,#aab3d9);}
+:root[data-tema=natale] header::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:16px;pointer-events:none;background:radial-gradient(circle at 12px 6px,#ff3b3b 4px,transparent 5px),radial-gradient(circle at 34px 9px,#ffd34d 4px,transparent 5px),radial-gradient(circle at 56px 6px,#35d07f 4px,transparent 5px),radial-gradient(circle at 78px 9px,#4db3ff 4px,transparent 5px);background-size:88px 16px;filter:drop-shadow(0 0 5px rgba(255,211,77,.8));animation:luci 1.6s ease-in-out infinite alternate}
+:root[data-tema=natale]::after{--neve:light-dark(#a9c8ea,#ffffff);content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.75;background:radial-gradient(circle at 20px 30px,var(--neve) 3px,transparent 4px),radial-gradient(circle at 90px 140px,var(--neve) 2px,transparent 3px),radial-gradient(circle at 150px 60px,var(--neve) 4px,transparent 5px),radial-gradient(circle at 200px 190px,var(--neve) 2px,transparent 3px),radial-gradient(circle at 60px 210px,var(--neve) 3px,transparent 4px);background-size:240px 240px;animation:neve 12s linear infinite}
+:root[data-tema=notte] header{background:radial-gradient(circle at 30px 20px,#fff 1px,transparent 2px),radial-gradient(circle at 110px 70px,#ffe9a8 2px,transparent 3px),radial-gradient(circle at 190px 35px,#fff 1px,transparent 2px),radial-gradient(circle at 260px 95px,#fff 1px,transparent 2px),radial-gradient(circle at 150px 120px,#ffe9a8 1px,transparent 2px),var(--hdr);background-size:290px 140px,290px 140px,290px 140px,290px 140px,290px 140px,100% 100%}
+:root[data-tema=ciliegio] header{background:radial-gradient(ellipse 7px 4px at 30px 25px,rgba(255,222,232,.55) 95%,transparent),radial-gradient(ellipse 7px 4px at 120px 80px,rgba(255,222,232,.55) 95%,transparent),radial-gradient(ellipse 7px 4px at 210px 35px,rgba(255,222,232,.55) 95%,transparent),radial-gradient(ellipse 7px 4px at 270px 110px,rgba(255,222,232,.55) 95%,transparent),var(--hdr);background-size:300px 140px,300px 140px,300px 140px,300px 140px,100% 100%}
+:root[data-tema=tramonto] header{background:radial-gradient(circle at 88% 120%,rgba(255,224,130,.85),transparent 45%),var(--hdr)}
+@keyframes neve{to{background-position:60px 240px}}
+@keyframes luci{from{opacity:.55}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){:root[data-tema=natale]::after,:root[data-tema=natale] header::after{animation:none}}
+.temi{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;width:100%}.temi button{display:grid;gap:6px;justify-items:center;padding:6px 6px 8px;border:2px solid var(--line);border-radius:16px;background:var(--soft);font-weight:600;font-size:13px}.temi button i{display:grid;place-items:center;width:100%;height:56px;border-radius:11px;background:var(--g);font-style:normal;font-size:26px}.temi button[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.modi{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--soft)}.modi button{border:0;background:transparent;font-weight:700;font-size:13.5px;min-height:38px;padding:0 12px;border-radius:999px;color:var(--ink)}.modi button[aria-pressed=true]{background:var(--acc);color:#fff}
+.impR.col{flex-wrap:wrap}
 </style>
 </head>
 <body>
 <header>
  <div class="wrap top">
   <div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#ff5a4a"/><path d="M8 20c3-8 6 2 9-6s5-4 5-4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-dasharray="0.1 4.2"/><circle cx="8" cy="20" r="2.6" fill="#fff"/><path d="M22 6.5a3.6 3.6 0 0 1 3.6 3.6c0 2.6-3.6 6-3.6 6s-3.6-3.4-3.6-6A3.6 3.6 0 0 1 22 6.5z" fill="#ffc23d"/></svg>Itinerari di viaggio <span class="verb" id="verB"></span></div>
-  <div class="lingua" role="group" aria-label="Lingua / Language"><button type="button" data-lin="it" lang="it" title="Italiano">IT</button><button type="button" data-lin="en" lang="en" title="English">EN</button></div>
+  <button type="button" class="gear" id="impBtn" aria-label="Impostazioni" title="Impostazioni"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
   <nav class="steps" aria-label="Passaggi">
    <a href="#viaggio" data-v="viaggio"><b>1</b>Viaggio</a>
    <a href="#consigli" data-v="consigli"><b>2</b>Consigli</a>
@@ -665,6 +700,17 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
   </div>
  </section>
 </main>
+<dialog class="imp" id="imp" aria-labelledby="impT"><div class="impH"><h2 id="impT">Impostazioni</h2><button type="button" class="impX" id="impX" aria-label="Chiudi">×</button></div>
+<div class="impB">
+<div class="impR"><div><b>Lingua / Language</b></div><div class="lingua" role="group" aria-label="Lingua / Language"><button type="button" data-lin="it" lang="it" title="Italiano">IT</button><button type="button" data-lin="en" lang="en" title="English">EN</button></div></div>
+<div class="impR col"><div><b>Aspetto</b></div><div class="modi" role="group" aria-label="Aspetto"><button type="button" data-modo="auto">Automatico</button><button type="button" data-modo="light">Chiaro</button><button type="button" data-modo="dark">Scuro</button></div></div>
+<div class="impR col"><div><b>Tema colore</b></div><div class="temi" role="group" aria-label="Tema colore"><button type="button" data-tema="oceano" style="--g:linear-gradient(135deg,#0a2763,#2257c4)"><i aria-hidden="true">🌊</i><span>Oceano</span></button><button type="button" data-tema="natale" style="--g:linear-gradient(135deg,#6e0d1c,#b3162f 50%,#145c34)"><i aria-hidden="true">🎄</i><span>Natale</span></button><button type="button" data-tema="tramonto" style="--g:linear-gradient(135deg,#6b1d4a,#d4491f 55%,#f59e3b)"><i aria-hidden="true">🌅</i><span>Tramonto</span></button><button type="button" data-tema="foresta" style="--g:linear-gradient(135deg,#0a3529,#1f7a4f 55%,#7cbf52)"><i aria-hidden="true">🌲</i><span>Foresta</span></button><button type="button" data-tema="lavanda" style="--g:linear-gradient(135deg,#2c1363,#6a3fd0 55%,#d06ad6)"><i aria-hidden="true">💜</i><span>Lavanda</span></button><button type="button" data-tema="ciliegio" style="--g:linear-gradient(135deg,#7a1541,#d63e7c 55%,#f79ab5)"><i aria-hidden="true">🌸</i><span>Ciliegio</span></button><button type="button" data-tema="notte" style="--g:linear-gradient(135deg,#050818,#1b2a6b 60%,#4a3a8f)"><i aria-hidden="true">✨</i><span>Notte stellata</span></button></div></div>
+<button type="button" class="btn" id="impShare">Condividi l'app</button>
+<div class="impR"><div><b>Copia di sicurezza</b><span>Salva i viaggi in un file o ripristinali da un file.</span></div><div class="impA"><button type="button" class="btn" id="impExp">Esporta</button><button type="button" class="btn" id="impImp">Importa</button><input type="file" id="impFile" accept="application/json,.json" hidden></div></div>
+<div class="impR"><div><b>Informazioni</b><span id="impVer"></span><span>Foto da Wikimedia Commons, con autori e licenze.</span></div></div>
+<div class="impR"><div><b>Cancella i dati</b><span>Elimina i viaggi salvati su questo dispositivo.</span></div><div class="impA"><button type="button" class="btn danger" id="impDel">Cancella</button></div></div>
+<p id="impMsg" role="status" aria-live="polite"></p>
+</div></dialog>
 <footer class="sitefoot"><div class="wrap"><span><b>Itinerari di viaggio</b> · tempi stimati e prezzi indicativi</span><span id="verF"></span></div></footer>
 
 <script>
@@ -9484,7 +9530,7 @@ const VER=/*VER*/{"v": "4.4", "d": "24 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 document.querySelectorAll("[data-lin]").forEach(b=>{const x=b.dataset.lin;b.setAttribute("aria-pressed",String(x===document.documentElement.lang));b.onclick=()=>{if(x===document.documentElement.lang)return;try{persist()}catch(e){}cambiaLingua(x)}});
-if(/claude/.test(location.hostname))document.querySelector(".lingua").hidden=true;
+if(/claude/.test(location.hostname))document.querySelector(".lingua").closest(".impR").hidden=true;
 const ALIAS={rome:"roma",paris:"parigi",london:"londra",barcelona:"barcellona","new york":"newyork","new york city":"newyork",nyc:"newyork",florence:"firenze",venice:"venezia",prague:"praga",praha:"praga",lisbon:"lisbona",lisboa:"lisbona",milan:"milano",berlin:"berlino",wien:"vienna",naples:"napoli",seoul:"seul",beijing:"pechino",peking:"pechino",shanghai:"shanghai","hong kong":"hongkong",hongkong:"hongkong",bangkok:"bangkok",singapore:"singapore",singapur:"singapore",dubai:"dubai",tokio:"tokyo",tokyo:"tokyo",kyoto:"kyoto",istambul:"istanbul",stambul:"istanbul",costantinopoli:"istanbul",constantinople:"istanbul",bisanzio:"istanbul",lisbonne:"lisbona",barcelone:"barcellona",venise:"venezia",venedig:"venezia",florenz:"firenze",mailand:"milano",neapel:"napoli",rom:"roma",londres:"londra",madrid:"madrid",amsterdam:"amsterdam",prag:"praga",vienne:"vienna",berlino:"berlino",tokio:"tokyo",seoul:"seul",pekino:"pechino",bejing:"pechino",shangai:"shanghai",bangok:"bangkok",ny:"newyork","nuova york":"newyork",manhattan:"newyork",dubay:"dubai",singapor:"singapore",honkong:"hongkong","hong-kong":"hongkong",datung:"datong","monaco di baviera":"monaco","il cairo":"cairo"};
 /* nomi scritti dall'altra lingua nei viaggi salvati */
 const ALTRI=/*ALTRI*/{}/*FINE-ALTRI*/,NOMIV=/*NOMIV*/{"My trip":"Il mio viaggio","Rome and Florence":"Roma e Firenze"}/*FINE-NOMIV*/;
@@ -10116,6 +10162,20 @@ $("#rtabs").addEventListener("click",e=>{const b=e.target.closest("[data-reg]");
 $("#goPlan").onclick=()=>{$("#planBox").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});setTimeout(()=>{const e=S.stops.findIndex(x=>!x.city.trim());$("#city"+(e<0?0:e))?.focus({preventScroll:true})},450)};
 renderPopular();renderGiri();
 $("#verB").textContent="v"+VER.v;$("#verF").textContent="Versione "+VER.v+(VER.d?" · "+VER.d:"");
+(()=>{const e=document.documentElement,mt=document.querySelector('meta[name=theme-color]'),ls=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(x){}};
+const ag=()=>{const mo=e.dataset.theme||"auto",te=e.dataset.tema||"oceano";document.querySelectorAll("[data-modo]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.modo===mo)));document.querySelectorAll("[data-tema]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.tema===te)));if(mt)mt.content=getComputedStyle(document.querySelector("header")).backgroundColor};
+document.querySelectorAll("[data-modo]").forEach(b=>b.onclick=()=>{const v=b.dataset.modo;v==="auto"?delete e.dataset.theme:e.dataset.theme=v;ls("itinerari.modo",v==="auto"?null:v);ag()});
+document.querySelectorAll("[data-tema]").forEach(b=>b.onclick=()=>{const v=b.dataset.tema;v==="oceano"?delete e.dataset.tema:e.dataset.tema=v;ls("itinerari.tema",v==="oceano"?null:v);ag()});ag()})();
+(()=>{const d=$("#imp");if(!d)return;const LINK_APP="https://github.com/michelexh1/Itinerari-vacanze-together-1",m=t=>{$("#impMsg").textContent=t};
+const chiavi=()=>Object.keys(localStorage).filter(k=>/^itinerari/.test(k)&&k!=="itinerari.pagina");
+$("#impBtn").onclick=()=>{m("");$("#impVer").textContent="Versione "+VER.v+(VER.d?" · "+VER.d:"");d.showModal?d.showModal():d.setAttribute("open","")};
+$("#impX").onclick=()=>d.close();d.addEventListener("click",e=>{if(e.target===d)d.close()});
+$("#impShare").onclick=async()=>{try{if(navigator.share){await navigator.share({title:"Itinerari di viaggio",text:"Itinerari di viaggio: pianifica il viaggio giorno per giorno.",url:LINK_APP});return}await navigator.clipboard.writeText(LINK_APP);m("Link copiato negli appunti.")}catch(e){if(e&&e.name!=="AbortError")m("Non riesco a condividere. Link: "+LINK_APP)}};
+$("#impExp").onclick=async()=>{try{const o={};chiavi().forEach(k=>o[k]=localStorage.getItem(k));const f=new File([JSON.stringify(o)],"itinerari-copia.json",{type:"application/json"});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:"Copia di sicurezza"});return}const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=f.name;document.body.appendChild(a);a.click();a.remove();m("File salvato.")}catch(e){if(e&&e.name!=="AbortError")m("Esportazione non riuscita.")}};
+$("#impImp").onclick=()=>$("#impFile").click();
+$("#impFile").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;try{const o=JSON.parse(await f.text()),k=Object.keys(o);if(!k.length||k.some(x=>!/^itinerari/.test(x)||typeof o[x]!=="string"))throw 0;if(!confirm("Sostituire i viaggi attuali con quelli del file?"))return;k.forEach(x=>localStorage.setItem(x,o[x]));location.reload()}catch(x){m("File non valido.")}};
+$("#impDel").onclick=()=>{if(!confirm("Eliminare tutti i viaggi salvati su questo dispositivo? Non si può annullare."))return;["itinerari-viaggi","itinerari.v1"].forEach(k=>localStorage.removeItem(k));location.reload()};
+})();
 $("#popular").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;const k=b.dataset.k;
  if(S.stops.some(s=>s.key===k))return toast(CITIES[k].n+" è già nel viaggio");
  const empty=S.stops.find(s=>!s.city.trim());const s=empty||newStop("",2);if(!empty)S.stops.push(s);setCity(s,CITIES[k].n);const m=ggMsg(s);

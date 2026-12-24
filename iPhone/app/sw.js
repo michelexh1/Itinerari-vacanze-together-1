@@ -1,5 +1,5 @@
 // generato da build.py: non modificare a mano
-const V = 'itin-20261224-182040';
+const V = 'itin-20261224-220436';
 const FILES = [
 "./",
 "en.html",
