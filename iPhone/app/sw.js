@@ -1,7 +1,9 @@
 // generato da build.py: non modificare a mano
-const V = 'itin-20261224-220436';
+const V = 'itin-20261224-221912';
 const FILES = [
 "./",
+"agg.js",
+"build.js",
 "en.html",
 "icon-180.png",
 "icon-192.png",
@@ -16,7 +18,7 @@ const FILES = [
 "pdfjs.worker.min.js",
 "qrcode.js"
 ];
-self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(FILES))); self.skipWaiting(); });
+self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' }))))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;

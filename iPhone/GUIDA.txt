@@ -14,9 +14,8 @@ Basta pubblicarla UNA volta: lo stesso indirizzo va bene sia per Android sia per
 4. Quello e' il link da mandare a chi vuole l'app.
 
 AGGIORNAMENTI
-Quando c'e' una versione nuova: apri il sito su Netlify > Deploys e trascina di
-nuovo la cartella "app". Chi ha gia' l'app la riceve aggiornata da sola: a volte
-bisogna chiuderla e riaprirla un paio di volte.
+Se usi l'indirizzo GitHub Pages, chi ha l'app la riceve aggiornata da sola
+(a volte bisogna chiuderla e riaprirla un paio di volte).
 
 COME SI INSTALLA SU IPHONE (senza App Store e senza licenza)
 1. Apri il link con Safari.
