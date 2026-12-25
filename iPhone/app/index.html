@@ -9526,7 +9526,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "4.5", "d": "24 dic 2026"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "4.5", "d": "25 dic 2026"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 document.querySelectorAll("[data-lin]").forEach(b=>{const x=b.dataset.lin;b.setAttribute("aria-pressed",String(x===document.documentElement.lang));b.onclick=()=>{if(x===document.documentElement.lang)return;try{persist()}catch(e){}cambiaLingua(x)}});

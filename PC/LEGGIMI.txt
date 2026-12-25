@@ -37,3 +37,7 @@ Ti chiede se tenere i viaggi salvati.
 
 VERSIONI PER TELEFONO
 - Android e iPhone: vedi le cartelle "Android" e "iPhone" e il file GUIDA.txt che c'e' dentro.
+
+AGGIORNAMENTI
+Sono automatici (serve internet): aprendo l'app si scarica la versione nuova,
+che viene usata dalla volta dopo. I viaggi salvati restano.

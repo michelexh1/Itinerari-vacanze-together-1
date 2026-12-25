@@ -5,7 +5,8 @@ INSTALLARE L'APP (file "Itinerari di viaggio.apk" in questa cartella)
 1. Copia il file .apk sul telefono (cavo USB, Google Drive o email a te stesso).
 2. Aprilo dal telefono. Se Android lo chiede, consenti l'installazione da questa origine.
 3. Premi "Installa". Serve Android 8 o successivo.
-Gli aggiornamenti si installano sopra la versione precedente: i viaggi salvati restano.
+Gli aggiornamenti sono automatici (serve internet): l'app scarica la versione nuova
+e la usa dalla volta dopo. I viaggi salvati restano.
 
 DISINSTALLARE
 Tieni premuta l'icona dell'app > Info app > Disinstalla.
