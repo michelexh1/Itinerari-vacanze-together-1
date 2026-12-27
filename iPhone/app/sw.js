@@ -1,5 +1,5 @@
 // generato da build.py: non modificare a mano
-const V = 'itin-20261225-212904';
+const V = 'itin-20261225-215201';
 const FILES = [
 "./",
 "agg.js",
