@@ -57,6 +57,8 @@ body.app{-webkit-tap-highlight-color:transparent}
 .lingua button[aria-pressed=true]{background:#fff;color:var(--acc)}
 @media(min-width:941px){.lingua{order:3}}
 @media(min-width:941px){.gear{order:4}}
+/* sotto i 1120px in italiano non ci sta tutto in riga: il menu va sotto, l'ingranaggio resta in alto a destra */
+@media(min-width:941px) and (max-width:1119px){.top nav.steps{order:5;flex:1 0 100%;justify-content:space-between}}
 @media(max-width:560px){.top .gear{width:36px;height:36px;margin-left:-4px}header .top .lingua button{min-width:38px}}
 .gear{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;padding:0}
 dialog.imp{border:0;border-radius:0;background:var(--card);color:var(--ink);padding:0;width:100vw;max-width:100vw;height:100vh;height:100dvh;max-height:none;margin:0;overflow:auto}
