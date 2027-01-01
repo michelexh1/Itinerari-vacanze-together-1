@@ -1,9 +1,18 @@
 // generato da build.py: non modificare a mano
-const V = 'itin-20261231-132113';
+const V = 'itin-20270101-112200';
 const FILES = [
 "./",
 "agg.js",
 "build.js",
+"car-fraunces-latin-ext.woff2",
+"car-fraunces-latin.woff2",
+"car-fraunces-vietnamese.woff2",
+"car-inter-cyrillic.woff2",
+"car-inter-greek.woff2",
+"car-inter-latin-ext.woff2",
+"car-inter-latin.woff2",
+"car-inter-vietnamese.woff2",
+"car-licenza.txt",
 "en.html",
 "icon-180.png",
 "icon-192.png",
