@@ -73,14 +73,18 @@ dialog.imp{border:0;border-radius:0;background:var(--card);color:var(--ink);padd
 .impR .lingua{background:var(--soft)}.impR .lingua button{color:var(--ink)}.impR .lingua button[aria-pressed=true]{background:var(--acc);color:#fff}
 @media(min-width:720px){#giriD{width:640px;height:fit-content;max-height:80dvh;margin:auto;border-radius:24px;box-shadow:0 30px 70px -20px rgba(0,0,0,.5)}}
 #delD{width:min(440px,calc(100vw - 32px));height:fit-content;max-height:90dvh;margin:auto;border-radius:20px;box-shadow:0 30px 70px -20px rgba(0,0,0,.5)}#delD ul{margin:0;padding-left:20px;display:grid;gap:6px}#delD .impB{gap:12px}#delD .danger{background:#c62828;border-color:#c62828;color:#fff}
+/* finestre a schermo intero: titolo e × restano sotto la barra dell'ora, anche scorrendo; in fondo spazio per i tasti del telefono */
+#imp .impH,#giriD .impH{position:sticky;top:0;z-index:2;background:var(--card)}
+#imp .impB,#giriD .impB{padding-bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--safe-area-inset-bottom,0px)))}
+#imp .impH{max-width:none;padding:calc(12px + var(--alto,0px)) max(18px,calc(50% - 302px)) 6px;background:linear-gradient(var(--acc) var(--alto,0px),var(--card) 0)}@media(max-width:719px){#giriD .impH{padding-top:calc(12px + var(--alto,0px));background:linear-gradient(var(--acc) var(--alto,0px),var(--card) 0)}}
 dialog.imp::backdrop{background:rgba(10,16,32,.55)}
 .impH{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px}.impH h2{margin:0;font-size:19px}
-.impX{width:40px;height:40px;border:0;border-radius:999px;background:var(--soft);font-size:22px;line-height:1}
+.impX{flex:none;width:48px;height:48px;border:0;border-radius:999px;background:var(--soft);font-size:22px;line-height:1}
 .impB{display:grid;gap:4px;padding:8px 18px 18px}.impB>.btn{width:100%;margin-bottom:8px}
 .impR{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
 .impR div:first-child{display:grid;gap:2px;font-size:13.5px;color:var(--mut)}.impR b{color:var(--ink);font-size:15px}
 .impA{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.impA .btn{min-height:40px;padding:8px 14px}
-.impR .danger{color:#c62828;border-color:#c62828}
+.impR .danger{flex:none;white-space:nowrap;color:#c62828;border-color:#c62828}
 #impMsg{margin:6px 0 0;font-size:13.5px;color:var(--mut);min-height:1.2em}
 @media(max-width:560px){.top .lingua button{min-width:42px;min-height:38px;font-size:13px}.top{column-gap:8px}.top .brand{position:relative;gap:8px;padding-bottom:13px;font-size:clamp(15px,4.7vw,18px)}.top .brand .verb{position:absolute;left:38px;bottom:-3px;margin:0;padding:0;background:none}}
 nav.steps{display:flex;gap:6px;overflow-x:auto;padding:2px}
@@ -589,7 +593,7 @@ nav.steps{scrollbar-width:none}nav.steps::-webkit-scrollbar{display:none}
 @media(prefers-reduced-motion:reduce){:root[data-tema=natale]::after,:root[data-tema=natale] header::after{animation:none}}
 .temi{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;width:100%}.temi button{display:grid;gap:6px;justify-items:center;padding:6px 6px 8px;border:2px solid var(--line);border-radius:16px;background:var(--soft);font-weight:600;font-size:13px}.temi button i{display:grid;place-items:center;width:100%;height:56px;border-radius:11px;background:var(--g);font-style:normal;font-size:26px}.temi button[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
 .modi{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--soft)}.modi button{border:0;background:transparent;font-weight:700;font-size:13.5px;min-height:38px;padding:0 12px;border-radius:999px;color:var(--ink)}.modi button[aria-pressed=true]{background:var(--acc);color:#fff}
-.impR.col{flex-wrap:wrap}
+.impR.col{flex-wrap:wrap}.impR>.impA{flex:none}
 </style>
 </head>
 <body>
@@ -14670,7 +14674,7 @@ for(const[A,B]of[[INFO,PIU.info],[PREZZI,PIU.prezzi]])for(const k in B)A[k]={...
 for(const k in NOMI){const I=INFO[k]=INFO[k]||{};for(const n in NOMI[k])I[n]={...I[n],z:NOMI[k][n]}}
 for(const k in LIV)CITIES[k].p.forEach(r=>{const t=LIV[k][r[0]];if(t){r[8]=r[4];r[4]=t}});
 /*FINE-LUOGHI-EXTRA*/
-const VER=/*VER*/{"v": "4.7", "d": "1 gen 2027"}/*FINE-VER*/;
+const VER=/*VER*/{"v": "4.8", "d": "1 gen 2027"}/*FINE-VER*/;
 const REG=[["Italia",["roma","firenze","venezia","milano","napoli"]],["Europa",["parigi","londra","barcellona","madrid","amsterdam","lisbona","praga","berlino","vienna","istanbul"]],["Asia",["tokyo","kyoto","seul","pechino","datong","shanghai","hongkong","bangkok","singapore"]],["America",["newyork"]],["Africa e Medio Oriente",["dubai"]],["Oceania",[]]];
 REG.forEach(r=>{r[1].push(...(PIU.reg[r[0]]||[]))});
 document.querySelectorAll("[data-lin]").forEach(b=>{const x=b.dataset.lin;b.setAttribute("aria-pressed",String(x===document.documentElement.lang));b.onclick=()=>{if(x===document.documentElement.lang)return;try{persist()}catch(e){}cambiaLingua(x)}});
